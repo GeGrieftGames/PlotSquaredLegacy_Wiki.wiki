@@ -1,17 +1,17 @@
 {{http://www.spigotmc.org/attachments/plotsquared-png.7707/|PlotSquared}}
 **PlotSquared (or plot²) is a feature rich and highly configurable Plot Generation and management system.**\\
 
-==**Plot² website**
+==Plot² website
 Visit the Plot² [[site|http://intellectualsites.com/index.php?p=site&id=2]] for news and information concerning upcoming changes\\
 Source code: [[**GitHub**|https://github.com/IntellectualCrafters/PlotSquared]],[[**JDocs**|http://git.plotworld.info/jdocs]]
 
-==**Overview**
+==Overview
 //(PlotSquared is currently in development, and we are continually making improvements)//\\
 \\
 **You shouldn't run a server with an inadequate plot plugin. PlotSquared was created to be fast, efficient, and scalable. It comes as a world generator and a complete plot management system. Action packed with loads of cool features, complete control and configuration, and a rock solid API for other plugins to hook into. Why not try it out?\\
 \\
 For those of you that currently use PlotMe, the conversion process is is fast and simple. There are instructions below if you need help.**\\
-==**Features**
+==Features
 |Fast and Efficient|
 |Multiworld|
 |PlotMe Converter|
