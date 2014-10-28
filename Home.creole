@@ -57,5 +57,5 @@ For those of you that currently use PlotMe, the conversion process is is fast an
 {{http://dev.bukkit.org/thumbman/images/78/100/600x196/2014-10-15_14.50.59.png.-m1.png}}\\
 \\
 |=**Found a bug, or have a cool idea? [[Create a ticket here!|https://github.com/IntellectualCrafters/PlotSquared/issues/new]]**|
-{{https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif|Click here to Donate}}
-|=**Want to support the project? [[test|https://www.paypal.com/cgi-bin/webscr?return=http%3A%2F%2Fwww.spigotmc.org%2Fdonate%2Fhomepage%2F&cn=Donate%28s%29&business=intellectualcrafters%40gmail.com&bn=PP-DonationsBF%3Abtn_donateCC_LG.gif%3ANonHosted&cancel_return=http%3A%2F%2Fwww.spigotmc.org%2Fdonate%2Fdonatez%2F&lc=US&item_name=Donate+to+PlotSquared&cmd=_donations&rm=1&no_shipping=1&currency_code=USD]]**\\(We've spent countless hours coding, documenting\\as well as our own money on a dedicated testing server)|
+
+|=**Want to support the project? [[{{https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif|Click here to Donate}}|https://www.paypal.com/cgi-bin/webscr?return=http%3A%2F%2Fwww.spigotmc.org%2Fdonate%2Fhomepage%2F&cn=Donate%28s%29&business=intellectualcrafters%40gmail.com&bn=PP-DonationsBF%3Abtn_donateCC_LG.gif%3ANonHosted&cancel_return=http%3A%2F%2Fwww.spigotmc.org%2Fdonate%2Fdonatez%2F&lc=US&item_name=Donate+to+PlotSquared&cmd=_donations&rm=1&no_shipping=1&currency_code=USD]]**\\(We've spent countless hours coding, documenting\\as well as our own money on a dedicated testing server)|
