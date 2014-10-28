@@ -2,7 +2,7 @@
 === [[End user documentation|http://www.googledrive.com/host/0B8q3Sk6G42--OXZZSFBUQldISHM]]
 ----
 == API Links
-==== [[|http://git.plotworld.info/jdocs]]
+==== [[JDocs|http://git.plotworld.info/jdocs]]
 ----
 
 == Tutorials (TODO)
