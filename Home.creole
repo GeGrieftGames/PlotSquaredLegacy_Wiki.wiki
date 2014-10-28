@@ -1,5 +1,5 @@
 == The following is intended for developers. If you are a server owner looking for end user documentation please visit this site:
-=== **[[Documentation|http://www.googledrive.com/host/0B8q3Sk6G42--OXZZSFBUQldISHM]]**
+=== [[Documentation|http://www.googledrive.com/host/0B8q3Sk6G42--OXZZSFBUQldISHM]]
 
 = API Links
 === [[|http://git.plotworld.info/jdocs]]
