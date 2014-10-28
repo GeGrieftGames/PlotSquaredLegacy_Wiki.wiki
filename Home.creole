@@ -2,8 +2,8 @@
 **PlotSquared (or plot²) is a feature rich and highly configurable Plot Generation and management system.**\\
 
 ==**Plot² website**
-Visit the Plot² [[http://intellectualsites.com/index.php?p=site&id=2|site]] for news and information concerning upcoming changes\\
-Source code: [[GitHub|https://github.com/IntellectualCrafters/PlotSquared]],[[http://git.plotworld.info/jdocs|**JDocs**]]
+Visit the Plot² [[site|http://intellectualsites.com/index.php?p=site&id=2]] for news and information concerning upcoming changes\\
+Source code: [[**GitHub**|https://github.com/IntellectualCrafters/PlotSquared]],[[**JDocs**|http://git.plotworld.info/jdocs]]
 
 ==**Overview**
 //(PlotSquared is currently in development, and we are continually making improvements)//\\
@@ -36,19 +36,19 @@ For those of you that currently use PlotMe, the conversion process is is fast an
 |Metrics (disable in config)|
 |+ More|
 == Addons
-|=**[[http://www.spigotmc.org/resources/plotplus-plotweb.1595/|PlotPlus]]**|**[$5]** P^2 web interface + many custom flags|
-|=**[[http://www.spigotmc.org/resources/advplots-%CE%B2.1500/|AdvPlots]]**|Schematic world generation + supports non square plots|
-|=**[[http://www.spigotmc.org/resources/plotrankup.1571/|PlotRankup]]**|Plot rankup and approval system for PlotSquared|
-|=**[[http://www.spigotmc.org/resources/plot2dynmap.1292/|Plot2Dynmap]]**|PlotSquared dynmap addon|
-|=**[[http://dev.bukkit.org/bukkit-plugins/vsr/|VoxelSniperRegions]]**|Restricts VoxelSniper to plots|
-|=**[[http://dev.bukkit.org/bukkit-plugins/worldedit/|WorldEdit]]**|Can be restricted to plots|
-|=**[[http://dev.bukkit.org/bukkit-plugins/bar-api/|BarAPI]]**|Used for cool plot greeting/farewell messages|
-|=**[[http://dev.bukkit.org/bukkit-plugins/cameraapi/|CameraAPI]]**|Record a cinematic of your plot|
+|=**[[PlotPlus|http://www.spigotmc.org/resources/plotplus-plotweb.1595/]]**|**[$5]** P^2 web interface + many custom flags|
+|=**[[AdvPlots|http://www.spigotmc.org/resources/advplots-%CE%B2.1500/]]**|Schematic world generation + supports non square plots|
+|=**[[PlotRankup|http://www.spigotmc.org/resources/plotrankup.1571/]]**|Plot rankup and approval system for PlotSquared|
+|=**[[Plot2Dynmap|http://www.spigotmc.org/resources/plot2dynmap.1292/]]**|PlotSquared dynmap addon|
+|=**[[VoxelSniperRegions|http://dev.bukkit.org/bukkit-plugins/vsr/]]**|Restricts VoxelSniper to plots|
+|=**[[WorldEdit|http://dev.bukkit.org/bukkit-plugins/worldedit/]]**|Can be restricted to plots|
+|=**[[BarAPI|http://dev.bukkit.org/bukkit-plugins/bar-api/]]**|Used for cool plot greeting/farewell messages|
+|=**[[CameraAPI|http://dev.bukkit.org/bukkit-plugins/cameraapi/]]**|Record a cinematic of your plot|
 == Useful Links
-|=**[[http://www.googledrive.com/host/0B8q3Sk6G42--OXZZSFBUQldISHM|More information]]**|
-|=**[[http://www.googledrive.com/host/0B8q3Sk6G42--enNhS3hpeTA0Y1U|Installation guide]]**|
-|=**[[http://www.googledrive.com/host/0B8q3Sk6G42--NXJWNUpnVHFNN2M|Commands & Permissions]]**|
-|=**[[http://www.googledrive.com/host/0B8q3Sk6G42--SHJUcDl3RnVWVkk|Usage]]**|
+|=**[[More information|http://www.googledrive.com/host/0B8q3Sk6G42--OXZZSFBUQldISHM]]**|
+|=**[[Installation guide|http://www.googledrive.com/host/0B8q3Sk6G42--enNhS3hpeTA0Y1U]]**|
+|=**[[Commands & Permissions|http://www.googledrive.com/host/0B8q3Sk6G42--NXJWNUpnVHFNN2M]]**|
+|=**[[Usage|http://www.googledrive.com/host/0B8q3Sk6G42--SHJUcDl3RnVWVkk]]**|
 \\
 == Images
 {{http://dev.bukkit.org/thumbman/images/78/99/600x320/2014-09-27_13.10.28.png.-m1.png|Mega plot img 1}}\\
@@ -56,6 +56,5 @@ For those of you that currently use PlotMe, the conversion process is is fast an
 {{http://dev.bukkit.org/thumbman/images/78/98/600x320/2014-09-26_18.21.00.png.-m1.png|Plot merging demo}}\\
 {{http://dev.bukkit.org/thumbman/images/78/100/600x196/2014-10-15_14.50.59.png.-m1.png}}\\
 \\
-|=**Found a bug, or have a cool idea? [[https://github.com/IntellectualCrafters/PlotSquared/issues/new|Create a ticket here!]]**|
-|=**Want to help out with documentation? [[http://dev.bukkit.org/home/send-private-message/?to=Empire92,Citymonstret|Send us a PM]]**|
-|=**Want to support the project? [[https://www.paypal.com/cgi-bin/webscr?return=http%3A%2F%2Fwww.spigotmc.org%2Fdonate%2Fhomepage%2F&cn=Donate%28s%29&business=intellectualcrafters%40gmail.com&bn=PP-DonationsBF%3Abtn_donateCC_LG.gif%3ANonHosted&cancel_return=http%3A%2F%2Fwww.spigotmc.org%2Fdonate%2Fdonatez%2F&lc=US&item_name=Donate+to+PlotSquared&cmd=_donations&rm=1&no_shipping=1&currency_code=USD|{{https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif|Click here to Donate}}]]**\\(We've spent countless hours coding, documenting\\as well as our own money on a dedicated testing server)|
+|=**Found a bug, or have a cool idea? [[Create a ticket here!|https://github.com/IntellectualCrafters/PlotSquared/issues/new]]**|
+|=**Want to support the project? [[{{https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif|Click here to Donate}}|https://www.paypal.com/cgi-bin/webscr?return=http%3A%2F%2Fwww.spigotmc.org%2Fdonate%2Fhomepage%2F&cn=Donate%28s%29&business=intellectualcrafters%40gmail.com&bn=PP-DonationsBF%3Abtn_donateCC_LG.gif%3ANonHosted&cancel_return=http%3A%2F%2Fwww.spigotmc.org%2Fdonate%2Fdonatez%2F&lc=US&item_name=Donate+to+PlotSquared&cmd=_donations&rm=1&no_shipping=1&currency_code=USD]]**\\(We've spent countless hours coding, documenting\\as well as our own money on a dedicated testing server)|
