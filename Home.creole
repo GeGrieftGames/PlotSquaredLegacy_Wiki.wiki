@@ -3,7 +3,7 @@
 
 ==**Plot² website**
 Visit the Plot² [[http://intellectualsites.com/index.php?p=site&id=2|site]] for news and information concerning upcoming changes\\
-Source code: [[https://github.com/IntellectualCrafters/PlotSquared|**Source**]], [[http://git.plotworld.info/jdocs|**JDocs**]]
+Source code: [[https://github.com/IntellectualCrafters/PlotSquared|Source]], [[http://git.plotworld.info/jdocs|**JDocs**]]
 
 ==**Overview**
 //(PlotSquared is currently in development, and we are continually making improvements)//\\
