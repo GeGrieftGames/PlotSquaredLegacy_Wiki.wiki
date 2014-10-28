@@ -1,15 +1,15 @@
 **The following is intended for developers. If you are a server owner looking for end user documentation please visit this site:**
 === [[End user documentation|http://www.googledrive.com/host/0B8q3Sk6G42--OXZZSFBUQldISHM]]
 ----
-= API Links
-=== [[|http://git.plotworld.info/jdocs]]
+== API Links
+==== [[|http://git.plotworld.info/jdocs]]
 ----
 
-= Tutorials (TODO)
-=== Adding sub commands
-=== Adding custom flags
-=== Adding a custom generator
-=== Example plugins
-==== PlotRankup
-==== Plot2Dynmap
-==== AdvPlots
+== Tutorials (TODO)
+==== Adding sub commands
+==== Adding custom flags
+==== Adding a custom generator
+==== Example plugins
+* PlotRankup
+* Plot2Dynmap
+* AdvPlots
