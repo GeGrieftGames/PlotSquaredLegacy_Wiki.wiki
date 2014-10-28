@@ -2,7 +2,7 @@
 **PlotSquared (or plot²) is a feature rich and highly configurable Plot Generation and management system.**\\
 
 ==Plot² website
-Visit the Plot² [[site|http://intellectualsites.com/index.php?p=site&id=2]] for news and information concerning upcoming changes\\
+Visit the Plot² **[[site|http://intellectualsites.com/index.php?p=site&id=2]]** for news and information concerning upcoming changes\\
 Source code: **[[GitHub|https://github.com/IntellectualCrafters/PlotSquared]]**,**[[JDocs|http://git.plotworld.info/jdocs]]**
 
 ==Overview
