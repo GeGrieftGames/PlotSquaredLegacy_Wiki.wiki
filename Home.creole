@@ -9,7 +9,7 @@
 ==== [[Getting an instance of PlotSquared|https://github.com/IntellectualCrafters/PlotSquared/wiki/Getting-an-instance-of-PlotSquared]]
 ==== [[Adding sub commands|https://github.com/IntellectualCrafters/PlotSquared/wiki/Adding-a-subcommand]]
 ==== [[Adding custom flags|https://github.com/IntellectualCrafters/PlotSquared/wiki/Adding-custom-flags]]
-==== [[Adding a custom generator|https://github.com/IntellectualCrafters/PlotSquared/wiki/Adding-a-custom-world-generator]]
+==== [ADVANCED][[Adding a custom generator|https://github.com/IntellectualCrafters/PlotSquared/wiki/Adding-a-custom-world-generator]]
 ----
 ==== Example plugins
 * [[PlotRankup|http://www.spigotmc.org/threads/plotrankup.33370/]]
