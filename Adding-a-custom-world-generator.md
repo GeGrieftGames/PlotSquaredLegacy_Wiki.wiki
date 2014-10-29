@@ -4,7 +4,7 @@ https://forums.bukkit.org/threads/basic-creating-custom-world-generators.24569/
 === How it works with PlotSquared
 Each world has it's owner configuration. This is wrapped in a nice PlotWorld class for you.
 The default PlotWorld class has some standard settings, but not much.
-**([https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/PlotWorld.java](Click here to take a look))**
+**([(Click here to take a look)|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/PlotWorld.java])**
 
 PlotSquared comes with a "[https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/generator/DefaultPlotWorld.java](DefaultPlotWorld)" class which has all the non generic settings we require for our generator. You are free to use this (through the API), or simply copy it if you just want to tweak a few things.
 
