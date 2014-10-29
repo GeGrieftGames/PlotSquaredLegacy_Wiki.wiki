@@ -5,7 +5,7 @@
 ==== [[JDocs|http://git.plotworld.info/jdocs]]
 ----
 
-== Tutorials (TODO)
+== Tutorials
 ==== [[Getting an instance of PlotSquared|https://github.com/IntellectualCrafters/PlotSquared/wiki/Getting-an-instance-of-PlotSquared]]
 ==== [[Adding sub commands|https://github.com/IntellectualCrafters/PlotSquared/wiki/Adding-a-subcommand]]
 ==== [[Adding custom flags|https://github.com/IntellectualCrafters/PlotSquared/wiki/Adding-custom-flags]]
