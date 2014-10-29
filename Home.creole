@@ -12,9 +12,8 @@
 ==== [ADVANCED] [[Adding a custom generator|https://github.com/IntellectualCrafters/PlotSquared/wiki/Adding-a-custom-world-generator]]
 ----
 ==== Example plugins
-* [[PlotRankup|http://www.spigotmc.org/threads/plotrankup.33370/]]
-* [[AdvPlots|http://www.spigotmc.org/resources/advplots-%CE%B2.1500/]]
-* [[Plot2Dynmap|http://www.spigotmc.org/resources/plot2dynmap.1292/]]
+* [[PlotRankup|https://github.com/boy0001/PlotRankup]]
+* [[AdvPlots|http://git.intellectualsites.com/Empire92/SchemGen]]
 ----
 **
 If you have made a tutorial, or an addon for PlotSquared, and are willing for us to link it here, please create a ticket. We'd really appreciate it!
