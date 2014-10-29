@@ -1,4 +1,4 @@
-=== If you are not familiar with generators, here's a quick example:
+## If you are not familiar with generators, here's a quick example:
 https://forums.bukkit.org/threads/how-to-create-custom-world-generators.79066/
 https://forums.bukkit.org/threads/basic-creating-custom-world-generators.24569/
 === How it works with PlotSquared
@@ -14,7 +14,7 @@ There is a [https://github.com/IntellectualCrafters/PlotSquared/blob/master/Plot
 
 ^The clearing is a bit funky as it attempts to clear chunks to optimize for larger plots, but you could replace it with a single for loop of block sets if that would suit your needs better.
 
-=== PlotSquared ChunkGenerator
+## PlotSquared ChunkGenerator
 With PlotSquared, instead of extending **ChunKGenerator** you will want to extend **PlotGenerator**.
 This can be seen being done in our [https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/generator/WorldGenerator.java](WorldGenerator) class. 
 
@@ -25,7 +25,7 @@ public ChunkGenerator getDefaultWorldGenerator(String worldName, String id) {
     return new YourPlotGenerator(worldName);
 }
 ```
-=== Example PlotGenerator classes 
+## Example PlotGenerator classes 
 **(free to use/modify for a P^2 addon)**
 
 https://github.com/IntellectualCrafters/PlotSquared/tree/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/generator
