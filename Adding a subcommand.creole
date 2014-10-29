@@ -32,7 +32,7 @@ public static class TestCommand extends SubCommand {
                 return true;
         }
 }
-<//code>>
+<</code>>
 
 === Registering a command class
 Do this in your main class on startup.
