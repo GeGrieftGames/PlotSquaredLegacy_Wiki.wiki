@@ -1,4 +1,3 @@
-## Obtaining an instance of the PlotSquared API class
 ``` java
 import com.intellectualcrafters.plot.api.PlotAPI;
 import org.bukkit.plugin.java.JavaPlugin;
