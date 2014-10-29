@@ -3,8 +3,6 @@ Registering a sub command will have it show up when a user types in
 
 === Adding a command
 The following is an example 
-
-
 `public static class TestCommand extends SubCommand {`
         `public TestCommand() {`
                 `super("test", "plot.test", "Test Command", "test", "t", CommandCategory.ACTIONS, true);`
@@ -32,7 +30,6 @@ The following is an example
                 `return true;`
         `}`
 `}`
-
 
 === Registering a command class
 Do this in your main class on startup.
