@@ -4,7 +4,14 @@
 == API Links
 ==== [[JDocs|http://git.plotworld.info/jdocs]]
 ----
-
+== Useful classes
+==== [[PlotAPI|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/api/PlotAPI.java]]
+==== [[FlagManager|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/FlagManager.java]]
+==== [[PlotHelper|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/PlotHelper.java]]
+==== [[PlayerFunctions|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/PlayerFunctions.java]]
+==== [[SchematicHandler|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/SchematicHandler.java]]
+==== [[UUIDHandler|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/UUIDHandler.java]]
+----
 == Tutorials
 ==== [[Getting an instance of PlotSquared|https://github.com/IntellectualCrafters/PlotSquared/wiki/Getting-an-instance-of-PlotSquared]]
 ==== [[Adding sub commands|https://github.com/IntellectualCrafters/PlotSquared/wiki/Adding-a-subcommand]]
