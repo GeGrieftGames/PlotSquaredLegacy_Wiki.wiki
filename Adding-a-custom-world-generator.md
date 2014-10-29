@@ -2,13 +2,12 @@
  - **[[Basic example|https://forums.bukkit.org/threads/basic-creating-custom-world-generators.24569/]]**
  - **[[More detail|https://forums.bukkit.org/threads/how-to-create-custom-world-generators.79066/]]**
 
-
 ## How it works with PlotSquared
 Each world has it's owner configuration. This is wrapped in a nice PlotWorld class for you.
 The default PlotWorld class has some standard settings, but not much.
 **([[Click here to take a look|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/PlotWorld.java]])**
 
-PlotSquared comes with a "[[DefaultPlotWorld|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/generator/DefaultPlotWorld.java]]" class which has all the non generic settings we require for our generator. You are free to use this (through the API), or simply copy it if you just want to tweak a few things.
+PlotSquared comes with a **[[DefaultPlotWorld|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/generator/DefaultPlotWorld.java]]** class which has all the non generic settings we require for our generator. You are free to use this (through the API), or simply copy it if you just want to tweak a few things.
 
 Each generator also will have it's own **[[PlotManager|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/PlotManager.java]]** class which determines things like plot clearing, tessellation based on the configuration of a given PlotWorld class.
 
@@ -29,6 +28,7 @@ public ChunkGenerator getDefaultWorldGenerator(String worldName, String id) {
 ```
 ## Example PlotGenerator classes 
 **(free to use/modify for a P^2 addon)**
+
 PlotSquared:
  - **[[WorldGenerator|https://github.com/IntellectualCrafters/PlotSquared/tree/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/generator]]**
 
