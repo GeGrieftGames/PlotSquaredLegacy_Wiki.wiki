@@ -1,7 +1,7 @@
 ## If you are not familiar with generators, here's a quick example:
-https://forums.bukkit.org/threads/how-to-create-custom-world-generators.79066/
-https://forums.bukkit.org/threads/basic-creating-custom-world-generators.24569/
-=== How it works with PlotSquared
+ - **[[Basic example|https://forums.bukkit.org/threads/basic-creating-custom-world-generators.24569/]]**
+ - **[[More detail|https://forums.bukkit.org/threads/how-to-create-custom-world-generators.79066/]]**
+## How it works with PlotSquared
 Each world has it's owner configuration. This is wrapped in a nice PlotWorld class for you.
 The default PlotWorld class has some standard settings, but not much.
 **([[Click here to take a look|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/PlotWorld.java]])**
