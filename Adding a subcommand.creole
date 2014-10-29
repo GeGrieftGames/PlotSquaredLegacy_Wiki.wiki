@@ -37,5 +37,5 @@ public static class TestCommand extends SubCommand {
 === Registering a command class
 Do this in your main class on startup.
 ``` java
-MainCommand.subCommands.add(new DoneCommand());
+MainCommand.subCommands.add(new TestCommand());
 ```
