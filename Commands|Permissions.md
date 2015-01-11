@@ -1,0 +1,1 @@
+TODO: move commands/permissions page to GitHub
