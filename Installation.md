@@ -42,7 +42,7 @@ To create the configuration
 - set the generator for the world under the "worlds"
 e.g.
 
-```
+```YAML
 worlds:
     <world name>:
       generator: PlotSquared
