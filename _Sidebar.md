@@ -1,1 +1,0 @@
-Ooh, these custom sidebars are cool.. Well, if I actually did something cool with them.
