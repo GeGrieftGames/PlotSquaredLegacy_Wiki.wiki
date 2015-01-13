@@ -1,1 +1,0 @@
-This is a footer. It's rude to stare at someone's feet.
