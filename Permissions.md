@@ -9,11 +9,9 @@
 | Permission | Description |
 |:----------:|-------------|
 |`plots.use` | Allows user to use plotsquared|
-####TODO add to table 
-**Admin permission**: plots.admin  
-**Bypass WorldEdit**: plots.worldedit.bypass  
-**CameraAPI perm**: plots.camera  
-**OP bypasses checks**: true  
+|`plots.admin`| Admin Permission |
+|`plots.worldedit.bypass`| Bypass Worldedit | 
+|`plots.camera`| Camera |  
 
 ##Permissions
 
