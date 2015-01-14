@@ -6,12 +6,12 @@
 **Multiple required anonymous arguments:** `<arg...>`  
 
 ##Base Permissions
-| Permission | Description |
-|:----------:|-------------|
-|`plots.use` | Allows user to use plotsquared|
-|`plots.admin`| Admin Permission |
-|`plots.worldedit.bypass`| Bypass Worldedit | 
-|`plots.camera`| Camera |  
+| Permission              | Description                 |
+|:-----------------------:|-----------------------------|
+| `plots.use`             | Allows user to use commands |
+| `plots.admin`           | Admin Permission            |
+| `plots.worldedit.bypass`| Bypass Worldedit            | 
+| `plots.camera`          | Camera API permission       |  
 
 ##Permissions
 
