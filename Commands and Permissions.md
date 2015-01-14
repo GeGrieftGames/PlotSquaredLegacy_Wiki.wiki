@@ -22,7 +22,7 @@
 |`plots.plot.<x>`         |Limit amount of plots                                 |                            |
 |`plots.claim.<schematic>`|Allows user to paste schematic into a plot on claim   |`/p claim [schematic]`      |
 |`plots.home`             |Allows user to teleport to own plot                   |`/p home [id | alias]`      |
-|`plots.vist`             |Allows user to teleport to other plots                |`/plot visit <player>;[#]   |
+|`plots.vist`             |Allows user to teleport to other plots                |`/plot visit <player>;[#]`  |
 |`plots.tp`               |Allows user to teleport to given plot                 |`/plot tp <alias|id|player>`|	
 |`plots.paste`            |Pastes a copied plot	                                 |`/plot paste`               |
 
