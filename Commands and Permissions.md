@@ -21,4 +21,6 @@
 | `plots.auto`              | Allows Player to claim closest                        | `/p auto`              |
 | `plots.plot.<x>`          | Limit amount of plots                                 |                        |
 | `plots.claim.<schematic>` | Allows user to paste a schematic into a plot on claim | `/p claim [schematic]` |
-| `plots.home`              | Allows user to teleport to own plot                   | `/p home [id | alias]`|
+| `plots.home`              | Allows user to teleport to own plot                   | `/p home [id | alias]` |
+
+####Note: this table is *incomplete* please refer to: http://plotsquared.empcraft.com/ for the time being.
