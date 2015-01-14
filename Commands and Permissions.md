@@ -1,9 +1,9 @@
-**Optional argument:** [parameter]  
-**Multiple optional arguments:** [arg1|arg2|arg3]  
-**Multiple optional anonymous arguments:** [arg...]  
-**Required argument:** \<parameter>  
-**Multiple required arguments:** \<arg1|arg2|arg3>  
-**Multiple required anonymous arguments:** \<arg...>  
+**Optional argument:** `[parameter]`  
+**Multiple optional arguments:** `[arg1 | arg2 | arg3]`  
+**Multiple optional anonymous arguments:** `[arg...]`  
+**Required argument:** `<parameter>`  
+**Multiple required arguments:** `<arg1 | arg2 | arg3>`  
+**Multiple required anonymous arguments:** `<arg...>`  
 
 ##Base Permissions
 | Permission | Description |
@@ -21,3 +21,4 @@
 | `plots.auto`              | Allows Player to claim closest                        | `/p auto`              |
 | `plots.plot.<x>`          | Limit amount of plots                                 |                        |
 | `plots.claim.<schematic>` | Allows user to paste a schematic into a plot on claim | `/p claim [schematic]` |
+| `plots.home`              | Allows user to teleport to own plot                   | `/p home [id | alias]`|
