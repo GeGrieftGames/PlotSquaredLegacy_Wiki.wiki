@@ -6,7 +6,10 @@
 **Multiple required anonymous arguments:** \<arg...>  
 
 ##Base Permissions
-**Usage permission node**: plots.use  
+| Permission | Description |
+|:----------:|-------------|
+|`plots.use` | Allows user to use plotsquared|
+####TODO add to table 
 **Admin permission**: plots.admin  
 **Bypass WorldEdit**: plots.worldedit.bypass  
 **CameraAPI perm**: plots.camera  
