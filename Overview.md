@@ -1,7 +1,7 @@
 ##Overview
 (PlotSquared is currently in development, and we are continually making improvements)
 
- You shouldn't run a server with an inadequate plot plugin. PlotSquared was created to be fast, efficient, and scalable. It comes as a world generator and a complete plot management system. Action packed with loads of cool features, complete control and configuration, and a rock solid API for other plugins to hook into. Why not try it out?
+You shouldn't run a server with an inadequate plot plugin. PlotSquared was created to be fast, efficient, and scalable. It comes as a world generator and a complete plot management system. Action packed with loads of cool features, complete control and configuration, and a rock solid API for other plugins to hook into. Why not try it out?
 
 For those of you that currently use PlotMe, the conversion process is is fast and simple. There are instructions below if you need help. 
 
@@ -26,7 +26,16 @@ For those of you that currently use PlotMe, the conversion process is is fast an
 * Supports non square plots (with AdvPlots addon) 
 * Dynmap integration (with Plot2Dynmap addon) 
 * BarAPI integration (built in) 
-* Metrics (disable in config)  
+* Metrics (disable in config)
+
+##Installation
+An overview can be found on the [[installation]] page
+
+##Usage
+An overview can be found on the [[usage]] page
+
+##Commands and Permissions
+An overview can be found on the [[commands and permissions]] page
 
 ## Add-ons
 * [PlotPlus](http://www.spigotmc.org/resources/plotplus-plotweb.1595/) (PlotSquared web interface + adds many custom flags)
@@ -39,16 +48,23 @@ For those of you that currently use PlotMe, the conversion process is is fast an
 * [PlotMe](http://dev.bukkit.org/bukkit-plugins/plotme/) (for conversion purposes)
 * [BarAPI](http://dev.bukkit.org/bukkit-plugins/bar-api/) (notifications for entering plots)
 
-##Installation
-An overview can be found on the [[installation]] page
+## Useful classes
+[[PlotAPI|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/api/PlotAPI.java]]  
+[[FlagManager|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/FlagManager.java]]  
+[[PlotHelper|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/PlotHelper.java]]  
+[[PlayerFunctions|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/PlayerFunctions.java]]  
+[[SchematicHandler|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/SchematicHandler.java]]  
+[[UUIDHandler|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/UUIDHandler.java]]
 
-##Usage
-An overview can be found on the [[usage]] page
-
-##Commands and Permissions
-An overview can be found on the [[commands and permissions]] page
+## Tutorials
+[[Getting an instance of PlotSquared|https://github.com/IntellectualCrafters/PlotSquared/wiki/Getting-an-instance-of-PlotSquared]]  
+[[Adding sub commands|https://github.com/IntellectualCrafters/PlotSquared/wiki/Adding-a-subcommand]]  
+[[Adding custom flags|https://github.com/IntellectualCrafters/PlotSquared/wiki/Adding-custom-flags]]  
+[[Adding a custom generator|https://github.com/IntellectualCrafters/PlotSquared/wiki/Adding-a-custom-world-generator]] [ADVANCED]   
 
 ##Developer Stuff
 [JDocs](http://git.plotworld.info/jdocs/) - API info  
 [Github](https://github.com/IntellectualCrafters/PlotSquared) - Source code
+
+>If you have made a tutorial, or an addon for PlotSquared, and are willing for us to link it here, please create a ticket. We'd really appreciate it!
 
