@@ -57,7 +57,7 @@ An overview can be found on the [[commands and permissions]] page
 
 ## Tutorials
 [[Getting an instance of PlotSquared]]    
-[[Adding a sub command]]    
+[[Adding a subcommand]]    
 [[Adding custom flags]]  
 [[Adding a custom world generator]] [ADVANCED]   
 
