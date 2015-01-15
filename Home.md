@@ -56,10 +56,10 @@ An overview can be found on the [[commands and permissions]] page
 [[UUIDHandler|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/UUIDHandler.java]]
 
 ## Tutorials
-[[Getting an instance of PlotSquared|https://github.com/IntellectualCrafters/PlotSquared/wiki/Getting-an-instance-of-PlotSquared]]  
-[[Adding sub commands|https://github.com/IntellectualCrafters/PlotSquared/wiki/Adding-a-subcommand]]  
-[[Adding custom flags|https://github.com/IntellectualCrafters/PlotSquared/wiki/Adding-custom-flags]]  
-[[Adding a custom generator|https://github.com/IntellectualCrafters/PlotSquared/wiki/Adding-a-custom-world-generator]] [ADVANCED]   
+[[Getting an instance of PlotSquared]]    
+[[Adding sub commands]]    
+[[Adding custom flags]]  
+[[Adding a custom generator]] [ADVANCED]   
 
 ##Developer Stuff
 [JDocs](http://git.plotworld.info/jdocs/) - API info  
