@@ -57,9 +57,9 @@ An overview can be found on the [[commands and permissions]] page
 
 ## Tutorials
 [[Getting an instance of PlotSquared]]    
-[[Adding sub commands]]    
+[[Adding a sub command]]    
 [[Adding custom flags]]  
-[[Adding a custom generator]] [ADVANCED]   
+[[Adding a custom world generator]] [ADVANCED]   
 
 ##Developer Stuff
 [JDocs](http://git.plotworld.info/jdocs/) - API info  
