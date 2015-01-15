@@ -46,7 +46,7 @@ An overview can be found on the [[installation]] page
 An overview can be found on the [[usage]] page
 
 ##Commands and Permissions
-An overview can be found on the [[Commands and Permissions]] page
+An overview can be found on the [[commands and permissions]] page
 
 ##Developer Stuff
 [JDocs](http://git.plotworld.info/jdocs/) - API info  
