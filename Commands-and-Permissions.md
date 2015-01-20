@@ -26,4 +26,4 @@
 |`plots.tp`               |Allows user to teleport to given plot                 |`/plot tp <alias|id|player>`|	
 |`plots.paste`            |Pastes a copied plot	                                 |`/plot paste`               |
 
-####Note: this table is *incomplete* please refer to: http://plotsquared.empcraft.com/ for the time being.
+####Note: this table is *incomplete* please refer to: http://empcraft.com/plotsquared/ for the time being.
