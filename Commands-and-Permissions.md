@@ -15,7 +15,7 @@
 ##Permissions
 
 |Command               |Description                                           |Permission                     |
-|:-----------------------:|:----------------------------------------------------|:--------------------------:|
+|:--------------------:|:--------------------------------|:---------------------:|
 | /plot claim `[schematic]` | Claim a plot | usage: `plots.claim` |
 |||plot limit: `plots.plot.`<x>`` |
 ||schematic: plots.claim.`<schematic>`/plot unclaim | Unclaim a plot | `plots.unclaim` |
