@@ -1,3 +1,3 @@
-Can teleport to the plot
-Place / break blocks
-WorldEdit
+ - Can teleport to the plot
+ - Place / break blocks
+ - WorldEdit
