@@ -1,4 +1,6 @@
-_[(If you are looking for the developer documentation, please visit this page)](https://github.com/IntellectualCrafters/PlotSquared/wiki/Developer-documentation-(WIP))_
+_[(If you are looking for the developer documentation, please visit this page)]
+(https://github.com/IntellectualCrafters/PlotSquared/wiki/Developer-documentation-(WIP))_
+***
 ####PlotSquared is currently in development, and we are continually making improvements
 
 You shouldn't run a server with an inadequate plot plugin. PlotSquared was created to be fast, efficient, and scalable. It comes as a world generator and a complete plot management system. Action packed with loads of cool features, complete control and configuration, and a rock solid API for other plugins to hook into. Why not try it out?
