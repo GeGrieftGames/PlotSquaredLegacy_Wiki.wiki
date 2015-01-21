@@ -1,2 +1,2 @@
-#####[[Home](https://github.com/IntellectualCrafters/PlotSquared/wiki#installation)][[https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage](Usage)][[Commands](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions)]
+#####[[Home](https://github.com/IntellectualCrafters/PlotSquared/wiki#installation)][[Usage](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage)][[Commands](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions)]
 ***
