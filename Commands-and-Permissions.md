@@ -1,3 +1,5 @@
+###[Home](https://github.com/IntellectualCrafters/PlotSquared/wiki#installation)>Commands/Permissions
+***
 **Optional argument:** `[parameter]`  
 **Multiple optional arguments:** `[arg1 | arg2 | arg3]`  
 **Multiple optional anonymous arguments:** `[arg...]`  
