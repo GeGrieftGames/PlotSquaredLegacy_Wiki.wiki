@@ -52,12 +52,19 @@ Here is what a road might look like:
 ![Road schematic](http://i.imgur.com/XeVojbB.png)
 
 Once you have created the road, stand in the plot and execute the following command:
+
 `/plot createroadschematic`
 
+
 To test the schematic (recommended), stand in some other road not part of the schematic and execute the following command:
+
 `/plot debugroadregen`
+
+
 If all is well, you can begin regenerating the roads in the entire map. Open up your console and execute the following command (this may take a while):
+
 `/plot regenallroads`
+
 ## Example Config File
 [Gist](https://gist.github.com/Uncleleech/a0eed30e1a724b98da74)
 
