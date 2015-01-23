@@ -17,10 +17,10 @@
 |Command               |Description                                           |Permission                     |
 |:--------------------:|:--------------------------------|:---------------------:|
 | /plot claim `[schematic]` | Claim a plot | usage: `plots.claim` |
-|||plot limit: `plots.plot.`<x>`` |
-||schematic: plots.claim.`<schematic>`/plot unclaim | Unclaim a plot | `plots.unclaim` |
+|||plot limit: `plots.plot.<x>` |
+|/plot unclaim | Unclaim a plot | `plots.unclaim` |
 |/plot auto `[size]` `[schematic]` | Claim the nearest plot | usage: `plots.auto` |
-|| `[size]` is in the form x,z | plot limit: `plots.plot.`<x>`` |
+|| `[size]` is in the form x,z | plot limit: `plots.plot.<x>` |
 ||| claim size: `plots.auto.mega` |
 | /plot home `<id` / `alias>` | Go to your plot | `plots.home` |
 | /plot visit `<player>`;`[#]` | Visit someone's plot | `plots.visit` |
