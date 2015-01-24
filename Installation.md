@@ -21,7 +21,7 @@
 
 ## PlotMe conversion
 Please make sure you have completed the steps above
-_(For conversion of more than 5000 plots we recommend you use MySQL) _
+_(For conversion of more than 5000 plots we recommend you use MySQL)_
  - If you are upgrading PlotMe, please wait until after it has updated its database to install PlotSquared _(i.e. run the server with the new PlotMe, and let it do it's thing for a bit)_
 
 #### Step 1: Install PlotSquared
