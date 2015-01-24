@@ -27,7 +27,6 @@ For those of you that currently use PlotMe, the conversion process is is fast an
 * WorldGuard support for plot flags 
 * Supports non square plots (with AdvPlots addon) 
 * Dynmap integration (with Plot2Dynmap addon) 
-* BarAPI integration (built in) 
 * Metrics (disable in config)
 
 ##Installation
@@ -48,4 +47,3 @@ An overview can be found on the [[commands and permissions]] page
 * [VoxelSniperRegions](http://dev.bukkit.org/bukkit-plugins/vsr/) (used to restrict VoxelSniper to plots)
 * [WorldEdit](http://dev.bukkit.org/bukkit-plugins/worldedit/) (can be restricted to plots)
 * [PlotMe](http://dev.bukkit.org/bukkit-plugins/plotme/) (for conversion purposes)
-* [BarAPI](http://dev.bukkit.org/bukkit-plugins/bar-api/) (notifications for entering plots)
