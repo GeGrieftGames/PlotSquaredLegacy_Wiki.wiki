@@ -34,7 +34,7 @@
 | /plot set alias `<string>` | Set the plot alias/name | `plots.set.alias` |
 | /plot set home | Set the plot home to your location | `plots.set.home` |
 | /plot set flag `<key>` `[value]` | Set a flag in the plot | usage: `plots.set` and `plots.set.flag` |
-|||set flag: `plots.set.flag.`<flag>`` |
+|||set flag: `plots.set.flag.``<flag>` |
 | /plot clear | Clear your current plot | `plots.clear` |
 | /plot delete | Delete your current plot | `plots.delete` |
 | /plot merge `<N` / `E` / `S` / `W>` | Merge your plots | `plots.merge` |
