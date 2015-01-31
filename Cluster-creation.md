@@ -16,7 +16,3 @@ small `x` and `z` represents the minecraft x and z value respectively
 `X' = 1 + (x / <plot_width + road_width>)`
 `Z' = 1 + (z / <plot_width + road_width>)`
  - You can find your plot width and road width within the `settings.yml`
-
-# Step 4: Generating a cluster
-Teleport to your new cluster with `/plot cluster tp <name>`
-If you created your cluster in land that has already been generated, you will need to regenerate the land. You can either do this manually, or using the `/plot cluster regenerate` command.
