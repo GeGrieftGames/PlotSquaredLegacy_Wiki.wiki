@@ -1,3 +1,4 @@
+##[Plot clusters](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)
 ##[Schematic on claim](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Schematic-on-claim)
 ##[Plot merging](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Plot-merging)
 ##[Plot tiers](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Plot-tiers)
