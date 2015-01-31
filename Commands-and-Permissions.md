@@ -15,23 +15,23 @@
 ## Example permissions
 The following are an example of some permissions you may give your users.
 ```
-- plots.unlink
-- plots.clear
 - plots.use
+- plots.plot.1 #Where 1 is the number of plots allowed to be claimed
+- plots.info
 - plots.claim
 - plots.auto
 - plots.home
-- plots.plot.1
+- plots.clear
+- plots.delete
+- plots.list
 - plots.set.biome
 - plots.set.home
-- plots.delete
 - plots.merge
+- plots.unlink
 - plots.denied
 - plots.helpers
 - plots.trusted
 - plots.kick
-- plots.info
-- plots.list
 ```
 
 ##Permissions
