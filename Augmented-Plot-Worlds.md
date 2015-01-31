@@ -84,4 +84,6 @@ If you created your cluster in land that has already been generated, you will ne
 # You're done!
 Now you can do what you want with the newly created cluster, you can also create as many clusters within that world as you would like.
 
-For the cluster commands, please see the command documentation.
+To let a specific user claim within the cluster use `/plot cluster invite <player>`. You can substitute `*` for the player name if you want to allow anyone to join.
+
+For more cluster commands, please see the command documentation.
