@@ -12,6 +12,7 @@ To bring up a list of flags use /plot set flag
  - [farewell](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-farewell)
  - [notify-enter](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-notify-enter)
  - [notify-leave](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-notify-leave)
+
 ### Attributes
  - [feed](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-feed)
  - [heal](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-heal)
@@ -21,12 +22,14 @@ To bring up a list of flags use /plot set flag
  - [gamemode](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-gamemode)
  - [time](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-time)
  - [weather](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-weather)
-### Misc
- - [forcefield](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-forcefield)
+
 ### Items
  - [item-drop](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-item-drop)
  - [drop-protection](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-drop-protection)
+
 ### General Protection
  - [pve](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-pve)
  - [pvp](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-pvp)
 
+### Misc
+ - [forcefield](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-forcefield)
