@@ -37,7 +37,7 @@ To bring up a list of flags use /plot set flag
  - [animal-attack](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-animal-attack)
  - [tamed-interact](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-tamed-interact)
  - [tamed-attack](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-tamed-attack)
- - [misc-interact](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-misc-interact)
+ - [misc-interact](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-misc-interact) #TODO
  - [hanging-place](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-hanging-place)
  - [hanging-break](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-hanging-break)
  - [vehicle-use](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-vehicle-use)
