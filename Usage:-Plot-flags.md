@@ -27,9 +27,27 @@ To bring up a list of flags use /plot set flag
  - [item-drop](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-item-drop)
  - [drop-protection](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-drop-protection)
 
-### General Protection
+### Boolean protection
  - [pve](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-pve)
  - [pvp](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-pvp)
+ - [explosion](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-explosion)
+ - [hostile-interact](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-hostile-interact)
+ - [hostile-attack](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-hostile-attack)
+ - [animal-interact](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-animal-interact)
+ - [animal-attack](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-animal-attack)
+ - [tamed-interact](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-tamed-interact)
+ - [tamed-attack](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-tamed-attack)
+ - [misc-interact](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-misc-interact)
+ - [hanging-place](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-hanging-place)
+ - [hanging-break](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-hanging-break)
+ - [vehicle-use](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-vehicle-use)
+ - [vehicle-place](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-vehicle-place)
+ - [vehicle-break](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-vehicle-break)
+ 
+### Block protection (list based)
+ - [place](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-place)
+ - [break](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-break)
+ - [use](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-use)
 
 ### Misc
  - [forcefield](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-forcefield)
