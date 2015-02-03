@@ -5,6 +5,23 @@ The extensive flagging system allows you to do all sorts of things such as setti
 Setting a flag is easy, just use /plot set flag <flag> <value>. For a boolean flag, the value would either be 'true' or 'false'. 
 As an alias you can also use /plot set <flag> <value> 
 To bring up a list of flags use /plot set flag
+## Flag types:
+#### - String
+Accepts any letter, number, space, color codes, and a few symbols. 
+#### - String (restricted)
+Usually only accepts a few specific values (See in game documentation)
+#### - Boolean
+Accepts `true` or `false`
+#### - Long
+Accepts a positive whole number (can be large)
+#### - Interval
+Two sets of numbers e.g. `53 6` or `7 93`
+#### - BlockList
+A list of blocks e.g.
+ - `7` for bedrock
+ - `7,3` for bedrock and dirt
+ - `35:14,35:15` for red and black wool
+The block list does not accept block names, only id and data.
 ##Flags
 ### Notifcation
  - [titles](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-titles)
