@@ -5,3 +5,4 @@ Boolean
 False
 ### Function
 If set to true, Player Versus Player (PVP) will be allowed inside the plot
+Has no effect on players already added to the plot.
