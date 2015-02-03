@@ -22,6 +22,7 @@ A list of blocks e.g.
  - `7,3` for bedrock and dirt
  - `35:14,35:15` for red and black wool
 The block list does not accept block names, only id and data.
+
 ##Flags
 ### Notifcation
  - [titles](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-titles)
