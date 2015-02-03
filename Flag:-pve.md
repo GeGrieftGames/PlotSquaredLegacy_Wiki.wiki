@@ -4,4 +4,4 @@ Boolean
 ### Default Value
 False
 ### Function
-If set to true, Player Versus Player (PVP) will be allowed inside the plot
+If set to true, Player Versus Environment (PVE) will be allowed inside the plot
