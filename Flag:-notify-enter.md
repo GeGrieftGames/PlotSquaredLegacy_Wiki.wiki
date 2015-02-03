@@ -2,7 +2,7 @@
 ### Flag Type
 Boolean
 ### Default Value
-True
+False
 ### Function
 Plot owners will be notified when a player enters the plot
 Bypass notifying the owner with the permission: plots.flag.notify-enter.bypass
