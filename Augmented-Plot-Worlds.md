@@ -5,6 +5,9 @@ Augmented plot worlds is a new feature introduced in PlotSquared 2.6, it allows 
 ![A cluster of plots surrounded by a normally generated world](http://i.imgur.com/nQHDoED.png)
 
 #Installation
+
+*Please enable clusters on your PlotSquared config.
+
 ### Step 1: World creation.
 Create a new world using whatever generator you would like. If a world already exists, that is also fine.
 ### Step 2: Customization
