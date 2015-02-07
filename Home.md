@@ -39,7 +39,7 @@ An overview can be found on the [[usage]] page
 An overview can be found on the [[commands and permissions]] page
 
 ## Add-ons
-* [PlotPlus](http://www.spigotmc.org/resources/plotplus-plotweb.1595/) (PlotSquared web interface + adds many custom flags)
+* [PlotWebPHP](http://empcraft.com/plotsquared/plotwebphp.zip) (PlotSquared web interface)
 * [Plot2Dynmap](http://www.spigotmc.org/resources/plot2dynmap.1292/) (required for dynmap integration)
 * [AdvPlots](http://www.spigotmc.org/resources/advplots-%CE%B2.1500/) (For schematic based world generation)
 * [BiomeGenerator](http://www.spigotmc.org/resources/biomegenerator.1663//) (Generate natural biomes in your plots)
