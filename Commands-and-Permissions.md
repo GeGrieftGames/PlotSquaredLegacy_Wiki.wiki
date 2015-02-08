@@ -12,6 +12,44 @@
 | `plots.admin`           | Admin Permission            |
 | `plots.worldedit.bypass`| Bypass Worldedit            |  
 
+## Admin bypass permissions
+### Event bypass
+ - plots.admin.build.road
+ - plots.admin.build.unowned
+ - plots.admin.build.other
+ - plots.admin.destroy.road
+ - plots.admin.destroy.unowned
+ - plots.admin.destroy.other
+ - plots.admin.interact.road
+ - plots.admin.interact.unowned
+ - plots.admin.interact.other
+ - plots.admin.projectile.road
+ - plots.admin.projectile.unowned
+ - plots.admin.projectile.other
+ - plots.admin.pve.road
+ - plots.admin.pve.unowned
+ - plots.admin.pve.other
+
+### Command bypass
+ - plots.admin.command.schematic
+ - plots.admin.command.clear
+ - plots.admin.command.copy
+ - plots.admin.command.debugclear
+ - plots.admin.command.delete
+ - plots.admin.command.denied
+ - plots.admin.command.helpers
+ - plots.admin.command.kick
+ - plots.admin.command.merge
+ - plots.admin.command.paste
+ - plots.admin.command.reload
+ - plots.admin.command.set
+ - plots.admin.command.setowner
+ - plots.admin.command.setup
+ - plots.admin.command.swap
+ - plots.admin.command.trusted
+ - plots.admin.command.unclaim
+ - plots.admin.command.unlink
+
 ## Example permissions
 The following are an example of some permissions you may give your users.
 ```
