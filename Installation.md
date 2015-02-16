@@ -91,4 +91,4 @@ If all is well, you can begin regenerating the roads in the entire map. Open up 
 `/plot regenallroads`
 
 ## Example configuration:
-[https://github.com/IntellectualCrafters/PlotSquared/wiki/Example-configuration](Click here)
+[Click Here](https://github.com/IntellectualCrafters/PlotSquared/wiki/Example-configuration)
