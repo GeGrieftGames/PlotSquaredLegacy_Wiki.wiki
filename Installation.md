@@ -52,7 +52,12 @@ Examples:
 ####Option 2: Creating a world with Multiworld:
 `/mw create <world> PlotSquared`  
 
-####Option 3: Editing the generator using Bukkit.yml:
+####Option 3: Using the setup command (supports the new world types):
+ - Use the command: `/plot setup`
+
+When done, you will be prompted to set the generator. This is not required if you have not selected the default terrain type, or if you have Multiverse or MultiWorld installed.
+
+To set the generator:
 - navigate to you bukkit.yml file (in the root folder)
 - set the generator for the world under the "worlds"
 e.g.
