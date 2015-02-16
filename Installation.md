@@ -55,7 +55,7 @@ Examples:
 ####Option 3: Using the setup command (supports the new world types):
  - Use the command: `/plot setup`
 
-When done, you will be prompted to set the generator. This is not required if you have not selected the default terrain type, or if you have Multiverse or MultiWorld installed.
+When done, you will be prompted to set the generator. This IS REQUIRED if you have selected the DEFAULT terrain type AND you do not have Multiverse or MultiWorld installed.
 
 To set the generator:
 - navigate to you bukkit.yml file (in the root folder)
