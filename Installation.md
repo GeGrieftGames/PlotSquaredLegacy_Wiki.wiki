@@ -31,6 +31,8 @@ Sometimes PlotSquared will be unable to switch the generators for your plot worl
 If you have multiverse or multiworld, you can change the generator within the their respective configuration. Otherwise you will need to change the generator to "PlotSquared" in the "Bukkit.yml" which is located in your root folder.
 
 If you start the server without having switched over the generators, you may see a debug message saying: `Plot 'X;Z' in DB for world 'plotworld' does not exist! Please create this world, or remove the plots from the DB!`. This is a gentle reminder that you need to switch the generator over for a world. 
+#### Step 4: Optimizing your worlds:
+[See here](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction)
 ## World Creation
 #### [Click here for information on creating partial plot worlds](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)
 ####Option 1: Creating a world with Multiverse:
