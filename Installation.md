@@ -33,7 +33,7 @@ If you have multiverse or multiworld, you can change the generator within the th
 If you start the server without having switched over the generators, you may see a debug message saying: `Plot 'X;Z' in DB for world 'plotworld' does not exist! Please create this world, or remove the plots from the DB!`. This is a gentle reminder that you need to switch the generator over for a world. 
 ## World Creation
 #### [Click here for information on creating partial plot worlds](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)
-### Step 1: Create a world with Multiverse
+### Step 2: World creation
 ####Option 1: Creating a world with Multiverse:
 `/mv create <world> normal -g PlotSquared`
 
