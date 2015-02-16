@@ -23,5 +23,8 @@ This will move any plots outside a specified radius nearer to the origin (0,0).
 To check how many plots are outside a radius: `/plot condense <world> info <radius>`
  - It will also display the minimum radius you can specify.
  - If you already have thousands of plots outside your desired radius, it can take quite a long time.
+
+To run the task use: `/plot condense <world> start <radius>`
+
 #### World trim (intensive)
 The world trim function will attempt to delete as many chunks which contain no plots. It will drastically reduce the size of the world on disk. It is an intensive task, so it is recommended to run it only every week or so.
