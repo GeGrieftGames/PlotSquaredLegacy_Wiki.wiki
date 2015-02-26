@@ -59,7 +59,7 @@ Examples:
  - `/plot create <world> normal -g PlotSquared:h=64,main=5:2`
 
 ####Option 2: Creating a world with Multiworld:
-`/mw create <world> PlotSquared`  
+`/mw create <world> plugin:PlotSquared`  
 
 ####Option 3: Using the setup command (supports the new world types):
  - Use the command: `/plot setup`
