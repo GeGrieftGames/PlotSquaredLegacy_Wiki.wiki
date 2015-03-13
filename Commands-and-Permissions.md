@@ -151,7 +151,7 @@ The following are an example of some permissions you may give your users.
 ### Cluster commands
 |Command               |Description                                           |Permission                     |
 |:--------------------:|:--------------------------------|:---------------------:|
-| /plot cluster list `<mine`|`shared`|`world`|`all`|`unowned`|`unknown`|`forsale`|`<player>`|`<world>>` | list all clusters in your current world | plots.cluster.list |
+| /plot cluster list| list all clusters in your current world | plots.cluster.list |
 | /plot cluster create `<name>` `<id-bot>` `<id-top>` | create a plot cluster| plots.cluster.create |
 | /plot cluster sethome | set the home for a plot cluster | plots.cluster.sethome  |
 | /plot cluster delete [name] | delete a plot cluster | plots.cluster.delete |
