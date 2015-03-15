@@ -16,7 +16,7 @@ clear:
     days: 365
     enabled: false
 ```
-To enable it, set it to enabled, and set the expiry delay in days. This clears plots where the owner has been inactive (not logged on) for the amount of days specified.
+To enable it, set it to enabled, and set the expiry delay in days. This clears plots where the owner has been inactive (i.e. not logged on) for the amount of days specified.
 #### Plot condensation (Added in 2.7.5) (intensive)
 __This task is great in conjunction with the world trim function (see below)__
 This will move any plots outside a specified radius nearer to the origin (0,0). 
