@@ -45,5 +45,6 @@ An overview can be found on the [[commands and permissions]] page
 * [BiomeGenerator](http://www.spigotmc.org/resources/biomegenerator.1663//) (Generate natural biomes in your plots)
 * [PlotRankup](http://www.spigotmc.org/resources/plotrankup.1571/) (Plot rankup and approval system)
 * [VoxelSniperRegions](http://dev.bukkit.org/bukkit-plugins/vsr/) (used to restrict VoxelSniper to plots)
+* [HoloPlots](http://www.spigotmc.org/resources/holoplots.4880/) (display plot info on holograms)
 * [WorldEdit](http://dev.bukkit.org/bukkit-plugins/worldedit/) (can be restricted to plots)
 * [PlotMe](http://dev.bukkit.org/bukkit-plugins/plotme/) (for conversion purposes)
