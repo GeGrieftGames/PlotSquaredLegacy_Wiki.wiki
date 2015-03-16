@@ -5,6 +5,14 @@ The extensive flagging system allows you to do all sorts of things such as setti
 Setting a flag is easy, just use /plot set flag <flag> <value>. For a boolean flag, the value would either be 'true' or 'false'. 
 As an alias you can also use /plot set <flag> <value> 
 To bring up a list of flags use /plot set flag
+## Default flags
+You can set default flags per world in the `settings.yml`. Default flags will be present in each claimed plot unless a different value is manually set for that plot. Use the following to set default flags:
+```YML
+worlds:
+  <world>:
+    flags:
+      myflag: "my flag value"
+```
 ## Flag types:
 #### - String
 Accepts any letter, number, space, color codes, and a few symbols. 
