@@ -13,6 +13,7 @@ worlds:
     flags:
       myflag: "my flag value"
 ```
+*where `<world>` indicates the name of that plotworld.
 ## Flag types:
 #### - String
 Accepts any letter, number, space, color codes, and a few symbols. 
