@@ -1,6 +1,9 @@
 ##Customization
 ####[ - Translation](https://github.com/IntellectualCrafters/PlotSquared/wiki/translation)
 ####[ - Command aliases](https://github.com/IntellectualCrafters/PlotSquared/wiki/aliases)
+
+***
+
 ##World reduction
 ####[ - Border](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#world-border)
 ####[ - Expiry](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#plot-expiry)
