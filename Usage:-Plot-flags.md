@@ -25,6 +25,8 @@ Accepts `true` or `false`
 Accepts a positive whole number (can be large)
 #### - Interval
 Two sets of numbers e.g. `53 6` or `7 93`
+#### - UnsignedInteger
+A positive whole numer, e.g. `43`
 #### - BlockList
 A list of blocks e.g.
  - `7` for bedrock
@@ -49,6 +51,7 @@ The block list does not accept block names, only id and data.
  - [gamemode](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-gamemode)
  - [time](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-time)
  - [weather](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-weather)
+ - [mob-cap](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-mob-cap)
 
 ### Items
  - [item-drop](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-item-drop)
