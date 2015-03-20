@@ -4,4 +4,4 @@ UnsignedInteger
 ### Default Value
 Infinity
 ### Function
-Limits the amount of mobs allowed to be spawned within the plot based on the flag value.
+Limits the amount of creatures allowed to be spawned within the plot based on the flag value.
