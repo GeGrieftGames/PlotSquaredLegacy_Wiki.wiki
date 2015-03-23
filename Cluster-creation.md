@@ -8,9 +8,9 @@ Cluster creation can be somewhat tricky to understand the first time. The cluste
 Please login and travel to your new cluster world. The following command will be used to create a cluster:
 `/plot cluster create <name> <plot id 1> <plot id 2>`
 
-Name what you want to call the cluster
+`name`: what you want to call the cluster
 
-`plot id 1` - Is the first co-ordinate and must be smaller than `plot id 2`
+`plot id 1`: Is the first co-ordinate and must be smaller than `plot id 2`
 The id comes in the form `X;Z` e.g. `5;3`
 
 To calculate what the plot id would be for a location use the following formula:
