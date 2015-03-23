@@ -21,3 +21,6 @@ small `x` and `z` represents the minecraft x and z value respectively
 `Z' = 1 + (z / <plot_width + road_width>)`
 ```
  - You can find your plot width and road width within the `settings.yml`
+
+#### Notes
+Just entering `/plot cluster create` will display an estimate for your current plot id.
