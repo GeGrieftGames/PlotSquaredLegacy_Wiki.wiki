@@ -16,6 +16,8 @@ The id comes in the form `X;Z` e.g. `5;3`
 To calculate what the plot id would be for a location use the following formula:
 big `X'` and `Z'` represents the plot X and Z value respectively
 small `x` and `z` represents the minecraft x and z value respectively
+```
 `X' = 1 + (x / <plot_width + road_width>)`
 `Z' = 1 + (z / <plot_width + road_width>)`
+```
  - You can find your plot width and road width within the `settings.yml`
