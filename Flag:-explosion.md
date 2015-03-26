@@ -5,3 +5,5 @@ Boolean
 False
 ### Function
 If set to true, explosions will be allowed within the plot (We aren't sure why you would want creative plots being blown up, as then you would loose all your work, but oh well)
+
+This will not block TNT from entering/leaving the plot.
