@@ -2,8 +2,12 @@
 ####[API documentation](https://github.com/IntellectualCrafters/PlotSquared/wiki/Developer-documentation-(WIP))
 ####Installation
 [Initial setup](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#initial-setup)  
+######World Creation
 [PlotMe conversion](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#plotme-conversion-optional)  
-[World creation](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#world-creation)  
+[Standard Creation](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#world-creation)  
+[Augmented Partial](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)  
+[Augmented custom](https://github.com/IntellectualCrafters/PlotSquared/wiki/TerrainControl)
+######Further configuration
 [Road schematics](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#adding-road-schematics)  
 ####Commands
 [Base permissions](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#base-permissions)  
