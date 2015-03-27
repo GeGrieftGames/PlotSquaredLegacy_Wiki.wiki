@@ -1,7 +1,6 @@
+###### If you do not want to use a custom generator (e.g. default minecraft terrain) ONLY do step 2.
 ##Step 1: Create a world
-This will also work with any other generator you have, including a default minecraft world. I have just chosen to use TerrainControl for this tutorial.
-
-Please skip the following if you are not using a custom generator: (go to Step 2)
+This will also work with any other generator you have, including a nether/end minecraft world. I have just chosen to use TerrainControl for this tutorial.
 
 Create a world using TerrainControl as usual.
 See: https://github.com/MCTCP/TerrainControl/wiki
