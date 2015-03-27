@@ -1,8 +1,7 @@
 ## Useful classes
 [[PlotAPI|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/api/PlotAPI.java]]  
 [[FlagManager|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/FlagManager.java]]  
-[[PlotHelper|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/PlotHelper.java]]  
-[[PlayerFunctions|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/PlayerFunctions.java]]  
+[[MainUtil|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/MainUtil.java]]  
 [[SchematicHandler|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/SchematicHandler.java]]  
 [[UUIDHandler|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/UUIDHandler.java]]
 
@@ -10,7 +9,8 @@
 [[Getting an instance of PlotSquared]]    
 [[Adding a subcommand]]    
 [[Adding custom flags]]  
-[[Adding a custom world generator]] [ADVANCED]   
+[[Using the PlotAPI class]]  
+[[Adding a custom world generator]] [ADVANCED]    
 
 ##Developer Stuff
 [JDocs](http://git.plotworld.info/jdocs/) - API info  
