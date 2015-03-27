@@ -1,3 +1,4 @@
+####For full world augmentation, see [Here](https://github.com/IntellectualCrafters/PlotSquared/wiki/TerrainControl)
 #Description
 Augmented plot worlds is a new feature introduced in PlotSquared 2.6, it allows for clusters of plots to be generated within an otherwise normal world. The idea is that PlotSquared should only manage what is within these plot clusters.
 
