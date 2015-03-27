@@ -34,7 +34,12 @@ If you start the server without having switched over the generators, you may see
 #### Step 4: Optimizing your worlds:
 [See here](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction)
 ## World Creation
-#### [Click here for information on creating partial plot worlds](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)
+####[Tutorial: Custom Augmented](https://github.com/IntellectualCrafters/PlotSquared/wiki/TerrainControl)
+ - Tutorial for using a non PlotSquared generator such as TerrainControl  
+
+####[Tutorial: Partial Augmented](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)
+ - Tutorial for adding plot clusters to an existing world  
+
 #### Optional: Generate a world with a schematic already in the plot:
 Navigate to the following directory:
 `plugins\PlotSquared\schematics\GEN_ROAD_SCHEMATIC\<world>`
