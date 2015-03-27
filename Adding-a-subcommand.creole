@@ -22,14 +22,14 @@ public static class TestCommand extends SubCommand {
 
         // What happens when the command is executed:
         @Override
-        public boolean execute(Player plr, String ... args) {
-                if(!PlayerFunctions.isInPlot(plr)) {
-                        sendMessage(plr,  C.NOT_IN_PLOT);
-                        return true;
+        public boolean execute(PlotPlayer player, String ... args) {
+                Location loc = player.getLocation();
+                Plot plot = Plot plot1 = MainUtil.getPlot(loc);
+                if (plot1 == null) {
+                    return !sendMessage(player, C.NOT_IN_PLOT);
                 }
-                Plot plot = PlayerFunctions.getCurrentPlot(plr);
-                PlayerFunctions.sendMessage(plr, "You are in plot " + plot.getId().toString());
-                return true;
+                Plot plot = MainUtil.getCurrentPlot(plr);
+                return MainUtil.sendMessage(player, "You are in plot " + plot.getId().toString());
         }
 }
 ```
