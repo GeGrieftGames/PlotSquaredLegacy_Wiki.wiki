@@ -13,7 +13,7 @@
 [[Adding a custom world generator]] [ADVANCED]    
 
 ##Developer Stuff
-[JDocs](http://git.plotworld.info/jdocs/) - API info  
+[JDocs](http://ci.nixium.com/job/PlotSquared/javadoc) - API info  
 [Github](https://github.com/IntellectualCrafters/PlotSquared) - Source code
 
 >If you have made a tutorial, or an addon for PlotSquared, and want us to link it here, please create a ticket. We'd really appreciate it!
