@@ -1,5 +1,5 @@
 ##Step 1: Create a world
-This will also work with any other generator you have. I have just chosen to use TerrainControl.
+This will also work with any other generator you have, including a default minecraft world. I have just chosen to use TerrainControl for this tutorial.
 
 Create a world using TerrainControl as usual.
 See: https://github.com/MCTCP/TerrainControl/wiki
