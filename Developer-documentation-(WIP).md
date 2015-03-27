@@ -10,7 +10,7 @@
 [[Adding a subcommand]]    
 [[Adding custom flags]]  
 [[Using the PlotAPI class]]  
-[[Adding a custom world generator]] [ADVANCED]    
+[[Adding a custom world generator]] [OUTDATED]    
 
 ##Developer Stuff
 [JDocs](http://ci.nixium.com/job/PlotSquared/javadoc) - API info  
