@@ -1,4 +1,6 @@
-#Step 1: Create a TerrainControl world
+#Step 1: Create a world
+This will also work with any other generator you have. I have just chosen to use TerrainControl.
+
 Create a world using TerrainControl as usual.
 See: https://github.com/MCTCP/TerrainControl/wiki
 #Step 2: Recognize with PlotSquared
