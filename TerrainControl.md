@@ -1,6 +1,8 @@
 ##Step 1: Create a world
 This will also work with any other generator you have, including a default minecraft world. I have just chosen to use TerrainControl for this tutorial.
 
+Please skip the following if you are not using a custom generator: (go to Step 2)
+
 Create a world using TerrainControl as usual.
 See: https://github.com/MCTCP/TerrainControl/wiki
 ##Step 2: Recognize with PlotSquared
