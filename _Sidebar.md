@@ -11,8 +11,20 @@
 [Main commands](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#permissions)  
 [Cluster commands](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#cluster-commands)  
 ####Usage
-[Customization](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage#customization)  
-[World reduction](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage#world-reduction)  
-[World types](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage#world-types-in-progress)  
-[Schematics](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage#schematics)  
-[Plot](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage#plot)  
+######Customization
+[Translation](https://github.com/IntellectualCrafters/PlotSquared/wiki/translation)  
+[Command aliases](https://github.com/IntellectualCrafters/PlotSquared/wiki/aliases)
+######World reduction
+[Border](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#world-border)  
+[Expiry](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#plot-expiry)  
+[Condensation](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#plot-condensation-added-in-275-intensive)  
+[Trim](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#world-trim-intensive)  
+######World types
+[Cluster](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)  
+######Schematics
+[on Claim](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Schematic-on-claim)  
+[exporting](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Schematic-export)  
+######Plot 
+[Merging](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Plot-merging)  
+[Tiers](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Plot-tiers)  
+[Flags](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Plot-flags)  
