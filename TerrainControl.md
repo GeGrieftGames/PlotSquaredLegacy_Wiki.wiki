@@ -25,3 +25,5 @@ Otherwise, you can do it the long way:
 
 You should be done now, however if it doesn't work ingame, please create a ticket.
 
+##Image
+![http://i.imgur.com/hNymF10.jpg](http://i.imgur.com/hNymF10.jpg)
