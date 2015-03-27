@@ -1,9 +1,9 @@
-#Step 1: Create a world
+##Step 1: Create a world
 This will also work with any other generator you have. I have just chosen to use TerrainControl.
 
 Create a world using TerrainControl as usual.
 See: https://github.com/MCTCP/TerrainControl/wiki
-#Step 2: Recognize with PlotSquared
+##Step 2: Recognize with PlotSquared
 #### Clusters
 If you only want clusters, see the cluster tutorial:
 https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds
@@ -13,7 +13,7 @@ https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds
  - Choose "Augmented" as the world type
  - Complete the setup
 
-#Step 3: Regenerate your world
+##Step 3: Regenerate your world
 If you are using multiverse, I think there may be a command for this. Possibly `/mv regen` ?
 
 Otherwise, you can do it the long way:
