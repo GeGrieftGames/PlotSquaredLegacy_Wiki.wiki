@@ -7,7 +7,7 @@
 [Standard Creation](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#world-creation)  
 [Augmented Partial](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)  
 [Augmented custom](https://github.com/IntellectualCrafters/PlotSquared/wiki/TerrainControl)
-######Further configuration
+######Further installation
 [Road schematics](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#adding-road-schematics)  
 ####Commands
 [Base permissions](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#base-permissions)  
