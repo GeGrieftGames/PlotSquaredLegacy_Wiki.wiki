@@ -21,8 +21,8 @@ Please make sure you have completed the steps above
 _(For conversion of more than 5000 plots we recommend you use MySQL)_
  - If you are upgrading PlotMe, please wait until after it has updated its database to install PlotSquared _(i.e. run the server with the new PlotMe, and let it do it's thing for a bit)_
 
-#### Step 1: Install PlotSquared
-once you start your server with it, PlotMe conversion will automatically take place. PlotSquared will automatically indicate when the conversion process is complete. If you are having any issues with it taking too long, please tell us.
+#### Step 1: Install PlotSquared/Delete PlotMe.jar
+Replace your PlotMe.jar with PlotSquared.jar. Once you start your server with it, PlotMe conversion will automatically take place. PlotSquared will automatically indicate when the conversion process is complete. If you are having any issues with it taking too long, please tell us.
 #### Step 2: Deleting PlotMe
 Stop your server and delete that pesky "PlotMe.jar".
 #### Step 3: Switching Generators
