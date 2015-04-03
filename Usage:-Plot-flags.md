@@ -77,7 +77,7 @@ The block list does not accept block names, only id and data.
  - [vehicle-use](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-vehicle-use)
  - [vehicle-place](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-vehicle-place)
  - [vehicle-break](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-vehicle-break)
- 
+ - [redstone](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-redstone) 
 ### Block protection (list based)
  - [place](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-place)
  - [break](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-break)
