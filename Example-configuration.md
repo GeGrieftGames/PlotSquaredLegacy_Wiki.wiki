@@ -11,8 +11,6 @@ e.g. Auto claiming a mega plot of 2x2 or 1x4 will result in an area of 4
 If to force use the newer plot clearing algorithm (/plot debugclear). Should be stable for 1.7.10 / 1.8.3, however mostly untested for other versions of Bukkit. This is used in any generator that doesn't provide it's own clearing algorithm
 #### clear.auto
 See: https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#plot-expiry
-  fastmode: false
-  auto:
 #### clear.check-disk
 If to use the timestamp on disk (slower) rather than checking the cache first
 #### clear.'on'.ban
