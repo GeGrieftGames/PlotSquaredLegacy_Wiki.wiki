@@ -1,8 +1,8 @@
-#### version: 2.9.5
+#### version
 The version. Useful so we know what version you are using if you provide us with the settings.yml
 #### schematics.save_path
 The path to save the schematics. If preceded by a slash `/` root will be the drive. Else root is the server root. So for the PlotSquared schematics folder use `plugins/PlotSquared/schematics`
-#### uuid:.read-from-disk
+#### uuid.read-from-disk
 ff set to true, the UUIDs will be fetched through the Bukkit API rather than the PlotSquared cache. It's Best to leave this false unless you know what you are doing
 #### claim.max-auto-area
 The maximum number of plots allowed to be claimed at once (inclusive). 
