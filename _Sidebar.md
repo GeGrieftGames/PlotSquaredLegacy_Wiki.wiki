@@ -9,6 +9,10 @@
 [Augmented custom](https://github.com/IntellectualCrafters/PlotSquared/wiki/TerrainControl)
 ######Further installation
 [Road schematics](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#adding-road-schematics)  
+[settings.yml](https://github.com/IntellectualCrafters/PlotSquared/wiki/Example-configuration)
+[PlotSquared.use_THIS.yml](https://github.com/IntellectualCrafters/PlotSquared/wiki/translations)
+[style.yml](https://github.com/IntellectualCrafters/PlotSquared/wiki/styles)
+[templates](https://github.com/IntellectualCrafters/PlotSquared/wiki/templates)
 ####Commands
 [Base permissions](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#base-permissions)  
 [Bypass permissions](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#admin-bypass-permissions)  
