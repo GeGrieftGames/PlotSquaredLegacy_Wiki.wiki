@@ -1,85 +1,63 @@
-``` yml
-version: 1
-schematics:
-  save_path: /var/www/schematics
-uuid:
-  read-from-disk: false
-claim:
-  max-auto-area: 4
-max_plots: 256
-console:
-  color: true
-teleport:
-  on_login: false
-  delay: 5
-debug: true
-clusters:
-  enabled: false
-mob_pathfinding: true
-auto_update: false
-worldedit:
-  require-selection-in-mask: true
-plotme-convert:
-  enabled: true
-kill_road_mobs: false
-metrics: true
-plotme-alias: false
-clear:
-  'on':
-    ban: false
-  check-disk: false
+#### version: 2.9.5
+The version. Useful so we know what version you are using if you provide us with the settings.yml
+#### schematics.save_path
+The path to save the schematics. If preceded by a slash `/` root will be the drive. Else root is the server root. So for the PlotSquared schematics folder use `plugins/PlotSquared/schematics`
+#### uuid:.read-from-disk
+ff set to true, the UUIDs will be fetched through the Bukkit API rather than the PlotSquared cache. It's Best to leave this false unless you know what you are doing
+#### claim.max-auto-area
+The maximum number of plots allowed to be claimed at once (inclusive). 
+e.g. Auto claiming a mega plot of 2x2 or 1x4 will result in an area of 4
+#### clear.fastmode
+If to force use the newer plot clearing algorithm (/plot debugclear). Should be stable for 1.7.10 / 1.8.3, however mostly untested for other versions of Bukkit. This is used in any generator that doesn't provide it's own clearing algorithm
+#### clear.auto
+See: https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#plot-expiry
+  fastmode: false
   auto:
-    days: -1
-    enabled: false
-titles: true
-UUID:
-  offline: false
-worlds:
-  plotworld:
-    plot:
-      height: 54
-      size: 64
-      filling:
-      - '1:0'
-      floor:
-      - '2:0'
-      biome: FOREST
-      auto_merge: false
-      bedrock: true
-    wall:
-      block: '44:0'
-      block_claimed: '44:1'
-      filling: '1:0'
-      height: 72
-    road:
-      width: 1
-      height: 200
-      block: '155:0'
-    generator:
-      type: 1
-      terrain: 2
-      plugin: PlotSquared
-    event:
-      spawn:
-        breeding: false
-        egg: false
-        custom: true
-      pvp: false
-      pve: false
-    economy:
-      use: false
-      prices:
-        claim: 100.0
-        sell: 75.0
-        merge: 100.0
-    world:
-      border: false
-    schematic:
-      file: 'null'
-      on_claim: false
-      specify_on_claim: false
-    chat:
-      enabled: false
-    flags: {}
-    natural_mob_spawning: false
-```
+#### clear.check-disk
+If to use the timestamp on disk (slower) rather than checking the cache first
+#### clear.'on'.ban
+If to clear plots when a player is banned
+#### max_plots
+The range permissions are checked for how many plots a player can have
+i.e. `plots.plot.<x>`
+#### console.color
+If color is used in the console
+#### teleport.on_login
+If to teleport you to your plot on login
+#### teleport.delay
+If to implement a delay before you can teleport. This is cancelled if you are moving or being attacked.
+#### debug
+If to display debug information during startup or when something goes wrong. Usually  best to leave on.
+#### clusters.enabled
+Will allow plots to be created within clusters, and clusters to be formed in existing plot worlds.
+#### auto_update
+CURRENTLY BROKEN
+#### plotme-convert.enabled
+If to convert from PlotMe on startup
+#### plotme-convert.cache-uuids
+If to cache UUIDs from PlotMe DB on startup. This does not require the conversion process to be enabled.
+#### confirmation.<command>
+Will enable command confirmation for a specific command. Confirmation will be bypassed with `plots.confirm.bypass`
+#### kill_road_mobs
+If enabled, will run a task to automatically clear mobs from the road every 20 ticks (1 second)
+#### cache.permissions
+If to cache player permissions (faster). Players must relog or change world for new PlotSquared permissions to reliably take effect.
+#### metrics
+If to send anonymous statistics to mcstats.org
+For what is collected, see: mcstats.org/plugin/PlotSquared
+#### plotme-alias
+If to allow use of /plotme
+This will not mimic any sub commands. Use the `commands.yml` for control over command aliases:
+https://github.com/IntellectualCrafters/PlotSquared/wiki/aliases
+#### mob_pathfinding
+PERMANENTLY DISABLED as people were complaining about lag caused by enabling it.
+mob_pathfinding: true
+#### worldedit.require-selection-in-mask
+If to notify users and block worldedit commands instantly if pos1/pos2 is not within the mask.
+#### protection.tnt-listener.enabled
+If to enable the listener for TNT cannon protection
+#### titles
+The default value for plot titles (that big text that pops up on the screen)
+`true` means titles are enabled in plots by default.
+##### UUID.offline
+If you want to force PlotSquared to use offline UUIDs. Leave this as it is if you want PlotSquared to auto-detect your UUID options. Versions of Bukkit that do not support UUIDs will automatically be in offline mode.
