@@ -98,7 +98,7 @@ To test the schematic (recommended), stand in some other road not part of the sc
 `/plot debugroadregen`
 
 
-If all is well, you can begin regenerating the roads in the entire map. Open up your console and execute the following command (this may take a while):
+If all is well, you can begin regenerating the roads in the entire map. Open up your console and execute the following command (this may take a while / also causes lag spikes):
 
 `/plot regenallroads`
 ## Example configuration:
