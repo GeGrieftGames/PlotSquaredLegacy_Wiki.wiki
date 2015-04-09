@@ -9,6 +9,7 @@
 ####[ - Expiry](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#plot-expiry)
 ####[ - Condensation](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#plot-condensation-added-in-275-intensive)
 ####[ - Trim](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#world-trim-intensive)
+####[ - ChunkProcessor](https://github.com/IntellectualCrafters/PlotSquared/wiki/Chunk-processor)
 
 ***
 
