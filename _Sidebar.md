@@ -22,7 +22,7 @@
 ######Customization
 [Translation](https://github.com/IntellectualCrafters/PlotSquared/wiki/translation)  
 [Command aliases](https://github.com/IntellectualCrafters/PlotSquared/wiki/aliases)
-######World reduction
+######World optimization
 [Border](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#world-border)  
 [Expiry](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#plot-expiry)  
 [Condensation](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#plot-condensation-added-in-275-intensive)  
