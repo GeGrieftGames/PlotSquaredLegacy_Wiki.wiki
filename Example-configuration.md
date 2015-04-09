@@ -1,5 +1,8 @@
 #### version
 The version. Useful so we know what version you are using if you provide us with the settings.yml
+#### chunk-processor
+See here:
+https://github.com/IntellectualCrafters/PlotSquared/wiki/Chunk-processor
 #### schematics.save_path
 The path to save the schematics. If preceded by a slash `/` root will be the drive. Else root is the server root. So for the PlotSquared schematics folder use `plugins/PlotSquared/schematics`
 #### uuid.read-from-disk
@@ -57,5 +60,5 @@ If to enable the listener for TNT cannon protection
 #### titles
 The default value for plot titles (that big text that pops up on the screen)
 `true` means titles are enabled in plots by default.
-##### UUID.offline
+#### UUID.offline
 If you want to force PlotSquared to use offline UUIDs. Leave this as it is if you want PlotSquared to auto-detect your UUID options. Versions of Bukkit that do not support UUIDs will automatically be in offline mode.
