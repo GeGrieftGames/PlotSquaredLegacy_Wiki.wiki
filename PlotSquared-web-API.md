@@ -1,3 +1,10 @@
+|Contents|  
+|--------|
+|[worlds](https://github.com/IntellectualCrafters/PlotSquared/wiki/PlotSquared-web-API#worlds)|
+|[uuids](https://github.com/IntellectualCrafters/PlotSquared/wiki/PlotSquared-web-API#uuids)|
+|[plots](https://github.com/IntellectualCrafters/PlotSquared/wiki/PlotSquared-web-API#plots)|
+|[unimplemented](https://github.com/IntellectualCrafters/PlotSquared/wiki/PlotSquared-web-API#unimplemented)|
+
 ### WORLDS
 
 ###### METHOD
