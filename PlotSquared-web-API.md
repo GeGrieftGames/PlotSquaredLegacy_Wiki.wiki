@@ -1,12 +1,17 @@
 ### WORLDS
+
 ###### METHOD
 GET
+
 ###### PATH
 /worlds
+
 ###### PARAMETERS
  - `world=<name>`
+
 ###### EXAMPLE
 /worlds?world=plotworld
+
 ###### RESULT
 ``` JSON
 [{
@@ -37,10 +42,13 @@ GET
 }]
 ```
 ### PLOTS
+
 ###### METHOD
 GET
+
 ###### PATH
 /plots
+
 ###### PARAMETERS
  - `world=<world>`
  - `id=<X;Z>`
@@ -52,8 +60,10 @@ GET
  - `cluster=<cluster>`
  - `alias=<alias>`
  - `merged=<true|false>`
+
 ###### EXAMPLE
 /plots?world=plotworld
+
 ###### RESULT
 ``` JSON
 [
@@ -366,15 +376,20 @@ e.g. 2
 }]
 ```
 ### UUIDS
+
 ###### METHOD
 GET
+
 ###### PATH
 /uuids
+
 ###### PARAMETERS
  - `<uuid>`
  - `<name>`
+
 ###### EXAMPLE
 /uuid?Empire92&invalid&5972a1ee-c42e-3b97-b71e-17d403a6a9b9
+
 ###### RESULT
 ``` JSON
 
