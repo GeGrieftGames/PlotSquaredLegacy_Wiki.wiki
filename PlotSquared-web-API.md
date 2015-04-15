@@ -41,6 +41,42 @@ GET
  "auto-merge": false
 }]
 ```
+### UUIDS
+
+###### METHOD
+GET
+
+###### PATH
+/uuids
+
+###### PARAMETERS
+ - `<uuid>`
+ - `<name>`
+
+###### EXAMPLE
+/uuid?Empire92&invalid&5972a1ee-c42e-3b97-b71e-17d403a6a9b9
+
+###### RESULT
+``` JSON
+
+[
+ {
+  "input": "Empire92",
+  "name": "Empire92",
+  "uuid": "5972a1ee-c42e-3b97-b71e-17d403a6a9b9"
+ },
+ {
+  "input": "invalid",
+  "name": "invalid",
+  "uuid": ""
+ },
+ {
+  "input": "5972a1ee-c42e-3b97-b71e-17d403a6a9b9",
+  "name": "Empire92",
+  "uuid": "5972a1ee-c42e-3b97-b71e-17d403a6a9b9"
+ }
+]
+```
 ### PLOTS
 
 ###### METHOD
@@ -353,8 +389,8 @@ GET
 ]
 ```
 e.g. 2
+for `/plots?world=plot&id=50;50`
 ``` JSON
-
 [{
  "id": {
   "y": 50,
@@ -374,42 +410,6 @@ e.g. 2
  "world": "plot",
  "helpers": []
 }]
-```
-### UUIDS
-
-###### METHOD
-GET
-
-###### PATH
-/uuids
-
-###### PARAMETERS
- - `<uuid>`
- - `<name>`
-
-###### EXAMPLE
-/uuid?Empire92&invalid&5972a1ee-c42e-3b97-b71e-17d403a6a9b9
-
-###### RESULT
-``` JSON
-
-[
- {
-  "input": "Empire92",
-  "name": "Empire92",
-  "uuid": "5972a1ee-c42e-3b97-b71e-17d403a6a9b9"
- },
- {
-  "input": "invalid",
-  "name": "invalid",
-  "uuid": ""
- },
- {
-  "input": "5972a1ee-c42e-3b97-b71e-17d403a6a9b9",
-  "name": "Empire92",
-  "uuid": "5972a1ee-c42e-3b97-b71e-17d403a6a9b9"
- }
-]
 ```
 ### UNIMPLEMENTED
  - clusters
