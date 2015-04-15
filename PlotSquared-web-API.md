@@ -42,28 +42,359 @@ GET
 ###### PATH
 /plots
 ###### PARAMETERS
- - world=<world>
- - 
- - 
- - 
+ - `world=<world>`
+ - `id=<X;Z>`
+ - `owner=<name|uuid>`
+ - `trusted=<name|uuid>`
+ - `helpers=<name|uuid>`
+ - `denied=<name|uuid>`
+ - `allowed=<name|uuid>`
+ - `cluster=<cluster>`
+ - `alias=<alias>`
+ - `merged=<true|false>`
 ###### EXAMPLE
-/worlds?world=plotworld
+/plots?world=plotworld
 ###### RESULT
 ``` JSON
-
+[
+ {
+  "ownerUUID": "00000001-0001-0003-0003-000000000007",
+  "id": {
+   "y": 18,
+   "x": 22
+  },
+  "home": {
+   "z": 0,
+   "y": 0,
+   "x": 0
+  },
+  "ownerName": "*",
+  "trusted": [],
+  "flags": [],
+  "alias": "",
+  "denied": [],
+  "merged": false,
+  "world": "plot",
+  "helpers": ["5972a1ee-c42e-3b97-b71e-17d403a6a9b9"]
+ },
+ {
+  "ownerUUID": "5972a1ee-c42e-3b97-b71e-17d403a6a9b9",
+  "id": {
+   "y": 19,
+   "x": 23
+  },
+  "home": {
+   "z": 0,
+   "y": 0,
+   "x": 0
+  },
+  "ownerName": "Empire92",
+  "trusted": [],
+  "flags": [],
+  "alias": "",
+  "denied": [],
+  "merged": false,
+  "world": "plot",
+  "helpers": []
+ },
+ {
+  "ownerUUID": "5972a1ee-c42e-3b97-b71e-17d403a6a9b9",
+  "id": {
+   "y": 21,
+   "x": 24
+  },
+  "home": {
+   "z": 0,
+   "y": 0,
+   "x": 0
+  },
+  "ownerName": "Empire92",
+  "trusted": [],
+  "flags": [],
+  "alias": "",
+  "denied": [],
+  "merged": false,
+  "world": "plot",
+  "helpers": []
+ },
+ {
+  "ownerUUID": "5972a1ee-c42e-3b97-b71e-17d403a6a9b9",
+  "id": {
+   "y": 19,
+   "x": 24
+  },
+  "home": {
+   "z": 0,
+   "y": 0,
+   "x": 0
+  },
+  "ownerName": "Empire92",
+  "trusted": [],
+  "flags": [],
+  "alias": "",
+  "denied": [],
+  "merged": false,
+  "world": "plot",
+  "helpers": []
+ },
+ {
+  "ownerUUID": "00000001-0001-0003-0003-000000000007",
+  "id": {
+   "y": 3,
+   "x": 3
+  },
+  "home": {
+   "z": 0,
+   "y": 0,
+   "x": 0
+  },
+  "ownerName": "*",
+  "trusted": [],
+  "flags": ["animal-interact:true"],
+  "alias": "",
+  "denied": [],
+  "merged": false,
+  "world": "plot",
+  "helpers": []
+ },
+ {
+  "ownerUUID": "5972a1ee-c42e-3b97-b71e-17d403a6a9b9",
+  "id": {
+   "y": 20,
+   "x": 23
+  },
+  "home": {
+   "z": 0,
+   "y": 0,
+   "x": 0
+  },
+  "ownerName": "Empire92",
+  "trusted": [],
+  "flags": [
+   "mob-cap:10",
+   "explosion:true"
+  ],
+  "alias": "",
+  "denied": [],
+  "merged": false,
+  "world": "plot",
+  "helpers": []
+ },
+ {
+  "ownerUUID": "5972a1ee-c42e-3b97-b71e-17d403a6a9b9",
+  "id": {
+   "y": 19,
+   "x": 22
+  },
+  "home": {
+   "z": 0,
+   "y": 0,
+   "x": 0
+  },
+  "ownerName": "Empire92",
+  "trusted": [],
+  "flags": ["forcefield:true"],
+  "alias": "",
+  "denied": [],
+  "merged": false,
+  "world": "plot",
+  "helpers": []
+ },
+ {
+  "ownerUUID": "5972a1ee-c42e-3b97-b71e-17d403a6a9b9",
+  "id": {
+   "y": 21,
+   "x": 23
+  },
+  "home": {
+   "z": 0,
+   "y": 0,
+   "x": 0
+  },
+  "ownerName": "Empire92",
+  "trusted": [],
+  "flags": [],
+  "alias": "",
+  "denied": [],
+  "merged": false,
+  "world": "plot",
+  "helpers": []
+ },
+ {
+  "ownerUUID": "00000001-0001-0003-0003-000000000007",
+  "id": {
+   "y": 14,
+   "x": 22
+  },
+  "home": {
+   "z": 0,
+   "y": 0,
+   "x": 0
+  },
+  "ownerName": "*",
+  "trusted": [],
+  "flags": [],
+  "alias": "",
+  "denied": [],
+  "merged": false,
+  "world": "plot",
+  "helpers": []
+ },
+ {
+  "ownerUUID": "00000001-0001-0003-0003-000000000007",
+  "id": {
+   "y": 15,
+   "x": 23
+  },
+  "home": {
+   "z": 0,
+   "y": 0,
+   "x": 0
+  },
+  "ownerName": "*",
+  "trusted": [],
+  "flags": [],
+  "alias": "",
+  "denied": [],
+  "merged": true,
+  "world": "plot",
+  "helpers": []
+ },
+ {
+  "ownerUUID": "5972a1ee-c42e-3b97-b71e-17d403a6a9b9",
+  "id": {
+   "y": 14,
+   "x": 21
+  },
+  "home": {
+   "z": 0,
+   "y": 0,
+   "x": 0
+  },
+  "ownerName": "Empire92",
+  "trusted": [],
+  "flags": [],
+  "alias": "",
+  "denied": [],
+  "merged": false,
+  "world": "plot",
+  "helpers": []
+ },
+ {
+  "ownerUUID": "00000001-0001-0003-0003-000000000007",
+  "id": {
+   "y": 14,
+   "x": 23
+  },
+  "home": {
+   "z": 0,
+   "y": 0,
+   "x": 0
+  },
+  "ownerName": "*",
+  "trusted": [],
+  "flags": [],
+  "alias": "",
+  "denied": [],
+  "merged": true,
+  "world": "plot",
+  "helpers": ["5972a1ee-c42e-3b97-b71e-17d403a6a9b9"]
+ },
+ {
+  "ownerUUID": "5972a1ee-c42e-3b97-b71e-17d403a6a9b9",
+  "id": {
+   "y": 20,
+   "x": 24
+  },
+  "home": {
+   "z": 0,
+   "y": 0,
+   "x": 0
+  },
+  "ownerName": "Empire92",
+  "trusted": [],
+  "flags": [],
+  "alias": "",
+  "denied": [],
+  "merged": false,
+  "world": "plot",
+  "helpers": []
+ },
+ {
+  "ownerUUID": "5972a1ee-c42e-3b97-b71e-17d403a6a9b9",
+  "id": {
+   "y": 4,
+   "x": 3
+  },
+  "home": {
+   "z": 0,
+   "y": 0,
+   "x": 0
+  },
+  "ownerName": "Empire92",
+  "trusted": [],
+  "flags": [],
+  "alias": "",
+  "denied": [],
+  "merged": false,
+  "world": "plot",
+  "helpers": []
+ }
+]
 ```
-### PLOTS
+e.g. 2
+``` JSON
+
+[{
+ "id": {
+  "y": 50,
+  "x": 50
+ },
+ "home": {
+  "z": 0,
+  "y": 0,
+  "x": 0
+ },
+ "ownerName": "",
+ "trusted": [],
+ "flags": [],
+ "alias": "",
+ "denied": [],
+ "merged": false,
+ "world": "plot",
+ "helpers": []
+}]
+```
+### UUIDS
 ###### METHOD
 GET
 ###### PATH
-/plots
+/uuids
 ###### PARAMETERS
- - world
+ - `<uuid>`
+ - `<name>`
 ###### EXAMPLE
-/worlds?world=plotworld
+/uuid?Empire92&invalid&5972a1ee-c42e-3b97-b71e-17d403a6a9b9
 ###### RESULT
 ``` JSON
 
+[
+ {
+  "input": "Empire92",
+  "name": "Empire92",
+  "uuid": "5972a1ee-c42e-3b97-b71e-17d403a6a9b9"
+ },
+ {
+  "input": "invalid",
+  "name": "invalid",
+  "uuid": ""
+ },
+ {
+  "input": "5972a1ee-c42e-3b97-b71e-17d403a6a9b9",
+  "name": "Empire92",
+  "uuid": "5972a1ee-c42e-3b97-b71e-17d403a6a9b9"
+ }
+]
 ```
 ### UNIMPLEMENTED
  - clusters
