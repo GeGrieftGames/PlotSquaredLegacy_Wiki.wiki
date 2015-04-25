@@ -23,15 +23,14 @@ _(For conversion of more than 5000 plots we recommend you use MySQL)_
 
 #### Step 1: Install PlotSquared/Delete PlotMe.jar
 Replace your PlotMe.jar with PlotSquared.jar. Once you start your server with it, PlotMe conversion will automatically take place. PlotSquared will automatically indicate when the conversion process is complete. If you are having any issues with it taking too long, please tell us.
-#### Step 2: Deleting PlotMe
-Stop your server and delete that pesky "PlotMe.jar".
-#### Step 3: Switching Generators
+
+#### Step 2: Switching Generators
 Sometimes PlotSquared will be unable to switch the generators for your plot worlds. If this is the case, you will need to manually switch the generator over while the server is stopped. 
 
 If you have multiverse or multiworld, you can change the generator within the their respective configuration. Otherwise you will need to change the generator to "PlotSquared" in the "Bukkit.yml" which is located in your root folder.
 
 If you start the server without having switched over the generators, you may see a debug message saying: `Plot 'X;Z' in DB for world 'plotworld' does not exist! Please create this world, or remove the plots from the DB!`. This is a gentle reminder that you need to switch the generator over for a world. 
-#### Step 4: Optimizing your worlds:
+#### Step 3: Optimizing your worlds:
 [See here](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction)
 ## World Creation
 ####[Tutorial: Custom Augmented](https://github.com/IntellectualCrafters/PlotSquared/wiki/TerrainControl)
