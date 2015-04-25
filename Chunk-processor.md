@@ -1,6 +1,8 @@
 ### Disclaimer
 This is a new feature, not a magical solution to all your problems. The chunk processor isn't perfect, and it is your fault if it fails to mitigate crashes / corrupt chunks and the likes (Although feel free to create a ticket if you think it's something it could prevent in future).
 
+It is however very efficient, and will hardly leave a footprint when there are no chunks to process.
+
 ### Overview
 The chunk processor will process chunks before they are saved / loaded from disk. It is lightweight at the moment with the following capabilities:
  - Clear entities if a dangerous amount is detected
