@@ -1,5 +1,5 @@
 ### Disclaimer
-This is a new feature, not a magical solution to all your problems. The chunk processor isn't perfect, and it is your fault if it fails to mitigate crashes / corrupt chunks and the likes (Although feel free to create a ticket if you think it's something it could prevent in future).
+This is a new feature, not a magical solution to all your problems. The chunk processor isn't perfect, and it is your fault if it fails to prevent lag / crashes (Although feel free to create a ticket if you think it's something it could prevent in future).
 
 It is however very efficient, and will hardly leave a footprint when there are no chunks to process.
 
