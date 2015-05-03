@@ -5,7 +5,7 @@ PlotSquared is made to be fast.
  - Plot auto doesn't lag or crash the server
  - Much faster chunk generation, plot moving, swapping + everything
  - Supports huge plot sizes (e.g. 1024x1024)
- - Runs well with hundreds of thousands of plots
+ - Works with hundreds of thousands of plots
 
 ## Reduce lag
  - Plot purging and old plot removal
