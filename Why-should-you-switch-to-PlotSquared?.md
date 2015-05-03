@@ -4,7 +4,7 @@ PlotSquared is made to be fast.
  - (async) Clear plots more than 800 times faster than PlotMe
  - Plot auto doesn't lag or crash the server
  - Much faster chunk generation, plot moving, swapping + everything
- - Supports huge plot sizes (1024x1024 works well)
+ - Supports huge plot sizes (e.g. 1024x1024)
  - Runs well with hundreds of thousands of plots
 
 ## Reduce lag
