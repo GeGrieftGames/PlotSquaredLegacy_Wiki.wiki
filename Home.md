@@ -42,6 +42,7 @@ An overview can be found on the [[commands and permissions]] page
 * [PlotWebPHP](http://empcraft.com/plotsquared/plotwebphp.zip) (PlotSquared web interface)
 * [Plot2Dynmap](http://www.spigotmc.org/resources/plot2dynmap.1292/) (required for dynmap integration)
 * [AdvPlots](http://www.spigotmc.org/resources/advplots-%CE%B2.1500/) (For schematic based world generation)
+* [BasicPlots](http://www.spigotmc.org/resources/basicplots.6901/)
 * [BiomeGenerator](http://www.spigotmc.org/resources/biomegenerator.1663//) (Generate natural biomes in your plots)
 * [PlotRankup](http://www.spigotmc.org/resources/plotrankup.1571/) (Plot rankup and approval system)
 * [VoxelSniperRegions](http://dev.bukkit.org/bukkit-plugins/vsr/) (used to restrict VoxelSniper to plots)
