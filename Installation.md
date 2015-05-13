@@ -46,6 +46,7 @@ You may need to create the directories if they do not exist (case sensitive).
  - Replace `<world>` with the name of your world
 
 Put a schematic called `plot.schematic` in the folder, then generate the world (see below).
+_Note: the schematic pastes from the plot height defined in the settings.yml_
 ####Option 1: Creating a world with Multiverse:
 `/mv create <world> normal -g PlotSquared`
 
