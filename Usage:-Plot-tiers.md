@@ -1,8 +1,8 @@
 ##Description
 Plots have 4 tiers of permissions. Each tier has varying levels of control and ability to interact with the plot:
  - [Owner](https://github.com/IntellectualCrafters/PlotSquared/wiki/tier:-owner)
- - [Helper](https://github.com/IntellectualCrafters/PlotSquared/wiki/tier:-helper)
  - [Trusted](https://github.com/IntellectualCrafters/PlotSquared/wiki/tier:-trusted)
+ - [Member](https://github.com/IntellectualCrafters/PlotSquared/wiki/tier:-member)
  - [Denied](https://github.com/IntellectualCrafters/PlotSquared/wiki/tier:-denied)
 
 ###Owner
@@ -12,12 +12,12 @@ Plots have 4 tiers of permissions. Each tier has varying levels of control and a
  - Deleting the plot
  - etc.
 
-###Helper
+###Trusted
  - Can teleport to the plot
  - Place / break blocks
  - WorldEdit
 
-###Trusted
+###Member
  - Place / break blocks while owner is online
  - can teleport to the plot
 
