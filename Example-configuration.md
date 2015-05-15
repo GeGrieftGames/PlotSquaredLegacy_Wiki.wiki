@@ -21,6 +21,8 @@ If to clear plots when a player is banned
 #### max_plots
 The range permissions are checked for how many plots a player can have
 i.e. `plots.plot.<x>`
+
+_Note: The limit permission node is either global or per world depending on the value of `global_limits`_
 #### console.color
 If color is used in the console
 #### teleport.on_login
