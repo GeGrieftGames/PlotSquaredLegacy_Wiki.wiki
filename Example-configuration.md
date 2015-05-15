@@ -60,5 +60,7 @@ If to enable the listener for TNT cannon protection
 #### titles
 The default value for plot titles (that big text that pops up on the screen)
 `true` means titles are enabled in plots by default.
+#### global_limits
+If enabled, the plot limit for players is global i.e. When checking how many plots a user is allowed, the sum is from all worlds on the server.
 #### UUID.offline
 If you want to force PlotSquared to use offline UUIDs. Leave this as it is if you want PlotSquared to auto-detect your UUID options. Versions of Bukkit that do not support UUIDs will automatically be in offline mode.
