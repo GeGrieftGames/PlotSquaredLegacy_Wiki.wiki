@@ -48,6 +48,5 @@ An overview can be found on the [[commands and permissions]] page
 * [VoxelSniperRegions](http://dev.bukkit.org/bukkit-plugins/vsr/) (used to restrict VoxelSniper to plots)
 * [HoloPlots](http://www.spigotmc.org/resources/holoplots.4880/) (display plot info on holograms)
 * [RedstoneClockPreventer2](http://www.spigotmc.org/resources/redstoneclockpreventer-2.6678/) (Prevent clocks)
-* [PlotMines](http://www.spigotmc.org/resources/plotmines.6636/) (generate mines in plots)
 * [WorldEdit](http://dev.bukkit.org/bukkit-plugins/worldedit/) (can be restricted to plots)
 * [PlotMe](http://dev.bukkit.org/bukkit-plugins/plotme/) (for conversion purposes)
