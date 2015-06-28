@@ -11,6 +11,7 @@
 | `plots.use`             | Allows user to use commands |
 | `plots.worldedit.bypass`| Bypass Worldedit restriction|  
 | `plots.admin`           | Admin Permission            |
+| `plots.plot.4`          | Limit to 4 claimed plots    |
 | [plots.permpack.basic](https://github.com/IntellectualCrafters/PlotSquared/wiki/plots.permpack.basic) | Access to basic plot commands |
 | [plots.permpack.basicinbox](https://github.com/IntellectualCrafters/PlotSquared/wiki/plots.permpack.basicinbox)| Access to basic commenting and inbox commands |
 | [plots.permpack.basicflags](https://github.com/IntellectualCrafters/PlotSquared/wiki/plots.permpack.basicflags)| Access to the basic flags |
@@ -58,25 +59,9 @@ The following are an example of some permissions you may give your users.
 ```
   - plots.use
   - plots.plot.1 #Where 1 is the number of plots allowed to be claimed
-  - plots.info
-  - plots.claim
-  - plots.auto
-  - plots.home
-  - plots.clear
-  - plots.delete
-  - plots.list
-  - plots.set.biome
-  - plots.set.home
-  - plots.merge
-  - plots.unlink
-  - plots.denied
-  - plots.add
-  - plots.trust
-  - plots.deny
-  - plots.remove
-  - plots.untrust
-  - plots.undeny
-  - plots.kick
+  - plots.permpack.basic
+  - plots.permpack.basicflags
+  - plots.permpack.basicinbox
 ```
 
 ##Permissions
