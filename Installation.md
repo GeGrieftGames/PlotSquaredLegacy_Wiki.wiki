@@ -59,8 +59,8 @@ It will also accept several arguments:
  - `b` or `border` (plot border block)
 
 Examples:
- - `/plot create <world> normal -g PlotSquared:size=64`
- - `/plot create <world> normal -g PlotSquared:h=64,main=5:2`
+ - `/mv create <world> normal -g PlotSquared:size=64`
+ - `/mv create <world> normal -g PlotSquared:h=64,main=5:2`
 
 ####Option 2: Creating a world with Multiworld:
 `/mw create <world> plugin:PlotSquared`  
