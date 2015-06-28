@@ -1,0 +1,16 @@
+plots.permpack.basicinbox
+ - comments.notifications.enabled   
+ - plots.inbox.read.public
+ - plots.inbox.modify.public
+ - plots.inbox.modify.public
+ - plots.inbox.write.public
+ - plots.inbox.read.public
+ - plots.inbox.read.report
+ - plots.inbox.write.report
+ - plots.inbox.read.report
+ - plots.inbox.read.owner
+ - plots.inbox.modify.owner
+ - plots.inbox.write.owner
+ - plots.inbox.read.owner
+ - plots.comment
+ - plots.inbox
