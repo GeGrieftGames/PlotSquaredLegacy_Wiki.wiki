@@ -9,8 +9,8 @@
 | Permission              | Description                 |
 |:-----------------------:|-----------------------------|
 | `plots.use`             | Allows user to use commands |
+| `plots.worldedit.bypass`| Bypass Worldedit restriction|  
 | `plots.admin`           | Admin Permission            |
-| `plots.worldedit.bypass`| Bypass Worldedit            |  
 | [plots.permpack.basic](https://github.com/IntellectualCrafters/PlotSquared/wiki/plots.permpack.basic) | Access to basic plot commands |
 | [plots.permpack.basicinbox](https://github.com/IntellectualCrafters/PlotSquared/wiki/plots.permpack.basicinbox)| Access to basic commenting and inbox commands |
 | [plots.permpack.basicflags](https://github.com/IntellectualCrafters/PlotSquared/wiki/plots.permpack.basicflags)| Access to the basic flags |
