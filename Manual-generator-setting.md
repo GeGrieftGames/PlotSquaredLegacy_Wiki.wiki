@@ -4,7 +4,7 @@ This may be required if:
 
 To set the generator:
 - navigate to you bukkit.yml file (in the root folder)
-- set the generator for the world under the "worlds"
+- set the generator for the world under the "worlds" (you will need to create the section if it doesn't exist)
 e.g.
 ```YAML
 worlds:
