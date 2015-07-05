@@ -1,4 +1,4 @@
-### Overview
+### PlotSquared.use_THIS.yml
 This is the default translations file. PlotSquared will use this file for all messages.
 
 ### Reloading translations
