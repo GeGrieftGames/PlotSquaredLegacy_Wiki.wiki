@@ -69,7 +69,7 @@ Examples:
  - Use the command: `/plot setup`
 
 #### Manual generation setting
-This is required if the default world is using the PlotSquared generator, or you don't have Multiverse or MultiWorld installed: [**Click Here**](https://github.com/IntellectualCrafters/PlotSquared/wiki/Manual-generator-setting)
+This is required if the DEFAULT world (as defined in server.properties) is using the PlotSquared generator, or you don't have Multiverse or MultiWorld installed: [**Click Here**](https://github.com/IntellectualCrafters/PlotSquared/wiki/Manual-generator-setting)
 
 ## Adding Road Schematics
 ##### Road schematics are added after world generation. You are also capable of changing the roads whenever you want, however newly created roads are recommended.
