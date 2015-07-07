@@ -68,17 +68,8 @@ Examples:
 ####Option 3: Using the setup command (supports the new world types):
  - Use the command: `/plot setup`
 
-When done, you will be prompted to set the generator. This IS REQUIRED if you have selected the DEFAULT terrain type AND you do not have Multiverse or MultiWorld installed.
-
-To set the generator:
-- navigate to you bukkit.yml file (in the root folder)
-- set the generator for the world under the "worlds"
-e.g.
-```YAML
-worlds:
-    <world name>:
-      generator: PlotSquared
-```
+#### Manual generation setting
+This is required if the default world is using the PlotSquared generator, or you don't have Multiverse or MultiWorld installed: [**Click Here**](https://github.com/IntellectualCrafters/PlotSquared/wiki/Manual-generator-setting)
 
 ## Adding Road Schematics
 ##### Road schematics are added after world generation. You are also capable of changing the roads whenever you want, however newly created roads are recommended.
