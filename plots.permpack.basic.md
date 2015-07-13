@@ -28,6 +28,7 @@ plots.permpack.basic
  - plots.set.biome
  - plots.set.home
  - plots.merge
+ - plots.merge.other
  - plots.unlink
  - plots.denied
  - plots.add
