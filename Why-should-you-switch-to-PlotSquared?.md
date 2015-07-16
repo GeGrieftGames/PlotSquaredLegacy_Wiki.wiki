@@ -1,5 +1,5 @@
 #### Click [here](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#plotme-conversion-optional) for conversion instructions.
-#### Click [here](http://plotsquared.co/) for a comparison of the plot plugins (may be biased)
+#### Click [here](http://plotsquared.com/) for a comparison of the plot plugins (may be biased)
 ## Speed
 PlotSquared is made to be fast. 
  - (async) Clear plots more than 800 times faster than PlotMe
