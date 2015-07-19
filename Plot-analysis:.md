@@ -4,7 +4,7 @@ https://github.com/IntellectualSites/PlotSquared/issues
 ### What is plot analysis?
 Plot analysis is used to better determine the quality of plots specifically for plot clearing. It can be configured manually, or calibrated based on existing plot ratings.
 
-It is part of the plot expiry system, and is optional on top of clearing plots older than a set number of days.
+It is part of the plot expiry system, and is optional check on top of clearing plots older than a set number of days.
 
 ### Why is this better than the previous blocks modified?
 The number of changed blocks is not an accurate way to gauge the quality of the plot. Players could spam blocks, or in the case of worldedit, set the plot to a blob of stone. Using plot analysis, it correlates 10 different metrics to plot quality and hopefully be a better determination of quality builds without having to manually clear each one.
