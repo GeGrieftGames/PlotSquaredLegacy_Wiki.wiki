@@ -7,7 +7,7 @@ Plot analysis is used to better determine the quality of plots specifically for 
 It is part of the plot expiry system, and is optional check on top of clearing plots older than a set number of days.
 
 ### Why is this better than the previous blocks modified?
-The number of changed blocks is not an accurate way to gauge the quality of the plot. Players could spam blocks, or in the case of worldedit, set the plot to a blob of stone. Using plot analysis, it correlates 10 different metrics to plot quality and hopefully be a better determination of quality builds without having to manually clear each one.
+The number of changed blocks is not an accurate way to gauge the quality of the plot. Players could spam blocks, or in the case of worldedit, set the plot to a blob of stone. Using plot analysis, it correlates 10 different metrics to plot quality and hopefully be a better determination of quality builds without having to manually look at each one.
 
 ### How do I calibrate plot analysis?
 In the `settings.yml` there is a section for auto clearing:
