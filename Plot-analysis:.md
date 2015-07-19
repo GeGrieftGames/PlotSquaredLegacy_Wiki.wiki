@@ -1,6 +1,8 @@
 This page is a work in progress: Please create a ticket regarding any questions you would like covered in this page:
 https://github.com/IntellectualSites/PlotSquared/issues
 
+As this is also new, it may not be optimized particularly well. Please let use know in the ticket section if this is the case.
+
 ### What is plot analysis?
 Plot analysis is used to better determine the quality of plots specifically for plot clearing. It can be configured manually, or calibrated based on existing plot ratings.
 
