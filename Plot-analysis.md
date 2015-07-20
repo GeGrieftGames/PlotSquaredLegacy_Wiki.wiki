@@ -45,7 +45,12 @@ clear:
     days: 7
 ```
 
-If you only want to clear plots based on the number of changes, set all the metrics to 0 except "changes". Then set the complexity accordingly. The changes metrics is 100 * average per column (there are 256 blocks per column). If you want for instance to clear any plot that had less than 7 blocks changed per column, you would do the following `(note that 7 -> 700 for the threshold)`:
+If you only want to clear plots based on the number of changes, set all the metrics to 0 except "changes". Then set the complexity accordingly. The changes metrics is 100 * average per column. 
+
+**What is a column?**
+A column is the entire vertical space for a block. e.g. If you are standing on a block, the column is that block and everything directly above and below it. Each column can contain at most 256 blocks (as it's 256 blocks tall).
+
+If you want for instance to clear any plot that had less than 7 blocks changed per column, you would do the following `(note that 7 -> 700 for the threshold)`:
 
 ``` yml
 clear:
