@@ -58,6 +58,8 @@ The block list does not accept block names, only id and data.
  - [mob-cap](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-mob-cap)
  - [animal-cap](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-animal-cap)
  - [hostile-cap](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-hostile-cap)
+ - [entity-cap](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-entity-cap)
+ - [vehicle-cap](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-vehicle-cap)
 
 ### Items
  - [item-drop](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-item-drop)
