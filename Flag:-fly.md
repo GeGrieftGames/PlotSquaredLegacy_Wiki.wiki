@@ -4,6 +4,6 @@ Boolean
 ### Default Value
 null
 ### Function
-If set to true: Fly mode is enabled upon plot entry
-If set to false: Fly mode is disabled upon plot entry
-If unset: No action
+If set to true: Fly mode is enabled upon plot entry.    
+If set to false: Fly mode is disabled upon plot entry.    
+If unset: No action.    
