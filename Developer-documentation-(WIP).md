@@ -1,10 +1,10 @@
 ## Useful classes
-[[PlotAPI|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/api/PlotAPI.java]]  
-[[FlagManager|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/flag/FlagManager.java]]  
-[[MainUtil|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/util/MainUtil.java]]  
-[[SchematicHandler|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/util/SchematicHandler.java]]  
-[[ChunkManager|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/util/ChunkManager.java]]  
-[[UUIDHandler|https://github.com/IntellectualCrafters/PlotSquared/blob/master/PlotSquared/src/main/java/com/intellectualcrafters/plot/util/bukkit/UUIDHandler.java]]
+[[PlotAPI|https://github.com/IntellectualCrafters/PlotSquared/blob/master/src/main/java/com/intellectualcrafters/plot/api/PlotAPI.java]]  
+[[FlagManager|https://github.com/IntellectualCrafters/PlotSquared/blob/master/src/main/java/com/intellectualcrafters/plot/flag/FlagManager.java]]  
+[[MainUtil|https://github.com/IntellectualCrafters/PlotSquared/blob/master/src/main/java/com/intellectualcrafters/plot/util/MainUtil.java]]  
+[[SchematicHandler|https://github.com/IntellectualCrafters/PlotSquared/blob/master/src/main/java/com/intellectualcrafters/plot/util/SchematicHandler.java]]  
+[[ChunkManager|https://github.com/IntellectualCrafters/PlotSquared/blob/master/src/main/java/com/intellectualcrafters/plot/util/ChunkManager.java]]  
+[[UUIDHandler|https://github.com/IntellectualCrafters/PlotSquared/blob/master/src/main/java/com/intellectualcrafters/plot/util/bukkit/UUIDHandler.java]]
 ## Tutorials
 [[Getting an instance of PlotSquared]]    
 [[Adding a subcommand]]    
