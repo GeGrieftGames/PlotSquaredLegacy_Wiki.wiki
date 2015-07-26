@@ -15,6 +15,8 @@ PlotSquared uses the **[[HybridPlotManager|https://github.com/IntellectualSites/
 
 There are also **[[Several other|https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/generator]]** PlotWorld and PlotManager classes to choose from depending on what level of abstraction you want with plot generation. For square shaped plots, you won't need to provide your own clearing algorithm, as PlotSquared can do that all for you. See the **[[SquarePlotManager class|https://github.com/IntellectualSites/PlotSquared/blob/master/src/main/java/com/intellectualcrafters/plot/generator/SquarePlotManager.java#L17-L21]]** .
 
+Remember to have your PlotManager and PlotWorld classes match up, e.g. if you choose to use our SquarePlotManager, it is expecting a SquarePlotWorld, or higher.
+
 ## PlotSquared ChunkGenerator
 With PlotSquared, instead of extending **ChunkGenerator** you will want to extend **PlotGenerator**.
 This can be seen being done in our **[[HybridGen|https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/generator/HybridGen.java]]** class. 
