@@ -10,7 +10,7 @@
 [[Adding a subcommand]]    
 [[Adding custom flags]]  
 [[Using the PlotAPI class]]  
-[[Using PlotPlayer]]
+[[Using PlotPlayer]]    
 [[Adding a custom world generator]]   
 
 ##Developer Stuff
