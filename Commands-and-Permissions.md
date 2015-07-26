@@ -107,6 +107,7 @@ The following are an example of some permissions you may give your users.
 ||| `plots.schematic.paste` |
 ||| `plots.schematic.save` |
 |||(Must be console to exportall) |
+| /plot download | Provides a link for a schematic download | `plot.download |
 | /plot kick `<player>` | Kicks a player from your plot | `plots.kick` |
 | /plot comment `<admin` / `owner` / `helper` / `trusted` / `everyone>` `<message>`  | Comment on a plot | `plots.comment` |
 |||plots.comment.`<tier>` |
