@@ -6,7 +6,7 @@
 [[ChunkManager|https://github.com/IntellectualCrafters/PlotSquared/blob/master/src/main/java/com/intellectualcrafters/plot/util/ChunkManager.java]]  
 [[UUIDHandler|https://github.com/IntellectualCrafters/PlotSquared/blob/master/src/main/java/com/intellectualcrafters/plot/util/bukkit/UUIDHandler.java]]
 ## Tutorials
-[Scripting with javascript](https://github.com/IntellectualSites/PlotSquared/wiki/Scripting)
+[Scripting with javascript](https://github.com/IntellectualSites/PlotSquared/wiki/Scripting)    
 [[Getting an instance of PlotSquared]]    
 [[Adding a subcommand]]    
 [[Adding custom flags]]  
