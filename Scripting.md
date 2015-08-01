@@ -8,5 +8,5 @@
  - `/plot debugexec <code goes here>`    
 
 ### Example scripts
-[[Merging-all-plots]]
-[[Setting-all-signs]]
+[[Merging-all-plots]]    
+[[Setting-all-signs]]    
