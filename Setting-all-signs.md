@@ -1,0 +1,14 @@
+```javascript
+/*
+This script will set the sign for each plot on the server
+*/
+var plots = PS.sortPlots(PS.getPlots());
+for (var i = 0; i < plots.size(); i++) {
+    var plot = plots.get(i);
+    if (!plot.isMerged() || plot.getBottomPlot().equals(plot)) {
+        plot.setSign();
+        PS.log("&cSetting sign for: " + plot);
+    }
+    java.lang.Thread.sleep(10);
+}
+```
