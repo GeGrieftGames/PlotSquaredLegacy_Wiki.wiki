@@ -10,4 +10,5 @@
 
 ### Example scripts
 [[Merging-all-plots]]    
-[[Setting-all-signs]]    
+[[Setting-all-signs]]   
+[[Allowing-a-player-to-claim-more-plots]]     
