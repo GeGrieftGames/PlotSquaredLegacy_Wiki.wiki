@@ -1,3 +1,4 @@
+#### [< Developer API](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-documentation-(WIP))
 ### Overview
  - Scripts go in the `PlotSquared/scripts` folder
  - The language is Javascript
