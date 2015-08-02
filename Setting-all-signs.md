@@ -1,3 +1,5 @@
+Download: https://www.dropbox.com/s/xzjfhavselyrf2m/addsigns.js?dl=0
+
 ```javascript
 /*
 This script will set the sign for each plot on the server
