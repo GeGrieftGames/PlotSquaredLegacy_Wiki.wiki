@@ -1,3 +1,5 @@
+Download: (included with P^2)
+
 ``` javascript
 /*
 Need to script something quick with PlotSquared?
