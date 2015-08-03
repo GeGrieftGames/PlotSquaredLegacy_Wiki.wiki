@@ -12,7 +12,7 @@
 [[Merging-all-plots]]    
 [[Setting-all-signs]]   
 [[Merging-all-plots]]  
-[[Resetting-plot-biomes]]
+[[Resetting-plot-biomes]]    
 [[Allowing-a-player-to-claim-more-plots]]     
 
 ##### Have a script of your own? Feel free to add it to this page or create a ticket and we can add it: https://github.com/IntellectualSites/PlotSquared/issues
