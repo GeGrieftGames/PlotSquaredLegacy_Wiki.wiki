@@ -19,7 +19,7 @@ Remember to have your PlotManager and PlotWorld classes match up, e.g. if you ch
 
 ## PlotSquared ChunkGenerator
 With PlotSquared, instead of extending **ChunkGenerator** you will want to extend **PlotGenerator**.
-This can be seen being done in our **[[HybridGen|https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/generator/HybridGen.java]]** class. 
+This can be seen being done in our **[[HybridGen|https://github.com/IntellectualSites/PlotSquared/blob/master/src/main/java/com/plotsquared/bukkit/generator/HybridGen.java]]** class. 
 
 You will register this PlotGenerator as you would a normal ChunkGenerator in your main class:
 ``` java
@@ -32,7 +32,7 @@ public ChunkGenerator getHybridWorldGenerator(String worldName, String id) {
 **(free to use/modify for a P^2 addon)**
 
 PlotSquared: The standard generator
- - **[[HybridGen|https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/generator/HybridGen.java]]**
+ - **[[HybridGen|https://github.com/IntellectualSites/PlotSquared/blob/master/src/main/java/com/plotsquared/bukkit/generator/HybridGen.java]]**
  - This generator combines normal plot generation with some features of AdvPlots for convenient, performant and highly configurable plot generation
  - It's very messy, as there are a bunch of optimizations made depending on configuration and what P^2 is doing, which you don't neccessarily need to do yourself
  
