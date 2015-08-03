@@ -9,7 +9,7 @@ for (var i = 0; i < plots.size(); i++) {
     var plot = plots.get(i);
     if (!plot.isMerged() || plot.getBottomPlot().equals(plot)) {
         plot.setSign();
-        PS.log("&cSetting sign for: " + plot);
+        PS.log('&cSetting sign for: ' + plot);
     }
     java.lang.Thread.sleep(10);
 }
