@@ -11,7 +11,6 @@
 ### Example scripts
 [[Merging-all-plots]]    
 [[Setting-all-signs]]   
-[[Merging-all-plots]]  
 [[Resetting-plot-biomes]]    
 [[Allowing-a-player-to-claim-more-plots]]     
 
