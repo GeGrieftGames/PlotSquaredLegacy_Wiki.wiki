@@ -13,5 +13,6 @@
 [[Setting-all-signs]]   
 [[Resetting-plot-biomes]]    
 [[Allowing-a-player-to-claim-more-plots]]     
+[[Printing-the-furthest-plot]]    
 
 ##### Have a script of your own? Feel free to add it to this page or create a ticket and we can add it: https://github.com/IntellectualSites/PlotSquared/issues
