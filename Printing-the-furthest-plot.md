@@ -29,7 +29,7 @@ if (PS.isPlotWorld("%s0")) {
             maxplot = plot;
         }
     }
-    PS.class.static.log(plot);
+    PS.class.static.log(plot + " &r| " + plot.id);
 }
 else {
     PlotPlayer.sendMessage("Usage: /plot debugexec runasync furthest.js <plotworld>");
