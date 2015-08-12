@@ -24,7 +24,7 @@ This can be seen being done in our **[[HybridGen|https://github.com/Intellectual
 You will register this PlotGenerator as you would a normal ChunkGenerator in your main class:
 ``` java
 @Override
-public ChunkGenerator getHybridWorldGenerator(String worldName, String id) {
+public ChunkGenerator getWorldGenerator(String worldName, String id) {
     return new YourPlotGenerator(worldName);
 }
 ```
