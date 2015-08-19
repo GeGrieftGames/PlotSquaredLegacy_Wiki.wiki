@@ -17,13 +17,13 @@ public class Main extends JavaPlugin {
         // wouldn't have to disable the plugin if PlotSquared wasn't installed
 
         if(plotsquared != null && !plotsquared.isEnabled()) {
-            sendMessage(null, "&c[PlotApproval] Could not find PlotSquared! Disabling plugin...");
+            PS.log(null, "&c[ExamplePlugin] Could not find PlotSquared! Disabling plugin...");
             manager.disablePlugin(this);
             return;
         }
 
         // Do PlotSquared related stuff
-        api = new PlotAPI(this);
+        api = new PlotAPI();
 
         // You can now use this api object to do powerful things.
     }
