@@ -1,6 +1,7 @@
 ## Useful classes
 [[PlotAPI|https://github.com/IntellectualCrafters/PlotSquared/blob/master/src/main/java/com/intellectualcrafters/plot/api/PlotAPI.java]]  
 [[PlotPlayer|https://github.com/IntellectualSites/PlotSquared/blob/master/src/main/java/com/intellectualcrafters/plot/object/PlotPlayer.java]]    
+[[Plot|https://github.com/IntellectualSites/PlotSquared/blob/master/src/main/java/com/intellectualcrafters/plot/object/Plot.java]]    
 [[FlagManager|https://github.com/IntellectualCrafters/PlotSquared/blob/master/src/main/java/com/intellectualcrafters/plot/flag/FlagManager.java]]  
 [[MainUtil|https://github.com/IntellectualCrafters/PlotSquared/blob/master/src/main/java/com/intellectualcrafters/plot/util/MainUtil.java]]  
 [[SchematicHandler|https://github.com/IntellectualCrafters/PlotSquared/blob/master/src/main/java/com/intellectualcrafters/plot/util/SchematicHandler.java]]  
