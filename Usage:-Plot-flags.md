@@ -69,6 +69,7 @@ The block list does not accept block names, only id and data.
  - [pve](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-pve)
  - [pvp](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-pvp)
  - [explosion](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-explosion)
+ - [player-interact](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-player-interact)
  - [hostile-interact](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-hostile-interact)
  - [hostile-attack](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-hostile-attack)
  - [animal-interact](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-animal-interact)
