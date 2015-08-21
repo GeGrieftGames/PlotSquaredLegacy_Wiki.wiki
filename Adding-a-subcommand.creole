@@ -5,37 +5,71 @@ Registering a sub command will have it show up when a user types in\\
 The following is an example
 
 ``` java
-public static class TestCommand extends SubCommand {
+@CommandDeclaration(
+    // The name of the command
+    command = "test",
+    
+    // The permission
+    permission = "plots.music",
+    
+    // The command description
+    description = "Player music in a plot",
+    
+    // The usage message
+    usage = "/plot music",
+    
+    // The command category
+    category = CommandCategory.ACTIONS,
+    
+    // The required command caller (NONE allows console, which would pass ConsolePlayer for the PlotPlayer)
+    requiredType = RequiredType.NONE
+)
+public class TestCommand extends SubCommand {
         public TestCommand() {
-                super("test", "plot.test", "Test Command", "test", "t", CommandCategory.ACTIONS, true);
-                // "test" - the name of the command
-                // "plot.test" - permission node required to use
-                // "Test command" - command description
-                // "test" - main alias
-                // "t" - second alias
-                // CommandCategory.ACTIONS - command category
-                // true - if the command can only be executed by a player
-                
-                // If the last argument is false you will need to 
-                // accept null player arguments (console)
+            // You can register the command here, or somewhere else
+            MainCommand.getInstance().addCommand(this);
+            
+            // Then just call:
+            // new TestCommand();
+            // And in game use: /plot test
         }
 
         // What happens when the command is executed:
-        @Override
-        public boolean execute(PlotPlayer player, String ... args) {
-                Location loc = player.getLocation();
-                Plot plot = Plot plot1 = MainUtil.getPlot(loc);
-                if (plot1 == null) {
-                    return !sendMessage(player, C.NOT_IN_PLOT);
-                }
-                Plot plot = MainUtil.getCurrentPlot(plr);
-                return MainUtil.sendMessage(player, "You are in plot " + plot.getId().toString());
+    @Override
+    public boolean onCommand(final PlotPlayer player, final String[] args) {
+        Location loc = player.getLocation();
+        Plot plot = Plot plot1 = MainUtil.getPlot(loc);
+        if (plot1 == null) {
+            sendMessage(player, C.NOT_IN_PLOT);
+            return false;
         }
+        Plot plot = MainUtil.getCurrentPlot(plr);
+        MainUtil.sendMessage(player, "You are in plot " + plot.getId());
+        return true;
+    }
 }
 ```
 
-=== Registering a command class
-Do this in your main class on startup.
+=== Dynamic command creation
 ``` java
-MainCommand.subCommands.add(new TestCommand());
+Command<PlotPlayer> cmd = new Command<PlotPlayer>(String command, String usage, String description, String permission, String[] aliases, RequiredType requiredType) {
+
+    @Override
+    public boolean onCommand(PlotPlayer plr, String[] arguments) {
+        Location loc = player.getLocation();
+        Plot plot = Plot plot1 = MainUtil.getPlot(loc);
+        if (plot1 == null) {
+            sendMessage(player, C.NOT_IN_PLOT);
+            return false;
+        }
+        Plot plot = MainUtil.getCurrentPlot(plr);
+        MainUtil.sendMessage(player, "You are in plot " + plot.getId());
+        return true;
+    }
+};
+
+MainCommand.getInstance().addCommand(cmd);
 ```
+
+
+===
