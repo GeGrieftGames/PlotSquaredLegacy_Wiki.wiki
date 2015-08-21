@@ -1,6 +1,7 @@
 ##Customization
 ####[ - Translation](https://github.com/IntellectualCrafters/PlotSquared/wiki/translation)
 ####[ - Command aliases](https://github.com/IntellectualCrafters/PlotSquared/wiki/aliases)
+####[ - Web Interface](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-web-interface)    
 
 ***
 
