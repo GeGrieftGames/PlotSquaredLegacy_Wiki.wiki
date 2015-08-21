@@ -1,3 +1,4 @@
+__Note: This is an auto generated page, please ignore any stacktraces__
 ## Contents
 
 ##### CLAIMING   
@@ -5,7 +6,7 @@ java.lang.NullPointerException
 	at com.intellectualcrafters.plot.commands.DebugExec.<init>(DebugExec.java:93)
 	at com.intellectualcrafters.plot.commands.MainCommand.<init>(MainCommand.java:121)
 	at com.intellectualcrafters.plot.commands.MainCommand.getInstance(MainCommand.java:59)
-	at com.intellectualcrafters.plot.commands.test.main(test.java:12)
+	at com.intellectualcrafters.plot.commands.test.main(test.java:13)
  -  [/buy](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#buy)    
  -  [/auto](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#auto)    
  -  [/claim](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#claim)    
