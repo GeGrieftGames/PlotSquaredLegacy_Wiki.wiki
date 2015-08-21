@@ -1,8 +1,3 @@
-java.lang.NullPointerException
-	at com.intellectualcrafters.plot.commands.DebugExec.<init>(DebugExec.java:93)
-	at com.intellectualcrafters.plot.commands.MainCommand.<init>(MainCommand.java:121)
-	at com.intellectualcrafters.plot.commands.MainCommand.getInstance(MainCommand.java:59)
-	at com.intellectualcrafters.plot.commands.test.main(test.java:9)
 ## add
 ### Description
 `Allow a user to build while you are online`
