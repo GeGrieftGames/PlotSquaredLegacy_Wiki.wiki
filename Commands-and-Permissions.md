@@ -76,10 +76,10 @@ The following are an example of some permissions you may give your users.
 ||| claim size: `plots.auto.mega` |
 | /plot home `<id` / `alias>` | Go to your plot | `plots.home` |
 | /plot visit `<player>`;`[#]` | Visit someone's plot | `plots.visit` |
-||| `plots.visit.owned` |
-||| `plots.visit.shared` |
-||| `plots.visit.unowned` |
-||| `plots.visit.other` |
+|| Visit your own plots | `plots.visit.owned` |
+|| Visit plots you are trusted on | `plots.visit.shared` |
+|| Visit plots that aren't claimed | `plots.visit.unowned` |
+|| Visit other people's plots | `plots.visit.other` |
 | /plot tp `<alias` / `id` / `player>` | Teleport to a plot | `plots.tp` |
 | /plot paste | Pastes a copied plot | `plots.paste` |
 | /plot set `<arg>` `<value...>` | Set a plot value | `plots.set` |
