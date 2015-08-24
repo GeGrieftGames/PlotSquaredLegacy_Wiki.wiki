@@ -11,10 +11,9 @@ If you do not have a MySQL database, storage should automatically be set for SQL
 
 ### Database: MySQL
 **Please remember you can only have MySQL or SQLite but not both**
-
+**Also note that you can convert to MySQL at any time using the `/plot database` command**
 - Navigate to "storage.yml"
 - Configure the settings for your MySQL database
-- See here if you have no idea what MySQL is.
 
 ## PlotMe conversion (Optional)
  - Please make sure you have completed the steps above
@@ -29,7 +28,15 @@ Sometimes PlotSquared will be unable to switch the generators for your plot worl
 If you have multiverse or multiworld, you can change the generator within the their respective configuration. Otherwise you will need to change the generator to "PlotSquared" in the "Bukkit.yml" which is located in your root folder.
 
 If you start the server without having switched over the generators, you may see a debug message saying: `Plot 'X;Z' in DB for world 'plotworld' does not exist! Please create this world, or remove the plots from the DB!`. This is a gentle reminder that you need to switch the generator over for a world. 
-#### Step 3: Optimizing your worlds:
+
+#### Step 3: Permissions
+One thing that isn't converted is permissions. If you are a typical creative server, you can likely just go with the following perms:
+ - plots.permpack.basic
+ - plots.plot.#
+(where # is the number of allowed plots)
+See the permissions page for more information.
+
+#### Step 4: Optimizing your worlds:
 [See here](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction)
 ## World Creation
 ####[Tutorial: Custom Augmented](https://github.com/IntellectualCrafters/PlotSquared/wiki/TerrainControl)
