@@ -33,6 +33,7 @@ If you start the server without having switched over the generators, you may see
 One thing that isn't converted is permissions. If you are a typical creative server, you can likely just go with the following perms:
  - plots.permpack.basic
  - plots.plot.#
+
 (where # is the number of allowed plots)
 See the permissions page for more information.
 
