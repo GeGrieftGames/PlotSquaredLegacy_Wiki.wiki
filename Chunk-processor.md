@@ -22,16 +22,24 @@ The usual causes of dangerous chunks are:
 Configuration is done through the `settings.yml`
 ##### Enabling
 ``` YML
+
 chunk-processor:
 // If the processor is enabled
   enabled: true
-/// The maximum number of entities required in a chunk before it is deemed a source of lag
-  max-entities: 512
 // The maximum number of blockstates allowed per chunk
   max-blockstates: 4096
+/// The maximum number of entities required in a chunk before it is deemed a source of lag
+  max-entities: 512
 // If you also want to disable all physics
 // (formerly there was a physics limiter, however that lead to confusion when important things like redstone were limited, so now it's just a blanket disable option)
   disable-physics: false
+// Auto trim will not save chunks on unload if they don't belong to a claimed plot
+// As chunks may save without unloading, it is recommended to disable world autosaving, or enable auto-unload
+  auto-trim: true
+// This will replace chunk unloading with something a bit more aggressive.
+  auto-unload: true
+// See here: https://github.com/IntellectualSites/PlotSquared/wiki/WorldEdit-processing
+  experimental-fast-async-worldedit: true
 ```
 
 For more information about blockstates see:
