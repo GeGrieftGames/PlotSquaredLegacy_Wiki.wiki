@@ -54,6 +54,10 @@
  - plots.admin.command.unclaim
  - plots.admin.command.unlink
 
+### Flag bypass
+ - plots.flag.notify-leave.bypass
+ - plots.flag.notify-enter.bypass
+
 ## Example permissions
 The following are an example of some permissions you may give your users.
 ```
