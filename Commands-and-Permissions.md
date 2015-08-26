@@ -24,7 +24,7 @@
  - plots.admin.destroy.road
  - plots.admin.destroy.unowned
  - plots.admin.destroy.other
-Bypass destroy and build needs "plots.admin.interact.other" to function.
+*Bypass destroy and build needs "plots.admin.interact.other" to function.
  - plots.admin.interact.road
  - plots.admin.interact.unowned
  - plots.admin.interact.other
