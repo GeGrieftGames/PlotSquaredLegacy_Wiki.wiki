@@ -11,6 +11,6 @@ To further extend this, PlotSquared comes with a WE processor you can enable:
  - Limits max blockstates and entities with editing (enable chunk-processor)
  - Faster and async WorldEdit changes (enable experimental-fast-async-worldedit)
 
-=== Other notes:
+#### Other notes:
 If you want to make other aspects of WorldEdit async as well, you could consider installing AWE.
 https://github.com/SBPrime/AsyncWorldEdit/releases
