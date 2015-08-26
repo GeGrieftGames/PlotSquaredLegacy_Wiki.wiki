@@ -88,10 +88,10 @@
 `[ a ]`
 #### Permissions
 ##### Primary
- - plots.add    
+ - `plots.add`    
 
 ##### Other
- - plots.admin.command.add
+ - `plots.admin.command.add`
 
 ***
 
@@ -104,12 +104,13 @@
 `[ a ]`
 #### Permissions
 ##### Primary
- - plots.auto    
+ - `plots.auto`    
 
 ##### Other
- - plots.auto.mega
- - plots.claim.<arg>
- - plots.admin.command.schematic
+ - `plots.auto.mega`
+ - `plots.claim.<arg>`
+ - `plots.admin.command.schematic`
+ - `plots.plot.#`
 
 ***
 
@@ -122,10 +123,10 @@
 `[ bo2 ]`
 #### Permissions
 ##### Primary
- - plots.bo3    
+ - `plots.bo3`    
 
 ##### Other
- - plots.admin.command.bo3
+ - `plots.admin.command.bo3`
 
 ***
 
@@ -138,7 +139,7 @@
 `[ b ]`
 #### Permissions
 ##### Primary
- - plots.buy    
+ - `plots.buy`    
 
 ***
 
@@ -149,7 +150,7 @@
 `/plot chat [on|off]`
 #### Permissions
 ##### Primary
- - plots.chat    
+ - `plots.chat`    
 
 ***
 
@@ -162,11 +163,12 @@
 `[ c ]`
 #### Permissions
 ##### Primary
- - plots.claim    
+ - `plots.claim`    
 
 ##### Other
- - plots.claim.<arg>
- - plots.admin.command.schematic
+ - `plots.claim.<arg>`
+ - `plots.admin.command.schematic`
+ - `plots.plot.#`
 
 ***
 
@@ -177,12 +179,12 @@
 `/plot clear [id]`
 #### Permissions
 ##### Primary
- - plots.clear    
+ - `plots.clear`    
 
 ##### Other
- - plots.admin.command.clear
- - plots.continue
- - plots.confirm.bypass
+ - `plots.admin.command.clear`
+ - `plots.continue`
+ - `plots.confirm.bypass`
 
 ***
 
@@ -195,7 +197,7 @@
 `[ msg ]`
 #### Permissions
 ##### Primary
- - plots.comment    
+ - `plots.comment`    
 
 ***
 
@@ -208,7 +210,7 @@
 `CONSOLE`
 #### Permissions
 ##### Primary
- - plots.admin    
+ - `plots.admin`    
 
 ***
 
@@ -219,7 +221,7 @@
 `/plot confirm`
 #### Permissions
 ##### Primary
- - plots.use    
+ - `plots.use`    
 
 ***
 
@@ -230,11 +232,11 @@
 `/plot continue`
 #### Permissions
 ##### Primary
- - plots.continue    
+ - `plots.continue`    
 
 ##### Other
- - plots.admin.command.continue
- - plots.continue
+ - `plots.admin.command.continue`
+ - `plots.continue`
 
 ***
 
@@ -247,7 +249,7 @@
 `[ copypaste ]`
 #### Permissions
 ##### Primary
- - plots.copy    
+ - `plots.copy`    
 
 ***
 
@@ -260,7 +262,7 @@
 `[ crs ]`
 #### Permissions
 ##### Primary
- - plots.createroadschematic    
+ - `plots.createroadschematic`    
 
 ***
 
@@ -275,7 +277,7 @@
 `[ convert ]`
 #### Permissions
 ##### Primary
- - plots.database    
+ - `plots.database`    
 
 ***
 
@@ -286,7 +288,7 @@
 `/plot debug [msg]`
 #### Permissions
 ##### Primary
- - plots.admin    
+ - `plots.admin`    
 
 ***
 
@@ -297,7 +299,7 @@
 `/plot debugallowunsafe`
 #### Permissions
 ##### Primary
- - plots.debugallowunsafe    
+ - `plots.debugallowunsafe`    
 
 ***
 
@@ -310,7 +312,7 @@
 `CONSOLE`
 #### Permissions
 ##### Primary
- - plots.debugclaimtest    
+ - `plots.debugclaimtest`    
 
 ***
 
@@ -323,10 +325,10 @@
 `[ fastclear ]`
 #### Permissions
 ##### Primary
- - plots.debugclear    
+ - `plots.debugclear`    
 
 ##### Other
- - plots.admin.command.debugclear
+ - `plots.admin.command.debugclear`
 
 ***
 
@@ -339,7 +341,7 @@
 `[ exec ]`
 #### Permissions
 ##### Primary
- - plots.admin    
+ - `plots.admin`    
 
 ***
 
@@ -352,7 +354,7 @@
 `CONSOLE`
 #### Permissions
 ##### Primary
- - plots.debugfixflags    
+ - `plots.debugfixflags`    
 
 ***
 
@@ -365,7 +367,7 @@
 `CONSOLE`
 #### Permissions
 ##### Primary
- - plots.debugloadtest    
+ - `plots.debugloadtest`    
 
 ***
 
@@ -378,7 +380,7 @@
 `[ dp ]`
 #### Permissions
 ##### Primary
- - plots.debugpaste    
+ - `plots.debugpaste`    
 
 ***
 
@@ -389,7 +391,7 @@
 `/plot debugroadregen`
 #### Permissions
 ##### Primary
- - plots.debugroadregen    
+ - `plots.debugroadregen`    
 
 ***
 
@@ -402,7 +404,7 @@
 `CONSOLE`
 #### Permissions
 ##### Primary
- - plots.debugsavetest    
+ - `plots.debugsavetest`    
 
 ***
 
@@ -415,11 +417,11 @@
 `[ dispose,del ]`
 #### Permissions
 ##### Primary
- - plots.delete    
+ - `plots.delete`    
 
 ##### Other
- - plots.admin.command.delete
- - plots.confirm.bypass
+ - `plots.admin.command.delete`
+ - `plots.confirm.bypass`
 
 ***
 
@@ -432,10 +434,10 @@
 `[ d ]`
 #### Permissions
 ##### Primary
- - plots.deny    
+ - `plots.deny`    
 
 ##### Other
- - plots.admin.command.deny
+ - `plots.admin.command.deny`
 
 ***
 
@@ -448,10 +450,10 @@
 `[ submit ]`
 #### Permissions
 ##### Primary
- - plots.done    
+ - `plots.done`    
 
 ##### Other
- - plots.admin.command.done
+ - `plots.admin.command.done`
 
 ***
 
@@ -464,10 +466,10 @@
 `[ dl ]`
 #### Permissions
 ##### Primary
- - plots.download    
+ - `plots.download`    
 
 ##### Other
- - plots.admin.command.download
+ - `plots.admin.command.download`
 
 ***
 
@@ -480,10 +482,10 @@
 `[ debugfill ]`
 #### Permissions
 ##### Primary
- - plots.fill    
+ - `plots.fill`    
 
 ##### Other
- - plots.admin.command.fill
+ - `plots.admin.command.fill`
 
 ***
 
@@ -504,21 +506,21 @@ plot flag list
 `[ f ]`
 #### Permissions
 ##### Primary
- - plots.flag    
+ - `plots.flag`    
 
 ##### Other
- - plots.set.flag.other
- - plots.set.flag
- - plots.set.flag
- - plots.set.flag.<arg>
- - plots.set.flag.<arg>.<arg>
- - plots.flag.remove
- - plots.set.flag.<arg>
- - plots.set.flag.<arg>.<arg>
- - plots.flag.add
- - plots.set.flag.<arg>
- - plots.set.flag.<arg>.<arg>
- - plots.flag.list
+ - `plots.set.flag.other`
+ - `plots.set.flag`
+ - `plots.set.flag`
+ - `plots.set.flag.<arg>`
+ - `plots.set.flag.<arg>.<arg>`
+ - `plots.flag.remove`
+ - `plots.set.flag.<arg>`
+ - `plots.set.flag.<arg>.<arg>`
+ - `plots.flag.add`
+ - `plots.set.flag.<arg>`
+ - `plots.set.flag.<arg>.<arg>`
+ - `plots.flag.list`
 
 ***
 
@@ -531,7 +533,7 @@ plot flag list
 `[ he ]`
 #### Permissions
 ##### Primary
- - plots.help    
+ - `plots.help`    
 
 ***
 
@@ -544,7 +546,7 @@ plot flag list
 `[ h ]`
 #### Permissions
 ##### Primary
- - plots.home    
+ - `plots.home`    
 
 ***
 
@@ -555,7 +557,7 @@ plot flag list
 `/plot inbox [inbox] [delete <index>|clear|page]`
 #### Permissions
 ##### Primary
- - plots.inbox    
+ - `plots.inbox`    
 
 ***
 
@@ -568,7 +570,7 @@ plot flag list
 `[ i ]`
 #### Permissions
 ##### Primary
- - plots.info    
+ - `plots.info`    
 
 ***
 
@@ -581,10 +583,10 @@ plot flag list
 `[ k ]`
 #### Permissions
 ##### Primary
- - plots.kick    
+ - `plots.kick`    
 
 ##### Other
- - plots.admin.command.kick
+ - `plots.admin.command.kick`
 
 ***
 
@@ -597,33 +599,33 @@ plot flag list
 `[ l ]`
 #### Permissions
 ##### Primary
- - plots.list    
+ - `plots.list`    
 
 ##### Other
- - plots.list.forsale
- - plots.list.mine
- - plots.list.shared
- - plots.list.world
- - plots.list.top
- - plots.list.all
- - plots.list.unowned
- - plots.list.unknown
- - plots.list.player
- - plots.list.world
- - plots.list.done
- - plots.list.mine
- - plots.list.shared
- - plots.list.world
- - plots.list.world.<arg>
- - plots.list.all
- - plots.list.done
- - plots.list.top
- - plots.list.forsale
- - plots.list.unowned
- - plots.list.unknown
- - plots.list.world
- - plots.list.world.<arg>
- - plots.list.player
+ - `plots.list.forsale`
+ - `plots.list.mine`
+ - `plots.list.shared`
+ - `plots.list.world`
+ - `plots.list.top`
+ - `plots.list.all`
+ - `plots.list.unowned`
+ - `plots.list.unknown`
+ - `plots.list.player`
+ - `plots.list.world`
+ - `plots.list.done`
+ - `plots.list.mine`
+ - `plots.list.shared`
+ - `plots.list.world`
+ - `plots.list.world.<arg>`
+ - `plots.list.all`
+ - `plots.list.done`
+ - `plots.list.top`
+ - `plots.list.forsale`
+ - `plots.list.unowned`
+ - `plots.list.unknown`
+ - `plots.list.world`
+ - `plots.list.world.<arg>`
+ - `plots.list.player`
 
 ***
 
@@ -636,10 +638,10 @@ plot flag list
 `[ restore ]`
 #### Permissions
 ##### Primary
- - plots.load    
+ - `plots.load`    
 
 ##### Other
- - plots.admin.command.load
+ - `plots.admin.command.load`
 
 ***
 
@@ -652,10 +654,10 @@ plot flag list
 `[ m ]`
 #### Permissions
 ##### Primary
- - plots.merge    
+ - `plots.merge`    
 
 ##### Other
- - plots.admin.command.merge
+ - `plots.admin.command.merge`
 
 ***
 
@@ -668,7 +670,7 @@ plot flag list
 `[ debugmove ]`
 #### Permissions
 ##### Primary
- - plots.move    
+ - `plots.move`    
 
 ***
 
@@ -679,7 +681,7 @@ plot flag list
 `/plot music`
 #### Permissions
 ##### Primary
- - plots.music    
+ - `plots.music`    
 
 ***
 
@@ -692,7 +694,7 @@ plot flag list
 `[ version ]`
 #### Permissions
 ##### Primary
- - plots.use    
+ - `plots.use`    
 
 ***
 
@@ -705,7 +707,7 @@ plot flag list
 `CONSOLE`
 #### Permissions
 ##### Primary
- - plots.admin    
+ - `plots.admin`    
 
 ***
 
@@ -718,10 +720,10 @@ plot flag list
 `[ rt ]`
 #### Permissions
 ##### Primary
- - plots.rate    
+ - `plots.rate`    
 
 ##### Other
- - plots.comment
+ - `plots.comment`
 
 ***
 
@@ -736,7 +738,7 @@ plot flag list
 `[ rgar ]`
 #### Permissions
 ##### Primary
- - plots.regenallroads    
+ - `plots.regenallroads`    
 
 ***
 
@@ -747,7 +749,7 @@ plot flag list
 `/plot reload`
 #### Permissions
 ##### Primary
- - plots.admin.command.reload    
+ - `plots.admin.command.reload`    
 
 ***
 
@@ -760,10 +762,10 @@ plot flag list
 `[ r ]`
 #### Permissions
 ##### Primary
- - plots.remove    
+ - `plots.remove`    
 
 ##### Other
- - plots.admin.command.remove
+ - `plots.admin.command.remove`
 
 ***
 
@@ -776,10 +778,10 @@ plot flag list
 `[ backup ]`
 #### Permissions
 ##### Primary
- - plots.save    
+ - `plots.save`    
 
 ##### Other
- - plots.admin.command.save
+ - `plots.admin.command.save`
 
 ***
 
@@ -792,14 +794,14 @@ plot flag list
 `[ sch ]`
 #### Permissions
 ##### Primary
- - plots.schematic    
+ - `plots.schematic`    
 
 ##### Other
- - plots.schematic.paste
- - plots.admin.command.schematic.paste
- - plots.schematic.test
- - plots.schematic.save
- - plots.admin.command.schematic.save
+ - `plots.schematic.paste`
+ - `plots.admin.command.schematic.paste`
+ - `plots.schematic.test`
+ - `plots.schematic.save`
+ - `plots.admin.command.schematic.save`
 
 ***
 
@@ -812,16 +814,16 @@ plot flag list
 `[ s ]`
 #### Permissions
 ##### Primary
- - plots.set    
+ - `plots.set`    
 
 ##### Other
- - plots.set.other
- - plots.set.flag.<arg>
- - plots.set.home
- - plots.set.desc
- - plots.set.alias
- - plots.set.biome
- - plots.set.<arg>
+ - `plots.set.other`
+ - `plots.set.flag.<arg>`
+ - `plots.set.home`
+ - `plots.set.desc`
+ - `plots.set.alias`
+ - `plots.set.biome`
+ - `plots.set.<arg>`
 
 ***
 
@@ -834,13 +836,13 @@ plot flag list
 `[ so ]`
 #### Permissions
 ##### Primary
- - plots.set.owner    
+ - `plots.set.owner`    
 
 ##### Other
- - plots.admin.command.setowner
- - plots.admin.command.setowner
- - plots.admin.command.setowner
- - plots.admin.command.setowner
+ - `plots.admin.command.setowner`
+ - `plots.admin.command.setowner`
+ - `plots.admin.command.setowner`
+ - `plots.admin.command.setowner`
 
 ***
 
@@ -853,7 +855,7 @@ plot flag list
 `[ create ]`
 #### Permissions
 ##### Primary
- - plots.admin.command.setup    
+ - `plots.admin.command.setup`    
 
 ***
 
@@ -866,10 +868,10 @@ plot flag list
 `[ switch ]`
 #### Permissions
 ##### Primary
- - plots.swap    
+ - `plots.swap`    
 
 ##### Other
- - plots.admin.command.swap
+ - `plots.admin.command.swap`
 
 ***
 
@@ -880,7 +882,7 @@ plot flag list
 `/plot target <X;Z|nearest>`
 #### Permissions
 ##### Primary
- - plots.target    
+ - `plots.target`    
 
 ***
 
@@ -891,7 +893,7 @@ plot flag list
 `/plot template [import|export] <world> <template>`
 #### Permissions
 ##### Primary
- - plots.admin    
+ - `plots.admin`    
 
 ***
 
@@ -904,7 +906,7 @@ plot flag list
 `[ attribute ]`
 #### Permissions
 ##### Primary
- - plots.use    
+ - `plots.use`    
 
 ***
 
@@ -915,7 +917,7 @@ plot flag list
 `/plot tp <alias|id>`
 #### Permissions
 ##### Primary
- - plots.tp    
+ - `plots.tp`    
 
 ***
 
@@ -928,7 +930,7 @@ plot flag list
 `CONSOLE`
 #### Permissions
 ##### Primary
- - plots.admin    
+ - `plots.admin`    
 
 ***
 
@@ -941,10 +943,10 @@ plot flag list
 `[ t ]`
 #### Permissions
 ##### Primary
- - plots.trust    
+ - `plots.trust`    
 
 ##### Other
- - plots.admin.command.trust
+ - `plots.admin.command.trust`
 
 ***
 
@@ -955,10 +957,10 @@ plot flag list
 `/plot unclaim`
 #### Permissions
 ##### Primary
- - plots.unclaim    
+ - `plots.unclaim`    
 
 ##### Other
- - plots.admin.command.unclaim
+ - `plots.admin.command.unclaim`
 
 ***
 
@@ -971,10 +973,10 @@ plot flag list
 `[ ud ]`
 #### Permissions
 ##### Primary
- - plots.undeny    
+ - `plots.undeny`    
 
 ##### Other
- - plots.admin.command.undeny
+ - `plots.admin.command.undeny`
 
 ***
 
@@ -987,11 +989,11 @@ plot flag list
 `[ u,unmerge ]`
 #### Permissions
 ##### Primary
- - plots.unlink    
+ - `plots.unlink`    
 
 ##### Other
- - plots.admin.command.unlink
- - plots.confirm.bypass
+ - `plots.admin.command.unlink`
+ - `plots.confirm.bypass`
 
 ***
 
@@ -1004,10 +1006,10 @@ plot flag list
 `[ ut ]`
 #### Permissions
 ##### Primary
- - plots.untrust    
+ - `plots.untrust`    
 
 ##### Other
- - plots.admin.command.untrust
+ - `plots.admin.command.untrust`
 
 ***
 
@@ -1020,7 +1022,7 @@ plot flag list
 `[ updateplugin ]`
 #### Permissions
 ##### Primary
- - plots.admin    
+ - `plots.admin`    
 
 ***
 
@@ -1033,14 +1035,14 @@ plot flag list
 `[ v ]`
 #### Permissions
 ##### Primary
- - plots.visit    
+ - `plots.visit`    
 
 ##### Other
- - plots.visit.unowned
- - plots.visit.owned
- - plots.home
- - plots.visit.shared
- - plots.visit.other
+ - `plots.visit.unowned`
+ - `plots.visit.owned`
+ - `plots.home`
+ - `plots.visit.shared`
+ - `plots.visit.other`
 
 ***
 
