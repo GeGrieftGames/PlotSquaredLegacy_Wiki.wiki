@@ -32,3 +32,6 @@ To run the task use: `/plot condense <world> start <radius>`
 The world trim function will attempt to delete as many chunks which contain no plots. It will drastically reduce the size of the world on disk. It is an intensive task, so it is recommended to run it only every week or so.
 
 To run the task use: `/plot trim all <world>`
+
+For world auto-trimming, see here:
+https://github.com/IntellectualSites/PlotSquared/wiki/Chunk-processor
