@@ -4,5 +4,5 @@ Boolean
 ### Default Value
 False
 ### Function
-Plot owners will be notified when a player leaves the plot
+Plot owners will be notified when a player leaves the plot    
 **Bypass notifying the owner with the permission:** plots.flag.notify-leave.bypass
