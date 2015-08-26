@@ -1,4 +1,4 @@
-== Overview
+## Overview
 PlotSquared offers several options related to WorldEdit. By default it will do the following if you don't have the bypass permission:
  - Restrict WorldEdit to plots
  - Block access to potentially harmful WorldEdit commands
