@@ -5,83 +5,83 @@
 
 # Contents
 ###### CLAIMING
- - [/buy](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#buy)    
- - [/auto](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#auto)    
- - [/claim](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#claim)    
+ - [/plot buy](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#buy)    
+ - [/plot auto](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#auto)    
+ - [/plot claim](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#claim)    
 
 ###### TELEPORT
- - [/tp](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#tp)    
- - [/visit](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#visit)    
- - [/home](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#home)    
+ - [/plot tp](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#tp)    
+ - [/plot visit](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#visit)    
+ - [/plot home](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#home)    
 
 ###### ACTIONS
- - [/kick](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#kick)    
- - [/undeny](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#undeny)    
- - [/save](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#save)    
- - [/download](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#download)    
- - [/unlink](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#unlink)    
- - [/chat](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#chat)    
- - [/unclaim](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#unclaim)    
- - [/purge](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#purge)    
- - [/move](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#move)    
- - [/copy](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#copy)    
- - [/setowner](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#setowner)    
- - [/done](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#done)    
- - [/flag](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#flag)    
- - [/bo3](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#bo3)    
- - [/load](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#load)    
- - [/comment](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#comment)    
- - [/remove](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#remove)    
- - [/set](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#set)    
- - [/merge](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#merge)    
- - [/inbox](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#inbox)    
- - [/add](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#add)    
- - [/clear](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#clear)    
- - [/toggle](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#toggle)    
- - [/rate](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#rate)    
- - [/deny](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#deny)    
- - [/setup](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#setup)    
- - [/delete](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#delete)    
- - [/music](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#music)    
- - [/trust](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#trust)    
- - [/schematic](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#schematic)    
- - [/continue](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#continue)    
- - [/target](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#target)    
- - [/cluster](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#cluster)    
- - [/swap](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#swap)    
- - [/confirm](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#confirm)    
- - [/untrust](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#untrust)    
+ - [/plot kick](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#kick)    
+ - [/plot undeny](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#undeny)    
+ - [/plot save](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#save)    
+ - [/plot download](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#download)    
+ - [/plot unlink](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#unlink)    
+ - [/plot chat](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#chat)    
+ - [/plot unclaim](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#unclaim)    
+ - [/plot purge](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#purge)    
+ - [/plot move](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#move)    
+ - [/plot copy](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#copy)    
+ - [/plot setowner](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#setowner)    
+ - [/plot done](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#done)    
+ - [/plot flag](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#flag)    
+ - [/plot bo3](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#bo3)    
+ - [/plot load](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#load)    
+ - [/plot comment](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#comment)    
+ - [/plot remove](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#remove)    
+ - [/plot set](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#set)    
+ - [/plot merge](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#merge)    
+ - [/plot inbox](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#inbox)    
+ - [/plot add](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#add)    
+ - [/plot clear](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#clear)    
+ - [/plot toggle](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#toggle)    
+ - [/plot rate](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#rate)    
+ - [/plot deny](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#deny)    
+ - [/plot setup](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#setup)    
+ - [/plot delete](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#delete)    
+ - [/plot music](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#music)    
+ - [/plot trust](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#trust)    
+ - [/plot schematic](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#schematic)    
+ - [/plot continue](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#continue)    
+ - [/plot target](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#target)    
+ - [/plot cluster](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#cluster)    
+ - [/plot swap](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#swap)    
+ - [/plot confirm](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#confirm)    
+ - [/plot untrust](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#untrust)    
 
 ###### INFO
- - [/plugin](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#plugin)    
- - [/info](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#info)    
- - [/help](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#help)    
- - [/reload](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#reload)    
- - [/list](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#list)    
+ - [/plot plugin](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#plugin)    
+ - [/plot info](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#info)    
+ - [/plot help](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#help)    
+ - [/plot reload](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#reload)    
+ - [/plot list](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#list)    
 
 ###### DEBUG
- - [/debugsavetest](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugsavetest)    
- - [/condense](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#condense)    
- - [/debugexec](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugexec)    
- - [/template](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#template)    
- - [/debugroadregen](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugroadregen)    
- - [/createroadschematic](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#createroadschematic)    
- - [/weanywhere](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#weanywhere)    
- - [/debugfixflags](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugfixflags)    
- - [/debugloadtest](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugloadtest)    
- - [/update](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#update)    
- - [/debug](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debug)    
- - [/debugclaimtest](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugclaimtest)    
- - [/trim](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#trim)    
- - [/regenallroads](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#regenallroads)    
- - [/debugallowunsafe](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugallowunsafe)    
- - [/fill](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#fill)    
- - [/database](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#database)    
- - [/debugpaste](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugpaste)    
- - [/debugclear](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugclear)    
+ - [/plot debugsavetest](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugsavetest)    
+ - [/plot condense](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#condense)    
+ - [/plot debugexec](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugexec)    
+ - [/plot template](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#template)    
+ - [/plot debugroadregen](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugroadregen)    
+ - [/plot createroadschematic](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#createroadschematic)    
+ - [/plot weanywhere](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#weanywhere)    
+ - [/plot debugfixflags](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugfixflags)    
+ - [/plot debugloadtest](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugloadtest)    
+ - [/plot update](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#update)    
+ - [/plot debug](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debug)    
+ - [/plot debugclaimtest](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugclaimtest)    
+ - [/plot trim](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#trim)    
+ - [/plot regenallroads](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#regenallroads)    
+ - [/plot debugallowunsafe](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugallowunsafe)    
+ - [/plot fill](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#fill)    
+ - [/plot database](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#database)    
+ - [/plot debugpaste](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugpaste)    
+ - [/plot debugclear](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugclear)    
 
 # Commands
-## [/ADD](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Add.java)    
+## [ADD](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Add.java)    
 #### Description
 `Allow a user to build while you are online`
 #### Usage
@@ -97,7 +97,7 @@
 
 ***
 
-## [/AUTO](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Auto.java)    
+## [AUTO](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Auto.java)    
 #### Description
 `Claim the nearest plot`
 #### Usage
@@ -116,7 +116,7 @@
 
 ***
 
-## [/BO3](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/BO3.java)    
+## [BO3](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/BO3.java)    
 #### Description
 `Mark a plot as done`
 #### Usage
@@ -132,7 +132,7 @@
 
 ***
 
-## [/BUY](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Buy.java)    
+## [BUY](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Buy.java)    
 #### Description
 `Buy the plot you are standing on`
 #### Usage
@@ -145,7 +145,7 @@
 
 ***
 
-## [/CHAT](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Chat.java)    
+## [CHAT](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Chat.java)    
 #### Description
 `Toggle plot chat on or off`
 #### Usage
@@ -156,7 +156,7 @@
 
 ***
 
-## [/CLAIM](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Claim.java)    
+## [CLAIM](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Claim.java)    
 #### Description
 `Claim the current plot you're standing on`
 #### Usage
@@ -174,7 +174,7 @@
 
 ***
 
-## [/CLEAR](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Clear.java)    
+## [CLEAR](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Clear.java)    
 #### Description
 `Clear a plot`
 #### Usage
@@ -190,7 +190,7 @@
 
 ***
 
-## [/CLUSTER](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Cluster.java)    
+## [CLUSTER](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Cluster.java)    
 #### Description
 `Manage a plot cluster`
 #### Usage
@@ -224,7 +224,7 @@
 
 ***
 
-## [/COMMENT](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Comment.java)    
+## [COMMENT](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Comment.java)    
 #### Description
 `Comment on a plot`
 #### Usage
@@ -237,7 +237,7 @@
 
 ***
 
-## [/CONDENSE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Condense.java)    
+## [CONDENSE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Condense.java)    
 #### Description
 `Condense a plotworld`
 #### Usage
@@ -250,7 +250,7 @@
 
 ***
 
-## [/CONFIRM](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Confirm.java)    
+## [CONFIRM](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Confirm.java)    
 #### Description
 `Confirm an action`
 #### Usage
@@ -261,7 +261,7 @@
 
 ***
 
-## [/CONTINUE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Continue.java)    
+## [CONTINUE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Continue.java)    
 #### Description
 `Continue a plot that was previously marked as done`
 #### Usage
@@ -276,7 +276,7 @@
 
 ***
 
-## [/COPY](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Copy.java)    
+## [COPY](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Copy.java)    
 #### Description
 `Copy a plot`
 #### Usage
@@ -289,7 +289,7 @@
 
 ***
 
-## [/CREATEROADSCHEMATIC](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/CreateRoadSchematic.java)    
+## [CREATEROADSCHEMATIC](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/CreateRoadSchematic.java)    
 #### Description
 `Add a road schematic to your world using the roads around your current plot`
 #### Usage
@@ -302,7 +302,7 @@
 
 ***
 
-## [/DATABASE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Database.java)    
+## [DATABASE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Database.java)    
 #### Description
 `Convert/Backup Storage`
 #### Usage
@@ -317,7 +317,7 @@
 
 ***
 
-## [/DEBUG](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Debug.java)    
+## [DEBUG](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Debug.java)    
 #### Description
 `Show debug information`
 #### Usage
@@ -328,7 +328,7 @@
 
 ***
 
-## [/DEBUGALLOWUNSAFE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugAllowUnsafe.java)    
+## [DEBUGALLOWUNSAFE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugAllowUnsafe.java)    
 #### Description
 `Allow unsafe actions until toggled off`
 #### Usage
@@ -339,7 +339,7 @@
 
 ***
 
-## [/DEBUGCLAIMTEST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugClaimTest.java)    
+## [DEBUGCLAIMTEST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugClaimTest.java)    
 #### Description
 `If you accidentally delete your database, this command will attempt to restore all plots based on the data from plot sighs. Execution time may vary`
 #### Usage
@@ -352,7 +352,7 @@
 
 ***
 
-## [/DEBUGCLEAR](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugClear.java)    
+## [DEBUGCLEAR](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugClear.java)    
 #### Description
 `Clear a plot using a fast experiment algorithm`
 #### Usage
@@ -368,7 +368,7 @@
 
 ***
 
-## [/DEBUGEXEC](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugExec.java)    
+## [DEBUGEXEC](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugExec.java)    
 #### Description
 `Mutli-purpose debug command`
 #### Usage
@@ -381,7 +381,7 @@
 
 ***
 
-## [/DEBUGFIXFLAGS](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugFixFlags.java)    
+## [DEBUGFIXFLAGS](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugFixFlags.java)    
 #### Description
 `Attempt to fix all flags for a world`
 #### Usage
@@ -394,7 +394,7 @@
 
 ***
 
-## [/DEBUGLOADTEST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugLoadTest.java)    
+## [DEBUGLOADTEST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugLoadTest.java)    
 #### Description
 `This debug command will force the reload of all plots in the DB`
 #### Usage
@@ -407,7 +407,7 @@
 
 ***
 
-## [/DEBUGPASTE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugPaste.java)    
+## [DEBUGPASTE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugPaste.java)    
 #### Description
 `Upload settings.yml & latest.log to hastebin`
 #### Usage
@@ -420,7 +420,7 @@
 
 ***
 
-## [/DEBUGROADREGEN](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugRoadRegen.java)    
+## [DEBUGROADREGEN](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugRoadRegen.java)    
 #### Description
 `Regenerate all roads based on the road schematic`
 #### Usage
@@ -431,7 +431,7 @@
 
 ***
 
-## [/DEBUGSAVETEST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugSaveTest.java)    
+## [DEBUGSAVETEST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugSaveTest.java)    
 #### Description
 `This command will force the recreation of all plots in the DB`
 #### Usage
@@ -444,7 +444,7 @@
 
 ***
 
-## [/DELETE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Delete.java)    
+## [DELETE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Delete.java)    
 #### Description
 `Delete a plot`
 #### Usage
@@ -461,7 +461,7 @@
 
 ***
 
-## [/DENY](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Deny.java)    
+## [DENY](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Deny.java)    
 #### Description
 `Deny a user from a plot`
 #### Usage
@@ -477,7 +477,7 @@
 
 ***
 
-## [/DONE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Done.java)    
+## [DONE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Done.java)    
 #### Description
 `Mark a plot as done`
 #### Usage
@@ -493,7 +493,7 @@
 
 ***
 
-## [/DOWNLOAD](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Download.java)    
+## [DOWNLOAD](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Download.java)    
 #### Description
 `Download your plot`
 #### Usage
@@ -509,7 +509,7 @@
 
 ***
 
-## [/FILL](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugFill.java)    
+## [FILL](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugFill.java)    
 #### Description
 `Fill or surround a plot in bedrock`
 #### Usage
@@ -525,7 +525,7 @@
 
 ***
 
-## [/FLAG](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/FlagCmd.java)    
+## [FLAG](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/FlagCmd.java)    
 #### Description
 `Manage plot flags`
 ##### Comments
@@ -560,7 +560,7 @@ plot flag list
 
 ***
 
-## [/HELP](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Help.java)    
+## [HELP](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Help.java)    
 #### Description
 `Get this help menu`
 #### Usage
@@ -573,7 +573,7 @@ plot flag list
 
 ***
 
-## [/HOME](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Home.java)    
+## [HOME](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Home.java)    
 #### Description
 `Go to your plot`
 #### Usage
@@ -586,7 +586,7 @@ plot flag list
 
 ***
 
-## [/INBOX](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Inbox.java)    
+## [INBOX](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Inbox.java)    
 #### Description
 `Review the comments for a plot`
 #### Usage
@@ -597,7 +597,7 @@ plot flag list
 
 ***
 
-## [/INFO](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Info.java)    
+## [INFO](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Info.java)    
 #### Description
 `Display plot info`
 #### Usage
@@ -610,7 +610,7 @@ plot flag list
 
 ***
 
-## [/KICK](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Kick.java)    
+## [KICK](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Kick.java)    
 #### Description
 `Kick a player from your plot`
 #### Usage
@@ -626,7 +626,7 @@ plot flag list
 
 ***
 
-## [/LIST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/list.java)    
+## [LIST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/list.java)    
 #### Description
 `List plots`
 #### Usage
@@ -665,7 +665,7 @@ plot flag list
 
 ***
 
-## [/LOAD](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Load.java)    
+## [LOAD](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Load.java)    
 #### Description
 `Load your plot`
 #### Usage
@@ -681,7 +681,7 @@ plot flag list
 
 ***
 
-## [/MERGE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Merge.java)    
+## [MERGE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Merge.java)    
 #### Description
 `Merge the plot you are standing on, with another plot`
 #### Usage
@@ -697,7 +697,7 @@ plot flag list
 
 ***
 
-## [/MOVE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Move.java)    
+## [MOVE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Move.java)    
 #### Description
 `Move a plot`
 #### Usage
@@ -710,7 +710,7 @@ plot flag list
 
 ***
 
-## [/MUSIC](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/MusicSubcommand.java)    
+## [MUSIC](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/MusicSubcommand.java)    
 #### Description
 `Player music in a plot`
 #### Usage
@@ -721,7 +721,7 @@ plot flag list
 
 ***
 
-## [/PLUGIN](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/plugin.java)    
+## [PLUGIN](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/plugin.java)    
 #### Description
 `Show plugin information`
 #### Usage
@@ -734,7 +734,7 @@ plot flag list
 
 ***
 
-## [/PURGE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Purge.java)    
+## [PURGE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Purge.java)    
 #### Description
 `Purge all plots for a world`
 #### Usage
@@ -747,7 +747,7 @@ plot flag list
 
 ***
 
-## [/RATE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Rate.java)    
+## [RATE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Rate.java)    
 #### Description
 `Rate the plot`
 #### Usage
@@ -763,7 +763,7 @@ plot flag list
 
 ***
 
-## [/REGENALLROADS](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/RegenAllRoads.java)    
+## [REGENALLROADS](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/RegenAllRoads.java)    
 #### Description
 `Regenerate all roads in the map using the set road schematic`
 #### Usage
@@ -778,7 +778,7 @@ plot flag list
 
 ***
 
-## [/RELOAD](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Reload.java)    
+## [RELOAD](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Reload.java)    
 #### Description
 `Reload configurations`
 #### Usage
@@ -789,7 +789,7 @@ plot flag list
 
 ***
 
-## [/REMOVE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Remove.java)    
+## [REMOVE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Remove.java)    
 #### Description
 `Remove a player from a plot`
 #### Usage
@@ -805,7 +805,7 @@ plot flag list
 
 ***
 
-## [/SAVE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Save.java)    
+## [SAVE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Save.java)    
 #### Description
 `Save your plot`
 #### Usage
@@ -821,7 +821,7 @@ plot flag list
 
 ***
 
-## [/SCHEMATIC](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/SchematicCmd.java)    
+## [SCHEMATIC](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/SchematicCmd.java)    
 #### Description
 `Schematic command`
 #### Usage
@@ -841,7 +841,7 @@ plot flag list
 
 ***
 
-## [/SET](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Set.java)    
+## [SET](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Set.java)    
 #### Description
 `Set a plot value`
 #### Usage
@@ -863,7 +863,7 @@ plot flag list
 
 ***
 
-## [/SETOWNER](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/SetOwner.java)    
+## [SETOWNER](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/SetOwner.java)    
 #### Description
 `Set the plot owner`
 #### Usage
@@ -882,7 +882,7 @@ plot flag list
 
 ***
 
-## [/SETUP](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Setup.java)    
+## [SETUP](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Setup.java)    
 #### Description
 `Setup wizard for plot worlds`
 #### Usage
@@ -895,7 +895,7 @@ plot flag list
 
 ***
 
-## [/SWAP](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Swap.java)    
+## [SWAP](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Swap.java)    
 #### Description
 `Swap two plots`
 #### Usage
@@ -911,7 +911,7 @@ plot flag list
 
 ***
 
-## [/TARGET](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Target.java)    
+## [TARGET](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Target.java)    
 #### Description
 `Target a plot with your compass`
 #### Usage
@@ -922,7 +922,7 @@ plot flag list
 
 ***
 
-## [/TEMPLATE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Template.java)    
+## [TEMPLATE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Template.java)    
 #### Description
 `Create or use a world template`
 #### Usage
@@ -933,7 +933,7 @@ plot flag list
 
 ***
 
-## [/TOGGLE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Toggle.java)    
+## [TOGGLE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Toggle.java)    
 #### Description
 `Toggle per user settings`
 #### Usage
@@ -946,7 +946,7 @@ plot flag list
 
 ***
 
-## [/TP](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/TP.java)    
+## [TP](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/TP.java)    
 #### Description
 `Teleport to a plot`
 #### Usage
@@ -957,7 +957,7 @@ plot flag list
 
 ***
 
-## [/TRIM](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Trim.java)    
+## [TRIM](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Trim.java)    
 #### Description
 `Delete unmodified portions of your plotworld`
 #### Usage
@@ -970,7 +970,7 @@ plot flag list
 
 ***
 
-## [/TRUST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Trust.java)    
+## [TRUST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Trust.java)    
 #### Description
 `Allow a player to build in a plot`
 #### Usage
@@ -986,7 +986,7 @@ plot flag list
 
 ***
 
-## [/UNCLAIM](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Unclaim.java)    
+## [UNCLAIM](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Unclaim.java)    
 #### Description
 `Unclaim a plot`
 #### Usage
@@ -1000,7 +1000,7 @@ plot flag list
 
 ***
 
-## [/UNDENY](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Undeny.java)    
+## [UNDENY](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Undeny.java)    
 #### Description
 `Remove a denied user from a plot`
 #### Usage
@@ -1016,7 +1016,7 @@ plot flag list
 
 ***
 
-## [/UNLINK](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Unlink.java)    
+## [UNLINK](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Unlink.java)    
 #### Description
 `Unlink a mega-plot`
 #### Usage
@@ -1033,7 +1033,7 @@ plot flag list
 
 ***
 
-## [/UNTRUST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Untrust.java)    
+## [UNTRUST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Untrust.java)    
 #### Description
 `Remove a trusted user from a plot`
 #### Usage
@@ -1049,7 +1049,7 @@ plot flag list
 
 ***
 
-## [/UPDATE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Update.java)    
+## [UPDATE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Update.java)    
 #### Description
 `Update PlotSquared`
 #### Usage
@@ -1062,7 +1062,7 @@ plot flag list
 
 ***
 
-## [/VISIT](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Visit.java)    
+## [VISIT](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Visit.java)    
 #### Description
 `Visit someones plot`
 #### Usage
@@ -1082,7 +1082,7 @@ plot flag list
 
 ***
 
-## [/WEANYWHERE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/WE_Anywhere.java)    
+## [WEANYWHERE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/WE_Anywhere.java)    
 #### Description
 `Force bypass of WorldEdit`
 #### Usage
