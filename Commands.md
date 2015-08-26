@@ -1,3 +1,8 @@
+### Want to document some commands?
+ - This page is automatically generated
+ - Fork the project and add a javadoc comment to one of the command classes
+ - Then do a pull request and it will be added to this page
+
 # Contents
 ###### CLAIMING
  - [/buy](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#buy)    
@@ -117,7 +122,7 @@
 `[ bo2 ]`
 #### Permissions
 ##### Primary
- - plots.done    
+ - plots.bo3    
 
 ##### Other
  - plots.admin.command.bo3
