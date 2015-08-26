@@ -1,1072 +1,1041 @@
-__Note: This is an auto generated page, please ignore any stacktraces__
-## Contents
+# Contents
+###### CLAIMING
+ - [/buy](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#buy)    
+ - [/auto](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#auto)    
+ - [/claim](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#claim)    
 
-##### CLAIMING   
-java.lang.NullPointerException
-	at com.intellectualcrafters.plot.commands.DebugExec.<init>(DebugExec.java:93)
-	at com.intellectualcrafters.plot.commands.MainCommand.<init>(MainCommand.java:121)
-	at com.intellectualcrafters.plot.commands.MainCommand.getInstance(MainCommand.java:59)
-	at com.intellectualcrafters.plot.commands.test.main(test.java:13)
- -  [/buy](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#buy)    
- -  [/auto](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#auto)    
- -  [/claim](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#claim)    
+###### TELEPORT
+ - [/tp](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#tp)    
+ - [/visit](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#visit)    
+ - [/home](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#home)    
 
-##### TELEPORT   
- -  [/tp](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#tp)    
- -  [/visit](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#visit)    
- -  [/home](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#home)    
+###### ACTIONS
+ - [/kick](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#kick)    
+ - [/undeny](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#undeny)    
+ - [/save](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#save)    
+ - [/download](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#download)    
+ - [/unlink](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#unlink)    
+ - [/chat](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#chat)    
+ - [/unclaim](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#unclaim)    
+ - [/purge](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#purge)    
+ - [/move](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#move)    
+ - [/copy](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#copy)    
+ - [/setowner](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#setowner)    
+ - [/done](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#done)    
+ - [/flag](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#flag)    
+ - [/bo3](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#bo3)    
+ - [/load](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#load)    
+ - [/comment](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#comment)    
+ - [/remove](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#remove)    
+ - [/set](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#set)    
+ - [/merge](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#merge)    
+ - [/inbox](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#inbox)    
+ - [/add](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#add)    
+ - [/clear](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#clear)    
+ - [/toggle](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#toggle)    
+ - [/rate](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#rate)    
+ - [/deny](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#deny)    
+ - [/setup](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#setup)    
+ - [/delete](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#delete)    
+ - [/music](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#music)    
+ - [/trust](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#trust)    
+ - [/schematic](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#schematic)    
+ - [/continue](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#continue)    
+ - [/target](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#target)    
+ - [/swap](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#swap)    
+ - [/confirm](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#confirm)    
+ - [/untrust](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#untrust)    
 
-##### ACTIONS   
- -  [/kick](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#kick)    
- -  [/undeny](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#undeny)    
- -  [/save](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#save)    
- -  [/download](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#download)    
- -  [/unlink](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#unlink)    
- -  [/chat](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#chat)    
- -  [/unclaim](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#unclaim)    
- -  [/purge](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#purge)    
- -  [/move](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#move)    
- -  [/copy](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#copy)    
- -  [/setowner](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#setowner)    
- -  [/done](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#done)    
- -  [/flag](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#flag)    
- -  [/bo3](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#bo3)    
- -  [/load](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#load)    
- -  [/comment](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#comment)    
- -  [/remove](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#remove)    
- -  [/set](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#set)    
- -  [/merge](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#merge)    
- -  [/inbox](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#inbox)    
- -  [/add](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#add)    
- -  [/clear](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#clear)    
- -  [/toggle](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#toggle)    
- -  [/rate](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#rate)    
- -  [/deny](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#deny)    
- -  [/setup](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#setup)    
- -  [/delete](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#delete)    
- -  [/music](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#music)    
- -  [/trust](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#trust)    
- -  [/schematic](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#schematic)    
- -  [/continue](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#continue)    
- -  [/target](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#target)    
- -  [/swap](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#swap)    
- -  [/confirm](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#confirm)    
- -  [/untrust](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#untrust)    
+###### INFO
+ - [/plugin](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#plugin)    
+ - [/info](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#info)    
+ - [/help](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#help)    
+ - [/reload](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#reload)    
+ - [/list](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#list)    
 
-##### INFO   
- -  [/plugin](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#plugin)    
- -  [/info](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#info)    
- -  [/help](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#help)    
- -  [/reload](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#reload)    
- -  [/list](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#list)    
+###### DEBUG
+ - [/debugsavetest](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugsavetest)    
+ - [/condense](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#condense)    
+ - [/debugexec](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugexec)    
+ - [/template](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#template)    
+ - [/debugroadregen](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugroadregen)    
+ - [/createroadschematic](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#createroadschematic)    
+ - [/debugfixflags](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugfixflags)    
+ - [/debugloadtest](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugloadtest)    
+ - [/update](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#update)    
+ - [/debug](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debug)    
+ - [/debugclaimtest](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugclaimtest)    
+ - [/trim](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#trim)    
+ - [/regenallroads](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#regenallroads)    
+ - [/debugallowunsafe](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugallowunsafe)    
+ - [/fill](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#fill)    
+ - [/database](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#database)    
+ - [/debugpaste](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugpaste)    
+ - [/debugclear](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugclear)    
 
-##### DEBUG   
- -  [/debugsavetest](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugsavetest)    
- -  [/condense](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#condense)    
- -  [/debugexec](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugexec)    
- -  [/template](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#template)    
- -  [/debugroadregen](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugroadregen)    
- -  [/createroadschematic](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#createroadschematic)    
- -  [/debugfixflags](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugfixflags)    
- -  [/debugloadtest](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugloadtest)    
- -  [/update](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#update)    
- -  [/debug](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debug)    
- -  [/debugclaimtest](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugclaimtest)    
- -  [/trim](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#trim)    
- -  [/regenallroads](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#regenallroads)    
- -  [/debugallowunsafe](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugallowunsafe)    
- -  [/fill](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#fill)    
- -  [/database](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#database)    
- -  [/debugpaste](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugpaste)    
- -  [/debugclear](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugclear)    
-
-***
-
-## [/ADD](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Add.java)
+# Commands
+## [/ADD](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Add.java)    
 #### Description
 `Allow a user to build while you are online`
 #### Usage
 `/plot add <player>`
-##### Required arguments
-`PlayerName` : `Dinnerbone`
-##### Required callers
-`NONE`
 #### Aliases
-`[a]`
+`[ a ]`
 #### Permissions
 ##### Primary
-plots.add`
+ - plots.add    
+
+##### Other
+ - plots.admin.command.add
 
 ***
 
-## [/AUTO](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Auto.java)
+## [/AUTO](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Auto.java)    
 #### Description
 `Claim the nearest plot`
 #### Usage
 `/plot auto`
-##### Required callers
-`NONE`
 #### Aliases
-`[a]`
+`[ a ]`
 #### Permissions
 ##### Primary
-plots.auto`
+ - plots.auto    
+
+##### Other
+ - plots.auto.mega
+ - plots.claim.<arg>
+ - plots.admin.command.schematic
 
 ***
 
-## [/BO3](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/BO3.java)
+## [/BO3](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/BO3.java)    
 #### Description
 `Mark a plot as done`
 #### Usage
 `/{label} bo3`
-##### Required callers
-`NONE`
 #### Aliases
-`[bo2]`
+`[ bo2 ]`
 #### Permissions
 ##### Primary
-plots.done`
+ - plots.done    
+
+##### Other
+ - plots.admin.command.bo3
 
 ***
 
-## [/BUY](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Buy.java)
+## [/BUY](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Buy.java)    
 #### Description
 `Buy the plot you are standing on`
 #### Usage
 `/plot buy`
-##### Required callers
-`NONE`
 #### Aliases
-`[b]`
+`[ b ]`
 #### Permissions
 ##### Primary
-plots.buy`
+ - plots.buy    
 
 ***
 
-## [/CHAT](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Chat.java)
+## [/CHAT](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Chat.java)    
 #### Description
-`Toggle plto chant on or off`
+`Toggle plot chat on or off`
 #### Usage
 `/plot chat [on|off]`
-##### Required callers
-`NONE`
-#### Aliases
-`[]`
 #### Permissions
 ##### Primary
-plots.chat`
+ - plots.chat    
 
 ***
 
-## [/CLAIM](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Claim.java)
+## [/CLAIM](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Claim.java)    
 #### Description
 `Claim the current plot you're standing on`
 #### Usage
 `/plot claim`
-##### Required callers
-`NONE`
 #### Aliases
-`[c]`
+`[ c ]`
 #### Permissions
 ##### Primary
-plots.claim`
+ - plots.claim    
+
+##### Other
+ - plots.claim.<arg>
+ - plots.admin.command.schematic
 
 ***
 
-## [/CLEAR](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Clear.java)
+## [/CLEAR](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Clear.java)    
 #### Description
 `Clear a plot`
 #### Usage
 `/plot clear [id]`
-##### Required callers
-`NONE`
-#### Aliases
-`[]`
 #### Permissions
 ##### Primary
-plots.clear`
+ - plots.clear    
+
+##### Other
+ - plots.admin.command.clear
+ - plots.continue
+ - plots.confirm.bypass
 
 ***
 
-## [/COMMENT](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Comment.java)
+## [/COMMENT](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Comment.java)    
 #### Description
 `Comment on a plot`
 #### Usage
 `/{label} comment`
-##### Required callers
-`NONE`
 #### Aliases
-`[msg]`
+`[ msg ]`
 #### Permissions
 ##### Primary
-plots.comment`
+ - plots.comment    
 
 ***
 
-## [/CONDENSE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Condense.java)
+## [/CONDENSE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Condense.java)    
 #### Description
 `Condense a plotworld`
 #### Usage
 `/{label} condense`
-##### Required callers
+#### Required callers
 `CONSOLE`
-#### Aliases
-`[]`
 #### Permissions
 ##### Primary
-plots.admin`
+ - plots.admin    
 
 ***
 
-## [/CONFIRM](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Confirm.java)
+## [/CONFIRM](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Confirm.java)    
 #### Description
 `Confirm an action`
 #### Usage
 `/{label} confirm`
-##### Required callers
-`NONE`
-#### Aliases
-`[]`
 #### Permissions
 ##### Primary
-plots.use`
+ - plots.use    
 
 ***
 
-## [/CONTINUE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Continue.java)
+## [/CONTINUE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Continue.java)    
 #### Description
 `Continue a plot that was previously marked as done`
 #### Usage
 `/{label} continue`
-##### Required callers
-`NONE`
-#### Aliases
-`[]`
 #### Permissions
 ##### Primary
-plots.continue`
+ - plots.continue    
+
+##### Other
+ - plots.admin.command.continue
+ - plots.continue
 
 ***
 
-## [/COPY](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Copy.java)
+## [/COPY](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Copy.java)    
 #### Description
 `Copy a plot`
 #### Usage
 `/plot copy <X;Z>`
-##### Required arguments
-`PlotID` : `-6;3`
-##### Required callers
-`NONE`
 #### Aliases
-`[copypaste]`
+`[ copypaste ]`
 #### Permissions
 ##### Primary
-plots.copy`
+ - plots.copy    
 
 ***
 
-## [/CREATEROADSCHEMATIC](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/CreateRoadSchematic.java)
+## [/CREATEROADSCHEMATIC](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/CreateRoadSchematic.java)    
 #### Description
 `Add a road schematic to your world using the roads around your current plot`
 #### Usage
 `/plot createroadschematic`
-##### Required callers
-`NONE`
 #### Aliases
-`[crs]`
+`[ crs ]`
 #### Permissions
 ##### Primary
-plots.createroadschematic`
+ - plots.createroadschematic    
 
 ***
 
-## [/DATABASE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Database.java)
+## [/DATABASE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Database.java)    
 #### Description
 `Convert/Backup Storage`
 #### Usage
 `/plots database [world] <sqlite|mysql|import>`
-##### Required callers
+#### Required callers
 `CONSOLE`
 #### Aliases
-`[convert]`
+`[ convert ]`
 #### Permissions
 ##### Primary
-plots.database`
+ - plots.database    
 
 ***
 
-## [/DEBUG](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Debug.java)
+## [/DEBUG](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Debug.java)    
 #### Description
 `Show debug information`
 #### Usage
 `/plot debug [msg]`
-##### Required callers
-`NONE`
-#### Aliases
-`[]`
 #### Permissions
 ##### Primary
-plots.admin`
+ - plots.admin    
 
 ***
 
-## [/DEBUGALLOWUNSAFE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugAllowUnsafe.java)
+## [/DEBUGALLOWUNSAFE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugAllowUnsafe.java)    
 #### Description
 `Allow unsafe actions until toggled off`
 #### Usage
 `/plot debugallowunsafe`
-##### Required callers
-`NONE`
-#### Aliases
-`[]`
 #### Permissions
 ##### Primary
-plots.debugallowunsafe`
+ - plots.debugallowunsafe    
 
 ***
 
-## [/DEBUGCLAIMTEST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugClaimTest.java)
+## [/DEBUGCLAIMTEST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugClaimTest.java)    
 #### Description
 `If you accidentally delete your database, this command will attempt to restore all plots based on the data from plot sighs. Execution time may vary`
 #### Usage
 `/{label} debugclaimtest`
-##### Required callers
+#### Required callers
 `CONSOLE`
-#### Aliases
-`[]`
 #### Permissions
 ##### Primary
-plots.debugclaimtest`
+ - plots.debugclaimtest    
 
 ***
 
-## [/DEBUGCLEAR](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugClear.java)
+## [/DEBUGCLEAR](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugClear.java)    
 #### Description
 `Clear a plot using a fast experiment algorithm`
 #### Usage
 `/{label} debugclear`
-##### Required callers
-`NONE`
 #### Aliases
-`[fastclear]`
+`[ fastclear ]`
 #### Permissions
 ##### Primary
-plots.debugclear`
+ - plots.debugclear    
+
+##### Other
+ - plots.admin.command.debugclear
 
 ***
 
-## [/DEBUGEXEC](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugExec.java)
+## [/DEBUGEXEC](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugExec.java)    
 #### Description
 `Mutli-purpose debug command`
 #### Usage
 `/{label} debugexec`
-##### Required callers
-`NONE`
 #### Aliases
-`[exec]`
+`[ exec ]`
 #### Permissions
 ##### Primary
-plots.admin`
+ - plots.admin    
 
 ***
 
-## [/DEBUGFIXFLAGS](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugFixFlags.java)
+## [/DEBUGFIXFLAGS](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugFixFlags.java)    
 #### Description
 `Attempt to fix all flags for a world`
 #### Usage
 `/plot debugfixflags <world>`
-##### Required arguments
-`String` : `Example`
-##### Required callers
+#### Required callers
 `CONSOLE`
-#### Aliases
-`[]`
 #### Permissions
 ##### Primary
-plots.debugfixflags`
+ - plots.debugfixflags    
 
 ***
 
-## [/DEBUGLOADTEST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugLoadTest.java)
+## [/DEBUGLOADTEST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugLoadTest.java)    
 #### Description
 `This debug command will force the reload of all plots in the DB`
 #### Usage
 `/plot debugloadtest`
-##### Required callers
+#### Required callers
 `CONSOLE`
-#### Aliases
-`[]`
 #### Permissions
 ##### Primary
-plots.debugloadtest`
+ - plots.debugloadtest    
 
 ***
 
-## [/DEBUGPASTE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugPaste.java)
+## [/DEBUGPASTE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugPaste.java)    
 #### Description
 `Upload settings.yml & latest.log to hastebin`
 #### Usage
 `/plot debugpaste`
-##### Required callers
-`NONE`
 #### Aliases
-`[dp]`
+`[ dp ]`
 #### Permissions
 ##### Primary
-plots.debugpaste`
+ - plots.debugpaste    
 
 ***
 
-## [/DEBUGROADREGEN](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugRoadRegen.java)
+## [/DEBUGROADREGEN](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugRoadRegen.java)    
 #### Description
 `Regenerate all roads based on the road schematic`
 #### Usage
 `/plot debugroadregen`
-##### Required callers
-`NONE`
-#### Aliases
-`[]`
 #### Permissions
 ##### Primary
-plots.debugroadregen`
+ - plots.debugroadregen    
 
 ***
 
-## [/DEBUGSAVETEST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugSaveTest.java)
+## [/DEBUGSAVETEST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugSaveTest.java)    
 #### Description
 `This command will force the recreation of all plots in the DB`
 #### Usage
 `/plot debugsavetest`
-##### Required callers
+#### Required callers
 `CONSOLE`
-#### Aliases
-`[]`
 #### Permissions
 ##### Primary
-plots.debugsavetest`
+ - plots.debugsavetest    
 
 ***
 
-## [/DELETE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Delete.java)
+## [/DELETE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Delete.java)    
 #### Description
 `Delete a plot`
 #### Usage
 `/plot delete`
-##### Required callers
-`NONE`
 #### Aliases
-`[dispose, del]`
+`[ dispose,del ]`
 #### Permissions
 ##### Primary
-plots.delete`
+ - plots.delete    
+
+##### Other
+ - plots.admin.command.delete
+ - plots.confirm.bypass
 
 ***
 
-## [/DENY](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Deny.java)
+## [/DENY](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Deny.java)    
 #### Description
 `Deny a user from a plot`
 #### Usage
 `/plot deny <player>`
-##### Required arguments
-`PlayerName` : `Dinnerbone`
-##### Required callers
-`NONE`
 #### Aliases
-`[d]`
+`[ d ]`
 #### Permissions
 ##### Primary
-plots.deny`
+ - plots.deny    
+
+##### Other
+ - plots.admin.command.deny
 
 ***
 
-## [/DONE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Done.java)
+## [/DONE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Done.java)    
 #### Description
 `Mark a plot as done`
 #### Usage
 `/{label} done`
-##### Required callers
-`NONE`
 #### Aliases
-`[submit]`
+`[ submit ]`
 #### Permissions
 ##### Primary
-plots.done`
+ - plots.done    
+
+##### Other
+ - plots.admin.command.done
 
 ***
 
-## [/DOWNLOAD](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Download.java)
+## [/DOWNLOAD](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Download.java)    
 #### Description
 `Download your plot`
 #### Usage
 `/{label} download`
-##### Required callers
-`NONE`
 #### Aliases
-`[dl]`
+`[ dl ]`
 #### Permissions
 ##### Primary
-plots.download`
+ - plots.download    
+
+##### Other
+ - plots.admin.command.download
 
 ***
 
-## [/FILL](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugFill.java)
+## [/FILL](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugFill.java)    
 #### Description
 `Fill or surround a plot in bedrock`
 #### Usage
 `/plot fill`
-##### Required callers
-`NONE`
 #### Aliases
-`[debugfill]`
+`[ debugfill ]`
 #### Permissions
 ##### Primary
-plots.fill`
+ - plots.fill    
+
+##### Other
+ - plots.admin.command.fill
 
 ***
 
-## [/FLAG](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/FlagCmd.java)
+## [/FLAG](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/FlagCmd.java)    
 #### Description
 `Manage plot flags`
+##### Comments
+``` java
+plot flag set fly true
+plot flag remove fly
+plot flag remove use 1,3
+plot flag add use 2,4
+plot flag list
+```
 #### Usage
 `/plot flag <set|remove|add|list|info>  <value>`
-##### Required callers
-`NONE`
 #### Aliases
-`[f]`
+`[ f ]`
 #### Permissions
 ##### Primary
-plots.flag`
+ - plots.flag    
+
+##### Other
+ - plots.set.flag.other
+ - plots.set.flag
+ - plots.set.flag
+ - plots.set.flag.<arg>
+ - plots.set.flag.<arg>.<arg>
+ - plots.flag.remove
+ - plots.set.flag.<arg>
+ - plots.set.flag.<arg>.<arg>
+ - plots.flag.add
+ - plots.set.flag.<arg>
+ - plots.set.flag.<arg>.<arg>
+ - plots.flag.list
 
 ***
 
-## [/HELP](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Help.java)
+## [/HELP](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Help.java)    
 #### Description
 `Get this help menu`
 #### Usage
 `/{label} help`
-##### Required callers
-`NONE`
 #### Aliases
-`[he]`
+`[ he ]`
 #### Permissions
 ##### Primary
-plots.help`
+ - plots.help    
 
 ***
 
-## [/HOME](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Home.java)
+## [/HOME](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Home.java)    
 #### Description
 `Go to your plot`
 #### Usage
 `/plot home [id|alias]`
-##### Required callers
-`NONE`
 #### Aliases
-`[h]`
+`[ h ]`
 #### Permissions
 ##### Primary
-plots.home`
+ - plots.home    
 
 ***
 
-## [/INBOX](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Inbox.java)
+## [/INBOX](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Inbox.java)    
 #### Description
 `Review the comments for a plot`
 #### Usage
 `/plot inbox [inbox] [delete <index>|clear|page]`
-##### Required callers
-`NONE`
-#### Aliases
-`[]`
 #### Permissions
 ##### Primary
-plots.inbox`
+ - plots.inbox    
 
 ***
 
-## [/INFO](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Info.java)
+## [/INFO](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Info.java)    
 #### Description
 `Display plot info`
 #### Usage
 `/plot info <id>`
-##### Required callers
-`NONE`
 #### Aliases
-`[i]`
+`[ i ]`
 #### Permissions
 ##### Primary
-plots.info`
+ - plots.info    
 
 ***
 
-## [/KICK](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Kick.java)
+## [/KICK](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Kick.java)    
 #### Description
 `Kick a player from your plot`
 #### Usage
 `/{label} kick`
-##### Required callers
-`NONE`
 #### Aliases
-`[k]`
+`[ k ]`
 #### Permissions
 ##### Primary
-plots.kick`
+ - plots.kick    
+
+##### Other
+ - plots.admin.command.kick
 
 ***
 
-## [/LIST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/list.java)
+## [/LIST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/list.java)    
 #### Description
 `List plots`
 #### Usage
 `/{label} list`
-##### Required callers
-`NONE`
 #### Aliases
-`[l]`
+`[ l ]`
 #### Permissions
 ##### Primary
-plots.list`
+ - plots.list    
+
+##### Other
+ - plots.list.forsale
+ - plots.list.mine
+ - plots.list.shared
+ - plots.list.world
+ - plots.list.top
+ - plots.list.all
+ - plots.list.unowned
+ - plots.list.unknown
+ - plots.list.player
+ - plots.list.world
+ - plots.list.done
+ - plots.list.mine
+ - plots.list.shared
+ - plots.list.world
+ - plots.list.world.<arg>
+ - plots.list.all
+ - plots.list.done
+ - plots.list.top
+ - plots.list.forsale
+ - plots.list.unowned
+ - plots.list.unknown
+ - plots.list.world
+ - plots.list.world.<arg>
+ - plots.list.player
 
 ***
 
-## [/LOAD](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Load.java)
+## [/LOAD](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Load.java)    
 #### Description
 `Load your plot`
 #### Usage
 `/plot restore`
-##### Required callers
-`NONE`
 #### Aliases
-`[restore]`
+`[ restore ]`
 #### Permissions
 ##### Primary
-plots.load`
+ - plots.load    
+
+##### Other
+ - plots.admin.command.load
 
 ***
 
-## [/MERGE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Merge.java)
+## [/MERGE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Merge.java)    
 #### Description
 `Merge the plot you are standing on, with another plot`
 #### Usage
 `/plot merge [direction]`
-##### Required callers
-`NONE`
 #### Aliases
-`[m]`
+`[ m ]`
 #### Permissions
 ##### Primary
-plots.merge`
+ - plots.merge    
+
+##### Other
+ - plots.admin.command.merge
 
 ***
 
-## [/MOVE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Move.java)
+## [/MOVE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Move.java)    
 #### Description
 `Move a plot`
 #### Usage
 `/{label} move`
-##### Required arguments
-`PlotID` : `-6;3`
-##### Required callers
-`NONE`
 #### Aliases
-`[debugmove]`
+`[ debugmove ]`
 #### Permissions
 ##### Primary
-plots.move`
+ - plots.move    
 
 ***
 
-## [/MUSIC](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/MusicSubcommand.java)
+## [/MUSIC](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/MusicSubcommand.java)    
 #### Description
 `Player music in a plot`
 #### Usage
 `/plot music`
-##### Required callers
-`NONE`
-#### Aliases
-`[]`
 #### Permissions
 ##### Primary
-plots.music`
+ - plots.music    
 
 ***
 
-## [/PLUGIN](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/plugin.java)
+## [/PLUGIN](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/plugin.java)    
 #### Description
 `Show plugin information`
 #### Usage
 `/{label} plugin`
-##### Required callers
-`NONE`
 #### Aliases
-`[version]`
+`[ version ]`
 #### Permissions
 ##### Primary
-plots.use`
+ - plots.use    
 
 ***
 
-## [/PURGE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Purge.java)
+## [/PURGE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Purge.java)    
 #### Description
 `Purge all plots for a world`
 #### Usage
 `/{label} purge`
-##### Required callers
+#### Required callers
 `CONSOLE`
-#### Aliases
-`[]`
 #### Permissions
 ##### Primary
-plots.admin`
+ - plots.admin    
 
 ***
 
-## [/RATE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Rate.java)
+## [/RATE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Rate.java)    
 #### Description
 `Rate the plot`
 #### Usage
 `/plot rate [#|next]`
-##### Required callers
-`NONE`
 #### Aliases
-`[rt]`
+`[ rt ]`
 #### Permissions
 ##### Primary
-plots.rate`
+ - plots.rate    
+
+##### Other
+ - plots.comment
 
 ***
 
-## [/REGENALLROADS](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/RegenAllRoads.java)
+## [/REGENALLROADS](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/RegenAllRoads.java)    
 #### Description
 `Regenerate all roads in the map using the set road schematic`
 #### Usage
 `/plot regenallroads <world>`
-##### Required arguments
-`String` : `Example`
-##### Required callers
+#### Required callers
 `CONSOLE`
 #### Aliases
-`[rgar]`
+`[ rgar ]`
 #### Permissions
 ##### Primary
-plots.regenallroads`
+ - plots.regenallroads    
 
 ***
 
-## [/RELOAD](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Reload.java)
+## [/RELOAD](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Reload.java)    
 #### Description
 `Reload configurations`
 #### Usage
 `/plot reload`
-##### Required callers
-`NONE`
-#### Aliases
-`[]`
 #### Permissions
 ##### Primary
-plots.admin.command.reload`
+ - plots.admin.command.reload    
 
 ***
 
-## [/REMOVE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Remove.java)
+## [/REMOVE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Remove.java)    
 #### Description
 `Remove a player from a plot`
 #### Usage
 `/plot remove <player>`
-##### Required arguments
-`PlayerName` : `Dinnerbone`
-##### Required callers
-`NONE`
 #### Aliases
-`[r]`
+`[ r ]`
 #### Permissions
 ##### Primary
-plots.remove`
+ - plots.remove    
+
+##### Other
+ - plots.admin.command.remove
 
 ***
 
-## [/SAVE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Save.java)
+## [/SAVE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Save.java)    
 #### Description
 `Save your plot`
 #### Usage
 `/{label} save`
-##### Required callers
-`NONE`
 #### Aliases
-`[backup]`
+`[ backup ]`
 #### Permissions
 ##### Primary
-plots.save`
+ - plots.save    
+
+##### Other
+ - plots.admin.command.save
 
 ***
 
-## [/SCHEMATIC](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/SchematicCmd.java)
+## [/SCHEMATIC](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/SchematicCmd.java)    
 #### Description
 `Schematic command`
 #### Usage
 `/plot schematic <arg...>`
-##### Required callers
-`NONE`
 #### Aliases
-`[sch]`
+`[ sch ]`
 #### Permissions
 ##### Primary
-plots.schematic`
+ - plots.schematic    
+
+##### Other
+ - plots.schematic.paste
+ - plots.admin.command.schematic.paste
+ - plots.schematic.test
+ - plots.schematic.save
+ - plots.admin.command.schematic.save
 
 ***
 
-## [/SET](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Set.java)
+## [/SET](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Set.java)    
 #### Description
 `Set a plot value`
 #### Usage
 `/plot set <biome|alias|home|flag> <value...>`
-##### Required callers
-`NONE`
 #### Aliases
-`[s]`
+`[ s ]`
 #### Permissions
 ##### Primary
-plots.set`
+ - plots.set    
+
+##### Other
+ - plots.set.other
+ - plots.set.flag.<arg>
+ - plots.set.home
+ - plots.set.desc
+ - plots.set.alias
+ - plots.set.biome
+ - plots.set.<arg>
 
 ***
 
-## [/SETOWNER](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/SetOwner.java)
+## [/SETOWNER](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/SetOwner.java)    
 #### Description
 `Set the plot owner`
 #### Usage
 `/plot setowner <player>`
-##### Required arguments
-`PlayerName` : `Dinnerbone`
-##### Required callers
-`NONE`
 #### Aliases
-`[so]`
+`[ so ]`
 #### Permissions
 ##### Primary
-plots.set.owner`
+ - plots.set.owner    
+
+##### Other
+ - plots.admin.command.setowner
+ - plots.admin.command.setowner
+ - plots.admin.command.setowner
+ - plots.admin.command.setowner
 
 ***
 
-## [/SETUP](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Setup.java)
+## [/SETUP](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Setup.java)    
 #### Description
 `Setup wizard for plot worlds`
 #### Usage
 `/plot setup`
-##### Required callers
-`NONE`
 #### Aliases
-`[create]`
+`[ create ]`
 #### Permissions
 ##### Primary
-plots.admin.command.setup`
+ - plots.admin.command.setup    
 
 ***
 
-## [/SWAP](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Swap.java)
+## [/SWAP](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Swap.java)    
 #### Description
 `Swap two plots`
 #### Usage
 `/{label} swap`
-##### Required callers
-`NONE`
 #### Aliases
-`[switch]`
+`[ switch ]`
 #### Permissions
 ##### Primary
-plots.swap`
+ - plots.swap    
+
+##### Other
+ - plots.admin.command.swap
 
 ***
 
-## [/TARGET](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Target.java)
+## [/TARGET](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Target.java)    
 #### Description
 `Target a plot with your compass`
 #### Usage
 `/plot target <X;Z|nearest>`
-##### Required arguments
-`PlotID` : `-6;3`
-##### Required callers
-`NONE`
-#### Aliases
-`[]`
 #### Permissions
 ##### Primary
-plots.target`
+ - plots.target    
 
 ***
 
-## [/TEMPLATE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Template.java)
+## [/TEMPLATE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Template.java)    
 #### Description
 `Create or use a world template`
 #### Usage
 `/plot template [import|export] <world> <template>`
-##### Required callers
-`NONE`
-#### Aliases
-`[]`
 #### Permissions
 ##### Primary
-plots.admin`
+ - plots.admin    
 
 ***
 
-## [/TOGGLE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Toggle.java)
+## [/TOGGLE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Toggle.java)    
 #### Description
 `Toggle per user settings`
 #### Usage
 `/plot toggle <setting>`
-##### Required callers
-`NONE`
 #### Aliases
-`[attribute]`
+`[ attribute ]`
 #### Permissions
 ##### Primary
-plots.use`
+ - plots.use    
 
 ***
 
-## [/TP](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/TP.java)
+## [/TP](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/TP.java)    
 #### Description
 `Teleport to a plot`
 #### Usage
 `/plot tp <alias|id>`
-##### Required arguments
-`String` : `Example`
-##### Required callers
-`NONE`
-#### Aliases
-`[]`
 #### Permissions
 ##### Primary
-plots.tp`
+ - plots.tp    
 
 ***
 
-## [/TRIM](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Trim.java)
+## [/TRIM](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Trim.java)    
 #### Description
 `Delete unmodified portions of your plotworld`
 #### Usage
 `/plot trim`
-##### Required callers
+#### Required callers
 `CONSOLE`
-#### Aliases
-`[]`
 #### Permissions
 ##### Primary
-plots.admin`
+ - plots.admin    
 
 ***
 
-## [/TRUST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Trust.java)
+## [/TRUST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Trust.java)    
 #### Description
 `Allow a player to build in a plot`
 #### Usage
 `/plot trust <player>`
-##### Required arguments
-`PlayerName` : `Dinnerbone`
-##### Required callers
-`NONE`
 #### Aliases
-`[t]`
+`[ t ]`
 #### Permissions
 ##### Primary
-plots.trust`
+ - plots.trust    
+
+##### Other
+ - plots.admin.command.trust
 
 ***
 
-## [/UNCLAIM](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Unclaim.java)
+## [/UNCLAIM](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Unclaim.java)    
 #### Description
 `Unclaim a plot`
 #### Usage
 `/plot unclaim`
-##### Required callers
-`NONE`
-#### Aliases
-`[]`
 #### Permissions
 ##### Primary
-plots.unclaim`
+ - plots.unclaim    
+
+##### Other
+ - plots.admin.command.unclaim
 
 ***
 
-## [/UNDENY](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Undeny.java)
+## [/UNDENY](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Undeny.java)    
 #### Description
 `Remove a denied user from a plot`
 #### Usage
 `/plot undeny <player>`
-##### Required arguments
-`PlayerName` : `Dinnerbone`
-##### Required callers
-`NONE`
 #### Aliases
-`[ud]`
+`[ ud ]`
 #### Permissions
 ##### Primary
-plots.undeny`
+ - plots.undeny    
+
+##### Other
+ - plots.admin.command.undeny
 
 ***
 
-## [/UNLINK](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Unlink.java)
+## [/UNLINK](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Unlink.java)    
 #### Description
 `Unlink a mega-plot`
 #### Usage
 `/plot unlink`
-##### Required callers
-`NONE`
 #### Aliases
-`[u, unmerge]`
+`[ u,unmerge ]`
 #### Permissions
 ##### Primary
-plots.unlink`
+ - plots.unlink    
+
+##### Other
+ - plots.admin.command.unlink
+ - plots.confirm.bypass
 
 ***
 
-## [/UNTRUST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Untrust.java)
+## [/UNTRUST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Untrust.java)    
 #### Description
 `Remove a trusted user from a plot`
 #### Usage
 `/plot untrust <player>`
-##### Required arguments
-`PlayerName` : `Dinnerbone`
-##### Required callers
-`NONE`
 #### Aliases
-`[ut]`
+`[ ut ]`
 #### Permissions
 ##### Primary
-plots.untrust`
+ - plots.untrust    
+
+##### Other
+ - plots.admin.command.untrust
 
 ***
 
-## [/UPDATE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Update.java)
+## [/UPDATE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Update.java)    
 #### Description
 `Update PlotSquared`
 #### Usage
 `/plot update`
-##### Required callers
-`NONE`
 #### Aliases
-`[updateplugin]`
+`[ updateplugin ]`
 #### Permissions
 ##### Primary
-plots.admin`
+ - plots.admin    
 
 ***
 
-## [/VISIT](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Visit.java)
+## [/VISIT](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Visit.java)    
 #### Description
 `Visit someones plot`
 #### Usage
 `/plot visit <player|aliases|world|id> [#]`
-##### Required arguments
-`String` : `Example`
-##### Required callers
-`NONE`
 #### Aliases
-`[v]`
+`[ v ]`
 #### Permissions
 ##### Primary
-plots.visit`
+ - plots.visit    
+
+##### Other
+ - plots.visit.unowned
+ - plots.visit.owned
+ - plots.home
+ - plots.visit.shared
+ - plots.visit.other
 
 ***
 
