@@ -5,4 +5,4 @@ Boolean
 False
 ### Function
 Has no effect on players already added to the plot.
-If set to true, players will be able to place vehicles
+If set to true, players will be able to place vehicles. This includes all minecart types and boat.
