@@ -4,4 +4,4 @@ UnsignedInteger
 ### Default Value
 Infinity
 ### Function
-Limits the amount of vehicles allowed to be spawned within the plot based on the flag value.
+Limits the amount of vehicles allowed to be spawned within the plot based on the flag value. This includes all minecart types and boat.
