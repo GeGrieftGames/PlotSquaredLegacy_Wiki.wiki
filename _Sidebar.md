@@ -13,6 +13,7 @@
 [PlotSquared.use_THIS.yml](https://github.com/IntellectualCrafters/PlotSquared/wiki/translations)    
 [style.yml](https://github.com/IntellectualCrafters/PlotSquared/wiki/styles)     
 [templates](https://github.com/IntellectualCrafters/PlotSquared/wiki/templates)    
+[UUID conversion](https://github.com/IntellectualSites/PlotSquared/wiki/UUID-conversion)    
 ####Commands
 [Base permissions](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#base-permissions)  
 [Bypass permissions](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#admin-bypass-permissions)  
@@ -22,14 +23,18 @@
 ####Usage
 ######Customization
 [Translation](https://github.com/IntellectualCrafters/PlotSquared/wiki/translation)  
-[Command aliases](https://github.com/IntellectualCrafters/PlotSquared/wiki/aliases)
+[Command aliases](https://github.com/IntellectualCrafters/PlotSquared/wiki/aliases)    
+[Web interface](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-web-interface)    
 ######World optimization
 [Border](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#world-border)  
 [Expiry](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#plot-expiry)  
 [Condensation](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#plot-condensation-added-in-275-intensive)  
 [Trim](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#world-trim-intensive)  
 [ChunkProcessor](https://github.com/IntellectualCrafters/PlotSquared/wiki/Chunk-processor)    
+[Fast WorldEdit](https://github.com/IntellectualSites/PlotSquared/wiki/WorldEdit-processing)    
+[Plot analysis](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-analysis)    
 ######World types
+[Augmented](https://github.com/IntellectualCrafters/PlotSquared/wiki/TerrainControl)    
 [Cluster](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)  
 ######Schematics
 [on Claim](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Schematic-on-claim)  
