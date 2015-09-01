@@ -12,6 +12,7 @@
 ####[ - Trim](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#world-trim-intensive)
 ####[ - ChunkProcessor](https://github.com/IntellectualCrafters/PlotSquared/wiki/Chunk-processor)
 ####[ - Fast Async WorldEdit](https://github.com/IntellectualSites/PlotSquared/wiki/WorldEdit-processing)    
+####[ - Plot analysis](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-analysis)    
 
 ***
 
