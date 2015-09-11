@@ -4,7 +4,7 @@
 
 ## How it works with PlotSquared
 Each world has it's own configuration. This is wrapped in a PlotWorld class for you.
-The Hybrid PlotWorld class has some standard settings, but not much.
+The PlotWorld class has some standard settings, but not much.
 **([[Click here to take a look|https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/object/PlotWorld.java]])**
 
 PlotSquared comes with a **[[HybridPlotWorld|https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/generator/HybridPlotWorld.java]]** class which has all the non generic settings we require for our generator. You are free to use this (through the API), or simply copy it if you just want to tweak a few things.
