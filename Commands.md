@@ -902,6 +902,12 @@ plot flag list
 ##### Primary
  - `plots.use`    
 
+##### Other
+ - `plots.worldedit.bypass`
+ - `plots.admin.command.chat`
+ - `plots.toggle.titles`
+ - `plots.toggle.chat`
+
 ***
 
 ## [TP](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/TP.java)    
