@@ -75,10 +75,8 @@
  - [/plot trim](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#trim)    
  - [/plot regenallroads](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#regenallroads)    
  - [/plot debugallowunsafe](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugallowunsafe)    
- - [/plot fill](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#fill)    
  - [/plot database](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#database)    
  - [/plot debugpaste](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugpaste)    
- - [/plot debugclear](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugclear)    
 
 # Commands
 ## [ADD](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Add.java)    
@@ -109,10 +107,11 @@
  - `plots.auto`    
 
 ##### Other
- - `plots.auto.mega`
- - `plots.claim.<arg>`
  - `plots.admin.command.schematic`
- - `plots.plot.#`
+ - `plots.plot.<#>`
+ - `plots.claim.<arg>`
+ - `plots.claim." + schemati`
+ - `plots.auto.mega`
 
 ***
 
@@ -168,9 +167,10 @@
  - `plots.claim`    
 
 ##### Other
- - `plots.claim.<arg>`
  - `plots.admin.command.schematic`
- - `plots.plot.#`
+ - `plots.plot.<#>`
+ - `plots.claim.<arg>`
+ - `plots.claim." + schemati`
 
 ***
 
@@ -184,8 +184,8 @@
  - `plots.clear`    
 
 ##### Other
- - `plots.admin.command.clear`
  - `plots.continue`
+ - `plots.admin.command.clear`
  - `plots.confirm.bypass`
 
 ***
@@ -202,25 +202,28 @@
  - `plots.cluster`    
 
 ##### Other
- - `plots.cluster.list`
- - `plots.cluster.create`
- - `plots.cluster.delete`
- - `plots.cluster.delete.other`
- - `plots.cluster.resize`
- - `plots.cluster.resize.other`
- - `plots.cluster.delete`
+ - `plots.cluster.invite.other`
  - `plots.cluster.regen.other`
  - `plots.cluster.invite`
- - `plots.cluster.invite.other`
- - `plots.cluster.kick`
- - `plots.cluster.kick.other`
- - `plots.cluster.leave`
- - `plots.cluster.helpers`
  - `plots.cluster.tp`
+ - `plots.cluster.resize.expand`
+ - `plots.cluster.delete`
  - `plots.cluster.tp.other`
+ - `plots.cluster.leave`
+ - `plots.cluster.kick.other`
+ - `plots.cluster.delete.other`
+ - `plots.cluster.sethome.other`
  - `plots.cluster.info`
  - `plots.cluster.sethome`
- - `plots.cluster.sethome.other`
+ - `plots.cluster.create`
+ - `plots.cluster.create.other`
+ - `plots.cluster.resize`
+ - `plots.cluster.list`
+ - `plots.cluster.resize.shrink`
+ - `plots.cluster.kick`
+ - `plots.cluster.<#>`
+ - `plots.cluster.resize.other`
+ - `plots.cluster.helpers`
 
 ***
 
@@ -272,7 +275,6 @@
 
 ##### Other
  - `plots.admin.command.continue`
- - `plots.continue`
 
 ***
 
@@ -286,6 +288,9 @@
 #### Permissions
 ##### Primary
  - `plots.copy`    
+
+##### Other
+ - `plots.admin`
 
 ***
 
@@ -349,22 +354,6 @@
 #### Permissions
 ##### Primary
  - `plots.debugclaimtest`    
-
-***
-
-## [DEBUGCLEAR](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugClear.java)    
-#### Description
-`Clear a plot using a fast experiment algorithm`
-#### Usage
-`/plot debugclear`
-#### Aliases
-`[ fastclear ]`
-#### Permissions
-##### Primary
- - `plots.debugclear`    
-
-##### Other
- - `plots.admin.command.debugclear`
 
 ***
 
@@ -509,22 +498,6 @@
 
 ***
 
-## [FILL](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugFill.java)    
-#### Description
-`Fill or surround a plot in bedrock`
-#### Usage
-`/plot fill`
-#### Aliases
-`[ debugfill ]`
-#### Permissions
-##### Primary
- - `plots.fill`    
-
-##### Other
- - `plots.admin.command.fill`
-
-***
-
 ## [FLAG](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/FlagCmd.java)    
 #### Description
 `Manage plot flags`
@@ -545,16 +518,10 @@ plot flag list
  - `plots.flag`    
 
 ##### Other
+ - `plots.set.flag`
  - `plots.set.flag.other`
- - `plots.set.flag`
- - `plots.set.flag`
- - `plots.set.flag.<arg>`
- - `plots.set.flag.<arg>.<arg>`
- - `plots.flag.remove`
- - `plots.set.flag.<arg>`
- - `plots.set.flag.<arg>.<arg>`
  - `plots.flag.add`
- - `plots.set.flag.<arg>`
+ - `plots.flag.remove`
  - `plots.set.flag.<arg>.<arg>`
  - `plots.flag.list`
 
@@ -638,30 +605,19 @@ plot flag list
  - `plots.list`    
 
 ##### Other
- - `plots.list.forsale`
- - `plots.list.mine`
+ - `plots.list.done`
  - `plots.list.shared`
- - `plots.list.world`
- - `plots.list.top`
- - `plots.list.all`
- - `plots.list.unowned`
  - `plots.list.unknown`
  - `plots.list.player`
- - `plots.list.world`
- - `plots.list.done`
- - `plots.list.mine`
- - `plots.list.shared`
- - `plots.list.world`
- - `plots.list.world.<arg>`
- - `plots.list.all`
- - `plots.list.done`
- - `plots.list.top`
  - `plots.list.forsale`
- - `plots.list.unowned`
- - `plots.list.unknown`
- - `plots.list.world`
+ - `plots.list.top`
  - `plots.list.world.<arg>`
- - `plots.list.player`
+ - `plots.list.world." + args[0`
+ - `plots.list.world." + worl`
+ - `plots.list.unowned`
+ - `plots.list.all`
+ - `plots.list.mine`
+ - `plots.list.world`
 
 ***
 
@@ -693,6 +649,8 @@ plot flag list
  - `plots.merge`    
 
 ##### Other
+ - `plots.merge.<#>`
+ - `plots.merge.other`
  - `plots.admin.command.merge`
 
 ***
@@ -707,6 +665,9 @@ plot flag list
 #### Permissions
 ##### Primary
  - `plots.move`    
+
+##### Other
+ - `plots.admin`
 
 ***
 
@@ -834,9 +795,9 @@ plot flag list
 
 ##### Other
  - `plots.schematic.paste`
- - `plots.admin.command.schematic.paste`
- - `plots.schematic.test`
  - `plots.schematic.save`
+ - `plots.schematic.test`
+ - `plots.admin.command.schematic.paste`
  - `plots.admin.command.schematic.save`
 
 ***
@@ -854,12 +815,12 @@ plot flag list
 
 ##### Other
  - `plots.set.other`
- - `plots.set.flag.<arg>`
- - `plots.set.home`
+ - `plots.set.biome`
  - `plots.set.desc`
  - `plots.set.alias`
- - `plots.set.biome`
  - `plots.set.<arg>`
+ - `plots.set." + componen`
+ - `plots.set.home`
 
 ***
 
@@ -875,9 +836,6 @@ plot flag list
  - `plots.set.owner`    
 
 ##### Other
- - `plots.admin.command.setowner`
- - `plots.admin.command.setowner`
- - `plots.admin.command.setowner`
  - `plots.admin.command.setowner`
 
 ***
@@ -907,7 +865,7 @@ plot flag list
  - `plots.swap`    
 
 ##### Other
- - `plots.admin.command.swap`
+ - `plots.admin`
 
 ***
 
@@ -988,7 +946,11 @@ plot flag list
 
 ## [UNCLAIM](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Unclaim.java)    
 #### Description
-`Unclaim a plot`
+`Unclaim a plot (admin command)`
+##### Comments
+``` java
+Unclaiming a plot makes no changes to the terrain or plot border and only removes the owner and should be regarded as an admin command.
+```
 #### Usage
 `/plot unclaim`
 #### Permissions
@@ -1028,8 +990,8 @@ plot flag list
  - `plots.unlink`    
 
 ##### Other
- - `plots.admin.command.unlink`
  - `plots.confirm.bypass`
+ - `plots.admin.command.unlink`
 
 ***
 
@@ -1066,7 +1028,7 @@ plot flag list
 #### Description
 `Visit someones plot`
 #### Usage
-`/plot visit <player|aliases|world|id> [#]`
+`/plot visit <player|alias|world|id> [#]`
 #### Aliases
 `[ v ]`
 #### Permissions
@@ -1074,11 +1036,11 @@ plot flag list
  - `plots.visit`    
 
 ##### Other
- - `plots.visit.unowned`
- - `plots.visit.owned`
- - `plots.home`
  - `plots.visit.shared`
+ - `plots.visit.unowned`
+ - `plots.home`
  - `plots.visit.other`
+ - `plots.visit.owned`
 
 ***
 
