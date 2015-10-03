@@ -76,6 +76,7 @@ The following are an example of some permissions you may give your users.
 
 ### Cluster commands
 (clusters must be enabled in the settings.yml first)
+
 |Command               |Description                                           |Permission                     |
 |:--------------------:|:--------------------------------|:---------------------:|
 | /plot cluster list| list all clusters in your current world | `plots.cluster.list` |
