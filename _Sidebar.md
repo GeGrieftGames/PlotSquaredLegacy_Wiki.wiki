@@ -17,8 +17,7 @@
 ####Commands
 [Base permissions](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#base-permissions)  
 [Bypass permissions](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#admin-bypass-permissions)  
-[Main commands](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#permissions)  
-[Debug commands](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#Debug-commands)  
+[Main commands](https://github.com/IntellectualSites/PlotSquared/wiki/Commands)   
 [Cluster commands](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#cluster-commands)  
 ####Usage
 ######Customization
