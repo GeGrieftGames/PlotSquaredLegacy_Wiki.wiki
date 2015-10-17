@@ -95,3 +95,4 @@ The block list does not accept block names, only id and data.
  - [modified-blocks](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-modified)
  - [price](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-price)
  - [no-worldedit](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-worldedit)
+ - [blocked-cmds](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-blocked-cmds)
