@@ -1,3 +1,14 @@
+###Also see:
+ - [Flag system](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Plot-flags)
+ - [Road schematic](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#adding-road-schematics)
+ - [Schematic on claim](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Schematic-on-claim)
+ - [Web interface](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-web-interface)
+ - [Plot analysis](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-analysis)
+ - [Translation file](https://github.com/IntellectualCrafters/PlotSquared/wiki/translations)
+ - [Style file](https://github.com/IntellectualCrafters/PlotSquared/wiki/styles)
+ - [Commands](https://github.com/IntellectualSites/PlotSquared/wiki/Commands)
+ - [Plotme alias](https://github.com/IntellectualSites/PlotSquared/wiki/aliases)
+
 #### version
 The version. Useful so we know what version you are using if you provide us with the settings.yml
 #### chunk-processor
