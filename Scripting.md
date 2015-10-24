@@ -16,8 +16,8 @@
 [[Printing-the-furthest-plot]]    
 [[Startup-script---commands]]    
 
-Other scripts:
-Fix plot borders: https://www.dropbox.com/s/cfg24xb2t4x9apl/fixborder.js?dl=0
-Fix plot signs: https://www.dropbox.com/s/xzjfhavselyrf2m/addsigns.js?dl=0
+#### Other scripts:    
+Fix plot borders: https://www.dropbox.com/s/cfg24xb2t4x9apl/fixborder.js?dl=0    
+Fix plot signs: https://www.dropbox.com/s/xzjfhavselyrf2m/addsigns.js?dl=0    
 
 ##### Have a script of your own? Feel free to add it to this page or create a ticket and we can add it: https://github.com/IntellectualSites/PlotSquared/issues
