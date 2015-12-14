@@ -54,6 +54,8 @@
  - plots.admin.command.trusted
  - plots.admin.command.unclaim
  - plots.admin.command.unlink
+ - plots.admin.command.blocked-cmds.shared
+ - plots.admin.command.blocked-cmds.other
 
 ### Flag bypass
  - plots.flag.notify-leave.bypass
