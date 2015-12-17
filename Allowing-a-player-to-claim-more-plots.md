@@ -17,6 +17,6 @@ else {
     var pp = IMP.wrapPlayer(UUIDHandler.getUUIDWrapper().getOfflinePlayer(uuid).player);
     var allowed = pp.getAllowedPlots();
     MainUtil.class.static.sendMessage(PlotPlayer, '$4Setting permission: plots.plot.' + (allowed + amount) + ' for %s0');
-    EconHandler.setPermission(pp, 'plots.plot.' + (allowed + amount), true);
+    EconHandler.setPermission(null, pp.getName(), 'plots.plot.' + (allowed + amount), true);
 }
 ```
