@@ -17,7 +17,6 @@
 [[Adding a custom world generator]]   
 
 ##Developer Stuff
-[JDocs](http://ci.nixium.com/job/PlotSquared/javadoc) - API info  
 [Github](https://github.com/IntellectualCrafters/PlotSquared) - Source code
 
 ## Terminology:
