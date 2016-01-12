@@ -12,5 +12,6 @@ To further extend this, PlotSquared comes with a WE processor you can enable:
  - Faster and async WorldEdit changes (enable experimental-fast-async-worldedit) (bypass this with `/plot wea`)
 
 #### Other notes:
-If you want to make other aspects of WorldEdit async as well, you could consider installing AWE.
-https://github.com/SBPrime/AsyncWorldEdit/releases
+If you want to make other aspects of WorldEdit async as well, you could consider installing FAWE or AWE.
+ - https://www.spigotmc.org/resources/free-fast-async-worldedit-%CE%B2.13932/
+ - https://github.com/SBPrime/AsyncWorldEdit/releases
