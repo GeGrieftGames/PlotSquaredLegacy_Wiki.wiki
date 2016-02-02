@@ -3,7 +3,7 @@ This may be required if:
  - The default world (as defined in server.properties) is a PlotWorld
 
 To set the generator:
-- navigate to you bukkit.yml file (in the root folder)
+- navigate to your bukkit.yml file (in the root folder)
 - set the generator for the world under the "worlds" (you will need to create the section if it doesn't exist)
 e.g.
 ```YAML
