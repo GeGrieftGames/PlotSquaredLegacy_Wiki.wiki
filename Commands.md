@@ -350,7 +350,7 @@
 
 ## [DEBUGCLAIMTEST](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugClaimTest.java)    
 #### Description
-`If you accidentally delete your database, this command will attempt to restore all plots based on the data from plot sighs. Execution time may vary`
+`If you accidentally delete your database, this command will attempt to restore all plots based on the data from plot signs. Execution time may vary`
 #### Usage
 `/plot debugclaimtest`
 #### Required callers
