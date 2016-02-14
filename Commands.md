@@ -8,79 +8,88 @@
  - [/plot auto](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#auto)    
  - [/plot buy](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#buy)    
  - [/plot claim](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#claim)    
+ - [/plot swap](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#swap)    
+ - [/plot delete](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#delete)    
+ - [/plot setowner](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#setowner)    
+ - [/plot copy](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#copy)    
+ - [/plot move](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#move)    
+ - [/plot grant](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#grant)    
 
 ###### TELEPORT
+ - [/plot middle](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#middle)    
  - [/plot home](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#home)    
+ - [/plot kick](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#kick)    
  - [/plot visit](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#visit)    
- - [/plot tp](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#tp)    
 
-###### ACTIONS
- - [/plot cluster](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#cluster)    
- - [/plot bo3](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#bo3)    
- - [/plot download](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#download)    
- - [/plot music](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#music)    
+###### SETTINGS
  - [/plot continue](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#continue)    
  - [/plot setflag](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#setflag)    
  - [/plot merge](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#merge)    
  - [/plot sethome](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#sethome)    
  - [/plot add](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#add)    
  - [/plot deny](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#deny)    
- - [/plot swap](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#swap)    
- - [/plot schematic](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#schematic)    
  - [/plot done](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#done)    
  - [/plot trust](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#trust)    
  - [/plot undeny](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#undeny)    
- - [/plot save](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#save)    
- - [/plot purge](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#purge)    
- - [/plot delete](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#delete)    
  - [/plot remove](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#remove)    
- - [/plot unclaim](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#unclaim)    
- - [/plot setowner](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#setowner)    
- - [/plot load](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#load)    
- - [/plot rate](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#rate)    
  - [/plot setalias](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#setalias)    
  - [/plot untrust](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#untrust)    
- - [/plot copy](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#copy)    
  - [/plot setdescription](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#setdescription)    
- - [/plot move](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#move)    
+ - [/plot toggle](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#toggle)    
+ - [/plot unlink](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#unlink)    
+
+###### CHAT
+ - [/plot chat](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#chat)    
+ - [/plot comment](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#comment)    
+ - [/plot inbox](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#inbox)    
+
+###### SCHEMATIC
+ - [/plot bo3](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#bo3)    
+ - [/plot download](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#download)    
+ - [/plot schematic](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#schematic)    
+ - [/plot save](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#save)    
+ - [/plot load](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#load)    
+
+###### APPEARANCE
+ - [/plot music](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#music)    
  - [/plot set](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#set)    
  - [/plot clear](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#clear)    
- - [/plot toggle](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#toggle)    
- - [/plot target](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#target)    
- - [/plot confirm](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#confirm)    
- - [/plot kick](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#kick)    
- - [/plot unlink](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#unlink)    
- - [/plot chat](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#chat)    
- - [/plot setup](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#setup)    
- - [/plot comment](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#comment)    
  - [/plot setbiome](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#setbiome)    
- - [/plot inbox](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#inbox)    
 
 ###### INFO
  - [/plot info](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#info)    
  - [/plot list](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#list)    
- - [/plot reload](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#reload)    
+ - [/plot rate](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#rate)    
+ - [/plot target](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#target)    
+ - [/plot confirm](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#confirm)    
  - [/plot help](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#help)    
  - [/plot plugin](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#plugin)    
 
 ###### DEBUG
- - [/plot regenallroads](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#regenallroads)    
  - [/plot debugsavetest](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugsavetest)    
- - [/plot condense](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#condense)    
- - [/plot trim](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#trim)    
  - [/plot debugpaste](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugpaste)    
- - [/plot createroadschematic](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#createroadschematic)    
  - [/plot debugallowunsafe](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugallowunsafe)    
  - [/plot debugclaimtest](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugclaimtest)    
  - [/plot debugloadtest](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugloadtest)    
- - [/plot template](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#template)    
  - [/plot debugfixflags](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugfixflags)    
- - [/plot update](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#update)    
- - [/plot database](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#database)    
  - [/plot debugexec](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugexec)    
- - [/plot weanywhere](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#weanywhere)    
  - [/plot debug](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debug)    
  - [/plot debugroadregen](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugroadregen)    
+
+###### ADMINISTRATION
+ - [/plot cluster](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#cluster)    
+ - [/plot regenallroads](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#regenallroads)    
+ - [/plot condense](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#condense)    
+ - [/plot trim](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#trim)    
+ - [/plot createroadschematic](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#createroadschematic)    
+ - [/plot area](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#area)    
+ - [/plot template](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#template)    
+ - [/plot update](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#update)    
+ - [/plot purge](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#purge)    
+ - [/plot database](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#database)    
+ - [/plot reload](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#reload)    
+ - [/plot weanywhere](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#weanywhere)    
+ - [/plot setup](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#setup)    
 
 # Commands
 ## [ADD](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Add.java)    
@@ -99,11 +108,31 @@
 
 ***
 
+## [AREA](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Area.java)    
+#### Description
+`Create a new PlotArea`
+#### Usage
+`/plot area <create|info|list|tp|regen>`
+#### Aliases
+`[ world ]`
+#### Permissions
+##### Primary
+ - `plots.area`    
+
+##### Other
+ - `plots.area.list`
+ - `plots.area.info`
+ - `plots.area.create`
+ - `plots.area.tp`
+ - `plots.area.regen`
+
+***
+
 ## [AUTO](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Auto.java)    
 #### Description
 `Claim the nearest plot`
 #### Usage
-`/plot auto`
+`/plot auto [length,width]`
 #### Aliases
 `[ a ]`
 #### Permissions
@@ -182,7 +211,7 @@
 #### Description
 `Clear a plot`
 #### Usage
-`/plot clear [id]`
+`/plot clear [type]`
 #### Permissions
 ##### Primary
  - `plots.clear`    
@@ -209,7 +238,6 @@
  - `plots.cluster.delete.other`
  - `plots.cluster.kick`
  - `plots.cluster.leave`
- - `plots.cluster.regen.other`
  - `plots.cluster.helpers`
  - `plots.cluster.create`
  - `plots.cluster.resize`
@@ -315,7 +343,7 @@
 #### Description
 `Convert/Backup Storage`
 #### Usage
-`/plots database [world] <sqlite|mysql|import>`
+`/plots database [area] <sqlite|mysql|import>`
 #### Required callers
 `CONSOLE`
 #### Aliases
@@ -402,7 +430,7 @@
 
 ## [DEBUGPASTE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/DebugPaste.java)    
 #### Description
-`Upload settings.yml & latest.log to hastebin`
+`Upload settings.yml & latest.log to HasteBin`
 #### Usage
 `/plot debugpaste`
 #### Aliases
@@ -502,6 +530,17 @@
 
 ***
 
+## [GRANT](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Grant.java)    
+#### Description
+``
+#### Usage
+`/plot grant <check|add> [...]`
+#### Permissions
+##### Primary
+ - `plots.grant`    
+
+***
+
 ## [HELP](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Help.java)    
 #### Description
 `Get this help menu`
@@ -519,7 +558,7 @@
 #### Description
 `Go to your plot`
 #### Usage
-`/plot home [id|alias]`
+`/plot home [type|alias]`
 #### Aliases
 `[ h ]`
 #### Permissions
@@ -543,7 +582,7 @@
 #### Description
 `Display plot info`
 #### Usage
-`/plot info <id>`
+`/plot info <type>`
 #### Aliases
 `[ i ]`
 #### Permissions
@@ -572,9 +611,9 @@
 #### Description
 `List plots`
 #### Usage
-`/plot list <forsale|mine|shared|world|top|all|unowned|unknown|player|world|done> [#]`
+`/plot list <forsale|mine|shared|world|top|all|unowned|unknown|player|world|done|fuzzy <search...>> [#]`
 #### Aliases
-`[ l ]`
+`[ search,find,l ]`
 #### Permissions
 ##### Primary
  - `plots.list`    
@@ -593,6 +632,8 @@
  - `plots.list.forsale`
  - `plots.list.world." + args[0`
  - `plots.list.unknown`
+ - `plots.list.area`
+ - `plots.list.fuzzy`
 
 ***
 
@@ -616,7 +657,7 @@
 #### Description
 `Merge the plot you are standing on, with another plot`
 #### Usage
-`/plot merge [direction]`
+`/plot merge <all|n|e|s|w> [removeroads]`
 #### Aliases
 `[ m ]`
 #### Permissions
@@ -627,6 +668,26 @@
  - `plots.merge.<#>`
  - `plots.admin.command.merge`
  - `plots.merge.other`
+
+***
+
+## [MIDDLE](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Middle.java)    
+#### Description
+`Teleports you to the center of the current plot`
+##### Comments
+``` java
+Legally stolen from https://github.com/manuelgu/PlotSquaredMiddle
+@author manuelgu, altered by Citymonstret
+```
+#### Usage
+`/plot middle`
+#### Required callers
+`PLAYER`
+#### Aliases
+`[ center ]`
+#### Permissions
+##### Primary
+ - `plots.middle`    
 
 ***
 
@@ -674,7 +735,7 @@
 #### Description
 `Purge all plots for a world`
 #### Usage
-`/plot purge`
+`/plot purge world:<world> area:<area> type:<type> owner:<owner> shared:<shared> unknown:[true|false]`
 #### Required callers
 `CONSOLE`
 #### Permissions
@@ -924,7 +985,7 @@ plot flag list
 #### Description
 `Target a plot with your compass`
 #### Usage
-`/plot target <X;Z|nearest>`
+`/plot target <<plot>|nearest>`
 #### Permissions
 ##### Primary
  - `plots.target`    
@@ -961,17 +1022,6 @@ plot flag list
 
 ***
 
-## [TP](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/TP.java)    
-#### Description
-`Teleport to a plot`
-#### Usage
-`/plot tp <alias|id>`
-#### Permissions
-##### Primary
- - `plots.tp`    
-
-***
-
 ## [TRIM](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Trim.java)    
 #### Description
 `Delete unmodified portions of your plotworld`
@@ -998,24 +1048,6 @@ plot flag list
 
 ##### Other
  - `plots.admin.command.trust`
-
-***
-
-## [UNCLAIM](https://github.com/IntellectualSites/PlotSquared/tree/master/src/main/java/com/intellectualcrafters/plot/commands/Unclaim.java)    
-#### Description
-`Unclaim a plot (admin command/does not clear plot)`
-##### Comments
-``` java
-Unclaiming a plot makes no changes to the terrain or plot border and only removes the owner and should be regarded as an admin command.
-```
-#### Usage
-`/plot unclaim`
-#### Permissions
-##### Primary
- - `plots.unclaim`    
-
-##### Other
- - `plots.admin.command.unclaim`
 
 ***
 
@@ -1085,9 +1117,9 @@ Unclaiming a plot makes no changes to the terrain or plot border and only remove
 #### Description
 `Visit someones plot`
 #### Usage
-`/plot visit [player|alias|world|id] [#]`
+`/plot visit [player|alias|world|type] [#]`
 #### Aliases
-`[ v ]`
+`[ goto,v,teleport,tp ]`
 #### Permissions
 ##### Primary
  - `plots.visit`    
