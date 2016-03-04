@@ -73,7 +73,25 @@ Examples:
 ####Option 2: Creating a world with Multiworld:
 `/mw create <world> plugin:PlotSquared`  
 
-####Option 3: Using the setup command (supports the new world types):
+####Option 3: Using the area create command
+Use `/plot area create <world>[:name] [modifiers]`
+e.g.
+ - `/plot area create plotworld size=24`
+ - `/plot area create worldname:areaname type=2 terrain=2`
+
+Modifiers:
+ - `s` or `size` (plot size)
+ - `g` or `gap` (road width)
+ - `h` or `height` (plot height)
+ - `f` or `floor` (plot floor block)
+ - `m` or `main` (plot main block)
+ - `w` or `wall` (plot wall block)
+ - `b` or `border` (plot border block)
+ - `type` (0=infinite plots,1=plots with vanilla terrain,2=partial plotworld)
+ - `terrain` (0=flat,1=ores,2=only road,3=entirely vanilla)
+
+(Note: The terrain modifier can only be applied to type 1 or 2 worlds)
+####Option 4: Using the setup command
  - Use the command: `/plot setup`
 
 #### Manual generation setting
