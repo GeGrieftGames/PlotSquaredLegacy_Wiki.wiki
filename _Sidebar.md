@@ -21,7 +21,7 @@
 [Cluster commands](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#cluster-commands)  
 ####Usage
 ######Customization
-[Translation](https://github.com/IntellectualCrafters/PlotSquared/wiki/translation)  
+[Translation](https://github.com/IntellectualCrafters/PlotSquared/wiki/translations)  
 [Command aliases](https://github.com/IntellectualCrafters/PlotSquared/wiki/aliases)    
 [Web interface](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-web-interface)    
 ######World optimization
