@@ -1,4 +1,6 @@
-###### If you do not want to use a custom generator (e.g. default minecraft terrain) ONLY do step 2.
+####For partial plot areas, see [Here](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)
+-Needs updating-
+
 ##Step 1: Create a world
 This will also work with any other generator you have, including a nether/end minecraft world. I have just chosen to use TerrainControl for this tutorial.
 
