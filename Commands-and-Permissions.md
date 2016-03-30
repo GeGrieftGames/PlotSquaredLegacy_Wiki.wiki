@@ -28,6 +28,9 @@
  - plots.admin.interact.road
  - plots.admin.interact.unowned
  - plots.admin.interact.other
+ - plots.admin.vehicle.break.road
+ - plots.admin.vehicle.break.unowned
+ - plots.admin.vehicle.break.other
  - plots.admin.projectile.road
  - plots.admin.projectile.unowned
  - plots.admin.projectile.other
@@ -37,22 +40,33 @@
 
 ### Command bypass
  - plots.admin.command.schematic
+ - plots.admin.command.schematic.paste
+ - plots.admin.command.schematic.save
  - plots.admin.command.clear
- - plots.admin.command.copy
- - plots.admin.command.debugclear
- - plots.admin.command.delete
- - plots.admin.command.denied
- - plots.admin.command.helpers
+ - plots.admin.command.bo3
+ - plots.admin.command.continue
+ - plots.admin.command.add
+ - plots.admin.command.deny
+ - plots.admin.command.undeny
+ - plots.admin.command.done
  - plots.admin.command.kick
  - plots.admin.command.merge
- - plots.admin.command.paste
  - plots.admin.command.reload
+ - plots.admin.command.load
+ - plots.admin.command.download
+ - plots.admin.command.chat
+ - plots.admin.command.save
  - plots.admin.command.set
  - plots.admin.command.setowner
  - plots.admin.command.setup
  - plots.admin.command.swap
- - plots.admin.command.trusted
+ - plots.admin.command.trust
+ - plots.admin.command.untrust
  - plots.admin.command.unlink
+ - plots.admin.command.update
+ - plots.admin.command.delete
+ - plots.admin.command.autoclear
+ - plots.admin.command.remove
  - plots.admin.command.blocked-cmds.shared
  - plots.admin.command.blocked-cmds.other
 
