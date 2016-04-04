@@ -25,6 +25,7 @@
  - plots.admin.destroy.road
  - plots.admin.destroy.unowned
  - plots.admin.destroy.other
+ - plots.admin.destroy.groundlevel
  - plots.admin.interact.road
  - plots.admin.interact.unowned
  - plots.admin.interact.other
