@@ -5,7 +5,6 @@ plots.permpack.basicinbox
  - plots.inbox.read.public
  - plots.inbox.read.report
  - plots.inbox.write.report
- - plots.inbox.read.owner
  - plots.inbox.modify.owner
  - plots.inbox.write.owner
  - plots.inbox.read.owner
