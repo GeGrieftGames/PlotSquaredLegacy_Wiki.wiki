@@ -9,14 +9,14 @@
 [Augmented custom](https://github.com/IntellectualCrafters/PlotSquared/wiki/TerrainControl)
 ######Further installation
 [Road schematics](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#adding-road-schematics)  
-[settings.yml](https://github.com/IntellectualCrafters/PlotSquared/wiki/Example-configuration)    
+[settings.yml](https://github.com/IntellectualCrafters/PlotSquared/wiki/Example-configuration)
 [PlotSquared.use_THIS.yml](https://github.com/IntellectualCrafters/PlotSquared/wiki/translations)    
 [style.yml](https://github.com/IntellectualCrafters/PlotSquared/wiki/styles)     
 [templates](https://github.com/IntellectualCrafters/PlotSquared/wiki/templates)    
-[UUID conversion](https://github.com/IntellectualSites/PlotSquared/wiki/UUID-conversion)    
+[UUID conversion](https://github.com/IntellectualSites/PlotSquared/wiki/UUID-conversion)
+[ChestShop Compatibility](https://github.com/IntellectualSites/PlotSquared/wiki/ChestShop-Compatibility)
 ####Commands
-[Base permissions](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#base-permissions)  
-[Bypass permissions](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#admin-bypass-permissions)  
+[Base permissions](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#base-permissions)[Bypass permissions](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#admin-bypass-permissions)  
 [Main commands](https://github.com/IntellectualSites/PlotSquared/wiki/Commands)   
 [Cluster commands](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#cluster-commands)  
 ####Usage
