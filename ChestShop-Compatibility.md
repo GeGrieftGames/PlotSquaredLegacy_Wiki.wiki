@@ -11,4 +11,4 @@ to this:
 ```
 Then use `/plot reload`
 
-_This also applies to the SignShop Plugin. _
+_This also applies to the SignShop Plugin._
