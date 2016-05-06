@@ -10,3 +10,5 @@ to this:
       use: 63,68
 ```
 Then use `/plot reload`
+
+_This also applies to the SignShop Plugin. _
