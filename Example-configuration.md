@@ -1,11 +1,11 @@
 ###Also see:
- - [Flag system](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Plot-flags)
- - [Road schematic](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#adding-road-schematics)
- - [Schematic on claim](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Schematic-on-claim)
+ - [Flag system](https://github.com/IntellectualSites/PlotSquared/wiki/Usage:-Plot-flags)
+ - [Road schematic](https://github.com/IntellectualSites/PlotSquared/wiki/Installation#adding-road-schematics)
+ - [Schematic on claim](https://github.com/IntellectualSites/PlotSquared/wiki/Usage:-Schematic-on-claim)
  - [Web interface](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-web-interface)
  - [Plot analysis](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-analysis)
- - [Translation file](https://github.com/IntellectualCrafters/PlotSquared/wiki/translations)
- - [Style file](https://github.com/IntellectualCrafters/PlotSquared/wiki/styles)
+ - [Translation file](https://github.com/IntellectualSites/PlotSquared/wiki/translations)
+ - [Style file](https://github.com/IntellectualSites/PlotSquared/wiki/styles)
  - [Commands](https://github.com/IntellectualSites/PlotSquared/wiki/Commands)
  - [Plotme alias](https://github.com/IntellectualSites/PlotSquared/wiki/aliases)
 
@@ -40,6 +40,8 @@ _Note: The limit permission node is either global or per world depending on the 
 If color is used in the console
 #### teleport.on_login
 If to teleport you to your plot on login
+#### teleport.on_death
+If to teleport you to your plot on death
 #### teleport.delay
 If to implement a delay before you can teleport. This is cancelled if you are moving or being attacked.
 #### debug
@@ -54,6 +56,8 @@ If to cache UUIDs from PlotMe DB on startup. This does not require the conversio
 Will enable command confirmation for a specific command. Confirmation will be bypassed with `plots.confirm.bypass`
 #### kill_road_mobs
 If enabled, will run a task to automatically clear mobs from the road every 20 ticks (1 second)
+#### kill_road_vehicles
+If enabled, will run a task to automatically clear vehicles from the road every 20 ticks (1 second)
 #### cache.permissions
 If to cache player permissions (faster). Players must relog or change world for new PlotSquared permissions to reliably take effect.
 #### metrics
@@ -68,8 +72,16 @@ If to notify users and block worldedit commands instantly if pos1/pos2 is not wi
 #### protection.tnt-listener.enabled
 If to enable the listener for TNT cannon protection
 #### titles
-To enable plot titles set this to `true`. To turn them off, use `false`.
+To enable plot titles globally set this to `true`. To turn them off, use `false`.
 #### global_limits
 If enabled, the plot limit for players is global i.e. When checking how many plots a user is allowed, the sum is from all worlds on the server.
 #### UUID.offline
 If you want to force PlotSquared to use offline UUIDs. Leave this as it is if you want PlotSquared to auto-detect your UUID options. Versions of Bukkit that do not support UUIDs will automatically be in offline mode.
+#### approval.done.restrict-building
+If you want to deny building on plots that are marked done.
+#### approval.done.counts-towards-limit
+Should a done plot count towards the plot limit of a player?
+#### chat.fancy
+If you want to enable hover- and clickable textoutput from PlotSquared.
+#### plotme.alias
+If you want `/plotme` to be an alias for `/plot`.
