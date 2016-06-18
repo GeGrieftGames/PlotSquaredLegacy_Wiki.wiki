@@ -9,7 +9,7 @@ The schematic on claim option is quite strange, and might be hard to understand.
 
  3. To validate the schematic type `/plot schematic test {schematic_name}`. You can now test if it pastes successfully using `/plot schematic paste {schematic_name}` 
 
- Now you have a working schematic file. To have it paste on claim you'll need to configure your settings.yml, here is a simple snippet explaining how to do that. 
+ Now you have a working schematic file. To have it paste on claim you'll need to configure your worlds.yml, here is a simple snippet explaining how to do that. 
 ```YAML
 # The following is a slice from the plotworld settings, change this for each plotworld
 schematic:
