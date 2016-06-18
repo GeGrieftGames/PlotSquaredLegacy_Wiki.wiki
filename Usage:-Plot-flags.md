@@ -6,7 +6,7 @@ Setting a flag is easy, just use /plot set flag <flag> <value>. For a boolean fl
 As an alias you can also use /plot set <flag> <value> 
 To bring up a list of flags use /plot set flag
 ## Default flags
-You can set default flags per world in the `settings.yml`. Default flags will be present in each claimed plot unless a different value is manually set for that plot. The following is an example of setting the `use` flag to allow interaction with doors, and trapdoors, levers, gates, pressure plates, buttons and trip wires:
+You can set default flags per world in the `worlds.yml`. Default flags will be present in each claimed plot unless a different value is manually set for that plot. The following is an example of setting the `use` flag to allow interaction with doors, and trapdoors, levers, gates, pressure plates, buttons and trip wires:
 ```YML
 worlds:
   <world>:
