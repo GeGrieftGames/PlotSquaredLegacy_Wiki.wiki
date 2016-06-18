@@ -1,6 +1,6 @@
 ## Drastically reduce the size of your plotworld
 #### World border
-To prevent continued exploration, the world border can be enabled in each plotworld. The option can be found in the `settings.yml` at `worlds.<world>.world.border`
+To prevent continued exploration, the world border can be enabled in each plotworld. The option can be found in the `worlds.yml` at `worlds.<world>.world.border`
 
 The world border is based on the furthest plot from the origin (0,0) and will prevent chunks from being loaded outside this region.
 
