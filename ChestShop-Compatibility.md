@@ -1,4 +1,4 @@
-1. Open your settings.yml file.
+1. Open your worlds.yml file.
 2. Find your plotworld. (If you use ChestShop in more than one then apply the following changes to all worlds)
 3. Change the following from this:
 ```YML
