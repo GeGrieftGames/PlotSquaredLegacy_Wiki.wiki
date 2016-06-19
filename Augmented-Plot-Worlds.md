@@ -1,5 +1,4 @@
 ####For full world augmentation, see [Here](https://github.com/IntellectualCrafters/PlotSquared/wiki/TerrainControl)
--Needs updating-
 
 ## Using the `/plot area` command. 
  - /plot area create ＜world＞:＜area name＞ type=2 terrain=? ＜modifiers＞
