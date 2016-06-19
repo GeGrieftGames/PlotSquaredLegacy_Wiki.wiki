@@ -1,7 +1,7 @@
 ##Plot Merging
 Plot merging is simple. With the default generator, you can either have automatic plot merging, or manual. 
 
-Automatic plot merging can be set through the `settings.yml` 
+Automatic plot merging can be set through the `worlds.yml` 
 The command to manually merge plots is: `/plots merge {direction}` where `{direction}` is the direction you wish to merge.
 
 Requirements:
