@@ -1,12 +1,27 @@
 ####For partial plot areas, see [Here](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)
--Needs updating-
 
-##Step 1: Create a world
-This will also work with any other generator you have, including a nether/end minecraft world. I have just chosen to use TerrainControl for this tutorial.
+## Using the `/plot area` command. 
+ - /plot area create ＜world＞:＜area name＞ type=1 terrain=? ＜modifiers＞
+ - /plot confirm
 
-Create a world using TerrainControl as usual.
+Modifiers (optional):
+ - size
+ - gap
+ - terrain (0 = flat, 1=flat + ores, 2=roads, 3=no change)
+ - type (0 = standard, 1 = augmented full, 2 = augmented partial)
+ - main
+ - floor
+ - wall
+ - border
+
+You can regenerate the entire area using:
+`/plot area regen` (e.g. If you want to change the settings)
+
+## Alternatively use the setup command (mostly obsolete)
+#### Step 1: Create a world
+This will also work any existing world you have, e.g. Using the Terrain control generator:
 See: https://github.com/MCTCP/TerrainControl/wiki
-##Step 2: Recognize with PlotSquared
+
 #### Clusters
 If you only want clusters, see the cluster tutorial:
 https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds
@@ -15,18 +30,6 @@ https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds
  - Use /plot setup
  - Choose "Augmented" as the world type
  - Complete the setup
-
-##Step 3: Regenerate your world
-If you are using multiverse, I think there may be a command for this. Possibly `/mv regen` ?
-
-Otherwise, you can do it the long way:
- - Stop your server fully
- - Navigate to your root server directory (the place where you have all your worlds and your startup script)
- - Open the folder corresponding to your terraincontrol world
- - Delete the `region` folder
- - Start your server
-
-You should be done now, however if it doesn't work ingame, please create a ticket.
 
 ##Image
 ![http://i.imgur.com/hNymF10.jpg](http://i.imgur.com/hNymF10.jpg)
