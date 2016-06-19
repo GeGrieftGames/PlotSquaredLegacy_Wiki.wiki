@@ -52,7 +52,7 @@ enabled-components:
   # Send anonymous usage statistics
   metrics: true
   # Expiry will clear old or simplistic plots
-  plot-expiry: true
+  plot-expiry: false
   # Processes chunks (trimming, or entity/tile limits) 
   chunk-processor: false
   # Kill mobs or vehicles on roads
@@ -151,10 +151,10 @@ chunk-processor:
 # This is an auto clearing task called `task1`
 auto-clear:
   task1:
-    threshold: -1
+    threshold: 1
     required-plots: -1
     confirmation: true
-    days: 0
+    days: 7
     worlds: 
     - "*"
     # See: https://github.com/IntellectualSites/PlotSquared/wiki/Plot-analysis
