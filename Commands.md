@@ -1087,7 +1087,6 @@ Runs the result task with the parameters (viable, nonViable).
 `Teleports you to the center of the current plot`
 ##### Comments
 ``` java
-Legally stolen from https://github.com/manuelgu/PlotSquaredMiddle
 @author manuelgu, altered by Citymonstret
 ```
 #### Usage    
