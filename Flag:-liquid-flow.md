@@ -4,5 +4,5 @@ Boolean
 ### Default Value
 True
 ### Function
-If set to false, liquids won't flow on plots
+If set to false, liquids won't flow on plots.
 Both Lava and Water count as liquid.
