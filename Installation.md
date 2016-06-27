@@ -10,7 +10,7 @@
 If you do not have a MySQL database, storage should automatically be set for SQLite and you may skip this step.
 
 ### Database: MySQL
-**Please remember that you can use MySQL or SQLite, but not both at the same time. **
+**Please remember that you can use MySQL or SQLite, but not both at the same time.**
 **Also note that you can convert to MySQL at any time using the `/plot database` command**
 - Navigate to "storage.yml"
 - Configure the settings for your MySQL database
