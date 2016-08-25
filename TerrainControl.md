@@ -1,7 +1,7 @@
 ####For partial plot areas, see [Here](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)
 
 ## Using the `/plot area` command. 
- - /plot area create ＜world＞:＜area name＞ type=1 terrain=? ＜modifiers＞
+ - /plot area create ＜world＞ type=1 terrain=? ＜modifiers＞
  - /plot confirm
 
 Modifiers (optional):
