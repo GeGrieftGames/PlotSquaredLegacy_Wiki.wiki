@@ -37,7 +37,7 @@
 [Plot analysis](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-analysis)    
 ######World types
 [Augmented](https://github.com/IntellectualCrafters/PlotSquared/wiki/TerrainControl)    
-[Cluster](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)  
+[Augmented-Partial](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)  
 ######Schematics
 [on Claim](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Schematic-on-claim)  
 [exporting](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Schematic-export)  
