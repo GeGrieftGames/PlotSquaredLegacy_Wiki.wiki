@@ -1,10 +1,9 @@
-Download: https://www.dropbox.com/s/xzjfhavselyrf2m/addsigns.js?dl=0
 
 ```javascript
 /*
 This script will fix all signs in the world.
 */
-var plots = PS.sortPlots(PS.getPlots());
+var plots = PS.sortPlotsByTemp(PS.getPlots());
 for (var i = 0; i < plots.size(); i++) {
     var plot = plots.get(i);
     if (!plot.isMerged() || plot.getBottomPlot().equals(plot)) {
