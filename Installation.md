@@ -16,29 +16,21 @@ If you do not have a MySQL database, storage should automatically be set for SQL
 - Configure the settings for your MySQL database
 
 ## PlotMe conversion (Optional)
- - Please make sure you have completed the steps above
- - If everything goes well, it will convert all plots, copy over the configuration, and reconfigure your Multiverse settings (it should take less than a minute for 100,000 plots)
+ - Conversion is automated, you don't need to do a thing.
+ - All plot data is converted
+ - Permissions + PlotMe/Multiverse/Bukkit configuration is converted
 
-#### Step 1: Install PlotSquared/Delete PlotMe.jar
-Delete `PlotMe.jar`. This is required if you have version 0.15, 0.15.1 or 0.15.2-SNAPSHOT of PlotMe, as those versions will [try to prevent](https://github.com/WorldCretornica/PlotMe-Core/blob/73440da224b4b7f655c774e683780e771ffea379/src/bukkit/java/com/worldcretornica/plotme_core/bukkit/PlotMe_CorePlugin.java#L27-L30) you from converting. Once you start your server with it, PlotMe conversion will automatically take place. PlotSquared will indicate when the conversion process is complete. If you are having any issues with it taking too long, please tell us.
+#### Switching Generators
+Sometimes PlotSquared will be unable to switch the generators for your plot worlds. If this is the case, you will need to manually switch the generator over while the server is stopped. Check the bukkit.yml or MultiWorld configuration and change the generator while the server is stopped.
 
-#### Step 2: Switching Generators
-Sometimes PlotSquared will be unable to switch the generators for your plot worlds. If this is the case, you will need to manually switch the generator over while the server is stopped. 
+#### Permissions
+Some PlotMe permissions may not work with PlotSquared, see here for commands and perms:
+https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#base-permissions
+https://github.com/IntellectualSites/PlotSquared/wiki/Commands
 
-If you have Multiverse or MultiWorld, you can change the generator within the their respective configuration. Otherwise you will need to change the generator to "PlotSquared" in the "Bukkit.yml" which is located in your root folder.
-
-If you start the server without having switched over the generators, you may see a debug message saying: `Plot 'X;Z' in DB for world 'plotworld' does not exist! Please create this world, or remove the plots from the DB!`. This is a gentle reminder that you need to switch the generator over for a world. 
-
-#### Step 3: Permissions
-One thing that isn't converted is permissions. If you are a typical creative server, you can likely just go with the following perms:
- - plots.permpack.basic
- - plots.plot.#
-
-(where # is the number of allowed plots)
-See the permissions page for more information.
-
-#### Step 4: Optimizing your worlds:
+#### Optimize your world
 [See here](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction)
+
 ## World Creation
 ####[Tutorial: Custom Augmented](https://github.com/IntellectualCrafters/PlotSquared/wiki/TerrainControl)
  - Tutorial for using a non PlotSquared generator such as TerrainControl  
