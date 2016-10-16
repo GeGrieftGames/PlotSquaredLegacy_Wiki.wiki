@@ -56,7 +56,7 @@
 
 ###### INFO
  - [/plot confirm](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#confirm)    
- - [/plot info](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#info)    
+ - [/plot info](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#info-1)    
  - [/plot list](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#list)    
  - [/plot plugin](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#plugin)    
  - [/plot rate](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#rate)    
