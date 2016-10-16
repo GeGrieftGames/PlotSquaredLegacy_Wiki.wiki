@@ -45,7 +45,7 @@
  - [/plot save](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#save)    
  - [/plot load](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#load)    
  - [/plot download](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#download)    
- - [/plot schematic](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#schematic)    
+ - [/plot schematic](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#schematic-1)    
  - [/plot bo3](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#bo3)    
 
 ###### APPEARANCE
