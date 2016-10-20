@@ -91,7 +91,7 @@ This is required if the DEFAULT world (as defined in server.properties) is using
 
 ## Adding Road Schematics
 ##### Road schematics are added after world generation. You are also capable of changing the roads whenever you want, however newly created roads are recommended.
-First you want to build a road surrounding your plot. If you want to save time, you are only required to create roads on the west, and northwest part of the road relative to the plot. (If you are worried about messing up, it's best just to build the road around the whole plot)
+First you want to build a road surrounding your plot. If you want to save time, you are only required to create roads on the west, and northwest part of the road relative to the plot. (If you are worried about messing up, it's best just to build the road around the whole plot). The road includes the walls and the full intersection.
 
 Here is what a road might look like:
 ![Road schematic](http://i.imgur.com/XeVojbB.png)
