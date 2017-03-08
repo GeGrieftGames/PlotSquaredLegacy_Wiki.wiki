@@ -1,3 +1,10 @@
+# Maven
+Repository: `http://ci.athion.net/job/PlotSquared/ws/mvn/`  
+Dependency: `com.plotsquared:plotsquared-api:<version>` or `com.plotsquared:plotsquared-api:latest`    
+# Gradle
+You can compile PlotSquared with gradle, which is included with this repository:    
+$ `gradlew setupDecompWorkspace`        
+$ `gradlew build` OR `gradle :Bukkit:build`    
 ## Useful classes
 [[PlotAPI|https://github.com/IntellectualSites/PlotSquared/blob/master/Bukkit/src/main/java/com/intellectualcrafters/plot/api/PlotAPI.java]]  
 [[PlotPlayer|https://github.com/IntellectualSites/PlotSquared/blob/master/Core/src/main/java/com/intellectualcrafters/plot/object/PlotPlayer.java]]    
