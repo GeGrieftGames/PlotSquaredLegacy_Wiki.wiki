@@ -1,5 +1,4 @@
-_[(If you are looking for the developer documentation, please visit this page)]
-(https://github.com/IntellectualCrafters/PlotSquared/wiki/Developer-documentation-(WIP))_
+_[(If you are looking for the developer documentation, please visit this page)](https://github.com/IntellectualCrafters/PlotSquared/wiki/Developer-documentation-(WIP))_
 ***
 #### PlotSquared is currently in development, and we are continually making improvements
 
