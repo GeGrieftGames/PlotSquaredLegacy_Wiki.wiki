@@ -1,13 +1,13 @@
-####[Home](https://github.com/IntellectualCrafters/PlotSquared/wiki)
-####[API documentation](https://github.com/IntellectualCrafters/PlotSquared/wiki/Developer-documentation-(WIP))
-####Installation
+#### [Home](https://github.com/IntellectualCrafters/PlotSquared/wiki)
+#### [API documentation](https://github.com/IntellectualCrafters/PlotSquared/wiki/Developer-documentation-(WIP))
+#### Installation
 [Initial setup](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#initial-setup)  
-######World Creation
+###### World Creation
 [PlotMe conversion](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#plotme-conversion-optional)  
 [Standard Creation](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#world-creation)  
 [Augmented Partial](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)  
 [Augmented custom](https://github.com/IntellectualCrafters/PlotSquared/wiki/TerrainControl)
-######Further installation
+###### Further installation
 [Road schematics](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#adding-road-schematics)  
 [settings.yml](https://github.com/IntellectualCrafters/PlotSquared/wiki/Example-configuration)    
 [commands.yml](https://github.com/IntellectualSites/PlotSquared/wiki/commands.yml)    
@@ -17,17 +17,17 @@
 [templates](https://github.com/IntellectualCrafters/PlotSquared/wiki/templates)    
 [UUID conversion](https://github.com/IntellectualSites/PlotSquared/wiki/UUID-conversion)     
 [ChestShop Compatibility](https://github.com/IntellectualSites/PlotSquared/wiki/ChestShop-Compatibility)
-####Commands
+#### Commands
 [Base permissions](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#base-permissions)     
 [Bypass permissions](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#admin-bypass-permissions)  
 [Main commands](https://github.com/IntellectualSites/PlotSquared/wiki/Commands)   
 [Cluster commands](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#cluster-commands)  
-####Usage
-######Customization
+#### Usage
+###### Customization
 [Translation](https://github.com/IntellectualCrafters/PlotSquared/wiki/translations)  
 [Command aliases](https://github.com/IntellectualCrafters/PlotSquared/wiki/aliases)    
 [Web interface](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-web-interface)    
-######World optimization
+###### World optimization
 [Border](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#world-border)  
 [Expiry](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#plot-expiry)  
 [Condensation](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#plot-condensation-added-in-275-intensive)  
@@ -35,13 +35,13 @@
 [ChunkProcessor](https://github.com/IntellectualCrafters/PlotSquared/wiki/Chunk-processor)    
 [Fast WorldEdit](https://github.com/IntellectualSites/PlotSquared/wiki/WorldEdit-processing)    
 [Plot analysis](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-analysis)    
-######World types
+###### World types
 [Augmented](https://github.com/IntellectualCrafters/PlotSquared/wiki/TerrainControl)    
 [Augmented-Partial](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)  
-######Schematics
+###### Schematics
 [on Claim](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Schematic-on-claim)  
 [exporting](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Schematic-export)  
-######Plot 
+###### Plot 
 [Merging](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Plot-merging)  
 [Tiers](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Plot-tiers)  
 [Flags](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Plot-flags)  
