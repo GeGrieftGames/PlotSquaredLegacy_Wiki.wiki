@@ -23,7 +23,7 @@ $ `gradlew build` OR `gradle :Bukkit:build`
 [[Using PlotPlayer]]    
 [[Adding a custom world generator]]   
 
-##Developer Stuff
+## Developer Stuff
 [Github](https://github.com/IntellectualCrafters/PlotSquared) - Source code
 
 ## Terminology:
