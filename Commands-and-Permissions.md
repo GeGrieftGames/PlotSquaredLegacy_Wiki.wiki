@@ -5,7 +5,7 @@
 **Multiple required arguments:** `<arg1 | arg2 | arg3>`  
 **Multiple required anonymous arguments:** `<arg...>`  
 
-##Base Permissions
+## Base Permissions
 | Permission              | Description                 |
 |:-----------------------:|-----------------------------|
 | `plots.use`             | Allows user to use commands |
