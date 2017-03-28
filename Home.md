@@ -1,14 +1,13 @@
 # `PlotSquared`   
 #### Plot plugin by Citymonstret & Empire92 & MBon29
+ - ### [`Spigot`](https://www.spigotmc.org/resources/plotsquared.1177/)
  - ### [`IRC`](http://webchat.esper.net/?nick=&channels=IntellectualCrafters&fg_color=000&fg_sec_color=000&bg_color=FFF)
  - ### [`Discord`](https://discord.gg/JktPC)
  - ### [`Source`](https://github.com/IntellectualSites/PlotSquared)
  - ### [`Dev Builds`](https://ci.athion.net/job/PlotSquared/)
  - ### [`JavaDocs`](http://empcraft.com/plotsquared/doc/)
 
-
 ***
-
 
 # `Wiki Links`
 ## > [Developer API documentation](https://github.com/IntellectualCrafters/PlotSquared/wiki/Developer-documentation-(WIP)) <
