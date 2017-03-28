@@ -14,7 +14,7 @@
 ## Installation
  - ### [`Setup`](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#initial-setup)  
  - ### [`Usage`](https://github.com/IntellectualSites/PlotSquared/wiki/Usage)  
- - ### [`Permissions`](https://github.com/IntellectualSites/PlotSquared/wiki/Commands-and-Permissions)  
+ - ### [`Commands & Permissions`](https://github.com/IntellectualSites/PlotSquared/wiki/Commands-and-Permissions)  
 ###### World Creation
  - [PlotMe conversion](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#plotme-conversion-optional)  
  - [Standard Creation](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#world-creation)  
