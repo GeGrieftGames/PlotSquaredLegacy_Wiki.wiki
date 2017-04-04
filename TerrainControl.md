@@ -1,4 +1,4 @@
-####For partial plot areas, see [Here](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)
+#### For partial plot areas, see [Here](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)
 
 ## Using the `/plot area` command. 
  - /plot area create ＜world＞ type=1 terrain=? ＜modifiers＞
@@ -31,5 +31,5 @@ https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds
  - Choose "Augmented" as the world type
  - Complete the setup
 
-##Image
+## Image
 ![http://i.imgur.com/hNymF10.jpg](http://i.imgur.com/hNymF10.jpg)
