@@ -101,7 +101,7 @@ Once you have created the road, stand in the plot and execute the following comm
 `/plot createroadschematic`
 
 
-To test the schematic (recommended), stand in some other road not part of the schematic. Te following will regenerate the road in the chunk you are standing in:
+To test the schematic (recommended), stand in some other road not part of the schematic. The following will regenerate the road in the chunk you are standing in:
 
 `/plot debugroadregen`
 
