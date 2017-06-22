@@ -14,8 +14,8 @@ The schematic on claim option is quite strange, and might be hard to understand.
 # The following is a slice from the plotworld settings, change this for each plotworld
 schematic:
     # File name (without .schematic)
-	file: '{schematic_name}' 
-	# If you want it on claim
-	on_claim: true`
+        file: '{schematic_name}' 
+        # If you want it on claim
+        on_claim: true`
 ```
 You can use the same schematic for more than one plotworld.
