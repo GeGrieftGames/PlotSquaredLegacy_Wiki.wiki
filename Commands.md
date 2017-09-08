@@ -2,6 +2,7 @@
  - This page is automatically generated
  - Fork the project and add a javadoc comment to one of the command classes
  - Then do a pull request and it will be added to this page
+ - When using Plotsqaure and Towny at the same time, [/ plot command] must be written to [/ plotme command].
 
 # Contents
 ###### CLAIMING
