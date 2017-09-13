@@ -889,7 +889,7 @@ plot flag list
 #### Required callers
 `PLAYER`
 #### Aliases
-`[ setflag,f,flag,setf,setflag ]`
+`[ setflag,f,flag,setf ]`
 #### Permissions
 ##### Primary
  - `plots.flag`    
