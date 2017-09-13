@@ -46,7 +46,7 @@ The block list does not accept block names, only id and data.
 ### Attributes
  - [feed](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-feed)
  - [heal](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-heal)
- - [invincible](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-item-drop)
+ - [invincible](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-invincible)
  - [instabreak](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-instabreak)
  - [fly](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-fly)
  - [gamemode](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-gamemode)
