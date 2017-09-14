@@ -4,4 +4,4 @@ Boolean
 ### Default Value
 false
 ### Function
-When set to true, some block physics such as falling blocks and liquid flowing are disabled
+When set to true, some block physics such as falling blocks are disabled
