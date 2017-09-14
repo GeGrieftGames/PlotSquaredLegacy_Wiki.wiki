@@ -53,7 +53,7 @@ The block list does not accept block names, only id and data.
  - [time](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-time)
  - [weather](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-weather)
  - [music](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-music)
- - [disable-physics](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-physics)
+ - [disable-physics](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-disable-physics)
 
 ### Caps
  - [mob-cap](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-mob-cap)
