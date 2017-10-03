@@ -1,5 +1,5 @@
 ``` Java
-PlotAPI API = new PlotAPI(null);
+PlotAPI API = new PlotAPI();
 Plot plot = API.getPlot(final Location l);
 ```
 
