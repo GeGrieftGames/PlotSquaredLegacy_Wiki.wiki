@@ -4,4 +4,4 @@ Boolean
 ### Default Value
 False
 ### Function
-Currently not implemented.
+If the flag is allowed other user can interact with a item_frame.
