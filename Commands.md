@@ -374,7 +374,7 @@
  - `/plot visit [player|alias|world|id] [#]`    
 
 ##### Other    
- - `/plot visit <arg> [#]`    
+ - `/plot visit <world>;<id> [#]`    
 
 #### Required callers
 `PLAYER`
