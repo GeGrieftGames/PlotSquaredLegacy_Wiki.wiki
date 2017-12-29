@@ -36,7 +36,7 @@ A list of blocks e.g.
 The block list does not accept block names, only id and data.
 
 ##Flags
-### Notifcation
+### Notification
  - [titles](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-titles)
  - [greeting](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-greeting)
  - [farewell](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-farewell)
