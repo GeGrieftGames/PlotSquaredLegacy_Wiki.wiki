@@ -16,56 +16,56 @@
 | [plots.permpack.basicinbox](https://github.com/IntellectualCrafters/PlotSquared/wiki/plots.permpack.basicinbox)| Access to basic commenting and inbox commands |
 | [plots.permpack.basicflags](https://github.com/IntellectualCrafters/PlotSquared/wiki/plots.permpack.basicflags)| Access to the basic flags |
 ## Basic permissions
-plots.use
-plots.info
-plots.claim
-plots.auto
-plots.home
-plots.clear
-plots.delete
-plots.list
-plots.list.mine
-plots.list.shared
-plots.list.world
-plots.list.all
-plots.list.forsale
-plots.list.unowned
-plots.list.unknown
-plots.set
-plots.visit
-plots.visit.owned
-plots.visit.shared
-plots.set.flag
-plots.flag.add
-plots.flag.remove
-plots.flag.list
-plots.flag.info
-plots.flag
-plots.buy
-plots.chat
-plots.confirm
-plots.toggle
-plots.toggle.titles
-plots.toggle.chat
-plots.set.biome
-plots.set.home
-plots.merge
-plots.merge.other
-plots.merge.4
-plots.unlink
-plots.denied
-plots.add
-plots.trust
-plots.deny
-plots.remove
-plots.untrust
-plots.undeny
-plots.kick
-plots.download
-plots.save
-plots.done
-plots.continue
 
+ - plots.use
+ - plots.info
+ - plots.claim
+ - plots.auto
+ - plots.home
+ - plots.clear
+ - plots.delete
+ - plots.list
+ - plots.list.mine
+ - plots.list.shared
+ - plots.list.world
+ - plots.list.all
+ - plots.list.forsale
+ - plots.list.unowned
+ - plots.list.unknown
+ - plots.set
+ - plots.visit
+ - plots.visit.owned
+ - plots.visit.shared
+ - plots.set.flag
+ - plots.flag.add
+ - plots.flag.remove
+ - plots.flag.list
+ - plots.flag.info
+ - plots.flag
+ - plots.buy
+ - plots.chat
+ - plots.confirm
+ - plots.toggle
+ - plots.toggle.titles
+ - plots.toggle.chat
+ - plots.set.biome
+ - plots.set.home
+ - plots.merge
+ - plots.merge.other
+ - plots.merge.4
+ - plots.unlink
+ - plots.denied
+ - plots.add
+ - plots.trust
+ - plots.deny
+ - plots.remove
+ - plots.untrust
+ - plots.undeny
+ - plots.kick
+ - plots.download
+ - plots.save
+ - plots.done
+ - plots.continue
 ## Admin bypass permissions
 ### Event bypass
  - `Bypass destroy and build needs "plots.admin.interact.other" to function.`
