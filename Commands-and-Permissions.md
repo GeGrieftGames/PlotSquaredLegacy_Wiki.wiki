@@ -52,7 +52,7 @@
  - plots.set.home
  - plots.merge
  - plots.merge.other
- - plots.merge.4
+ - plots.merge.4 (4 is the max number of plots per world)
  - plots.unlink
  - plots.denied
  - plots.add
