@@ -1,0 +1,1 @@
+If the flag is enable, the owner, the trusted and the added user can't use WorldEdit in this plot.
