@@ -45,3 +45,19 @@ plots.permpack.basicflags
   - plots.set.flag.forcefield.*
   - plots.set.flag.price.*
   - plots.set.flag.no-worldedit.*: true
+
+
+## not included:
+
+  - plots.set.flag.mob-cap
+  - plots.set.flag.animal-cap
+  - plots.set.flag.hostile-cap
+  - plots.set.flag.entity-cap
+  - plots.set.flag.vehicle-cap
+  - plots.set.flag.item-drop
+  - plots.set.flag.drop-protection
+  - redstone
+  - device-interact
+  - liquid-flow
+  - modified-blocks
+  - blocked-cmds
