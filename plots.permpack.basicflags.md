@@ -39,7 +39,6 @@ plots.permpack.basicflags
   - plots.set.flag.vehicle-use.*
   - plots.set.flag.vehicle-place.*
   - plots.set.flag.vehicle-break.*
-  - plots.set.flag.player-interact.*
   - plots.set.flag.place.*
   - plots.set.flag.break.*
   - plots.set.flag.use.*
