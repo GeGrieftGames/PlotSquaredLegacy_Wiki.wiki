@@ -56,8 +56,8 @@ plots.permpack.basicflags
   - plots.set.flag.vehicle-cap
   - plots.set.flag.item-drop
   - plots.set.flag.drop-protection
-  - redstone
-  - device-interact
-  - liquid-flow
-  - modified-blocks
-  - blocked-cmds
+  - plots.set.flag.redstone
+  - plots.set.flag.device-interact
+  - plots.set.flag.liquid-flow
+  - plots.set.flag.modified-blocks
+  - plots.set.flag.blocked-cmds
