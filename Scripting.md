@@ -17,7 +17,7 @@
 [[Startup-script---commands]]    
 
 #### Other scripts:    
-Fix plot borders: https://www.dropbox.com/s/cfg24xb2t4x9apl/fixborder.js?dl=0    
-Fix plot signs: https://www.dropbox.com/s/xzjfhavselyrf2m/addsigns.js?dl=0    
+Fix plot borders: https://gist.github.com/boy0001/4ae8b8c2be7482e95c8ed34b45f0c3ff 
+Fix plot signs: https://gist.github.com/boy0001/9f38fc648d9a8101c9beb9d2148d669c    
 
 ##### Have a script of your own? Feel free to add it to this page or create a ticket and we can add it: https://github.com/IntellectualSites/PlotSquared/issues
