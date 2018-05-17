@@ -32,6 +32,7 @@ https://github.com/IntellectualSites/PlotSquared/wiki/Commands
 [See here](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction)
 
 ## World Creation
+
 #### [Tutorial: Custom Augmented](https://github.com/IntellectualCrafters/PlotSquared/wiki/TerrainControl)
  - Tutorial for using a non PlotSquared generator such as TerrainControl  
 
