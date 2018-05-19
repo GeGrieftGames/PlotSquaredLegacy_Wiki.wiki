@@ -1,5 +1,6 @@
 #### [Home](https://github.com/IntellectualCrafters/PlotSquared/wiki)
 #### [API documentation](https://github.com/IntellectualCrafters/PlotSquared/wiki/Developer-documentation-(WIP))
+[Scripting](https://github.com/IntellectualSites/PlotSquared/wiki/Scripting) 
 #### Installation
 [Initial setup](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#initial-setup)  
 ###### World Creation
