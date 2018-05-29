@@ -13,7 +13,9 @@
 # These first 4 aren't configurable
 issues: "https://github.com/IntellectualSites/PlotSquared/issues"
 wiki: "https://github.com/IntellectualSites/PlotSquared/wiki"
-version: "3.4.1"
+date: "17 Jun 2018 22:00:00 GMT"
+build: "https://ci.athion.net/job/PlotSquared/2001"
+commit: "https://github.com/IntellectualSites/PlotSquared/commit/4063525"
 platform: "Bukkit"
 # Show additional information in console
 debug: true
@@ -33,7 +35,7 @@ enabled-components:
   commands: true
   # The UUID cacher is used to resolve player names
   uuid-cache: true
-  # Notify players of updates
+  # The plugin auto updater
   updater: true
   # Stores user metadata in a database
   persistent-meta: true
@@ -49,17 +51,22 @@ enabled-components:
   worldedit-restrictions: true
   # Allow economy to be used
   economy: true
-  # Send anonymous usage statistics
+  # Send anonymous usage statistics. Bukkit only setting.
   metrics: true
   # Expiry will clear old or simplistic plots
   plot-expiry: false
   # Processes chunks (trimming, or entity/tile limits) 
   chunk-processor: false
-  # Kill mobs or vehicles on roads
+  # Kill mobs on roads
   kill-road-mobs: false
+  # Kill items on roads
+  kill-road-items: false
+  # Kill vehicles on roads
   kill-road-vehicles: false
   # Notify a player of any missed comments upon plot entry
   comment-notifier: false
+  # Let player's claim entire worlds with PlotSquared
+  worlds: false
   # Actively purge invalid database entries
   database-purger: false
   # Delete plots when a player is banned
@@ -77,6 +84,8 @@ redstone:
   disable-unoccupied: false
   # Disable redstone when all owners/trusted/members are offline
   disable-offline: false
+  # Detect and cancel invalid pistons on the edge of plots (e.g. placed with WorldEdit)
+  detect-invalid-edge-pistons: false
 
 teleport:
   # Teleport to your plot on death
@@ -85,13 +94,17 @@ teleport:
   on-login: false
   # Add a teleportation delay to all commands
   delay: 0
+  # The visit command is ordered by world instead of globally
+  per-world-visit: false
+
+confirmation:
+  # Teleport to your plot on death
+  confirmation-timeout-seconds: 20
 
 # Switching from PlotMe?
 plotme:
   # Cache the uuids from the PlotMe database
   cache-uuds: false
-  # Have `/plotme` as a command alias
-  alias: false
 
 # Relating to how many plots someone can claim  
 limit:
@@ -117,12 +130,17 @@ done:
   counts-towards-limit: true
 
 web:
-  # We are already hosting a web interface for you:
-  url: "http://empcraft.com/plots/"
-  # The ip that will show up in the interface
-  server-ip: "your.ip.here"
+  # The web interface for schematics
+  #  - All schematics are anonymous and private
+  #  - Downloads can be deleted by the user
+  #  - Supports plot uploads, downloads and saves
+  url: "https://empcraft.com/plots/"
+  # The web interface for assets
+  #  - All schematics are organized and public
+  #  - Assets can be searched, selected and downloaded
+  assets: "https://empcraft.com/assetpack/"
 
-# Configure the paths PlotSquared will use
+# Configure the paths that will be used
 paths:
   schematics: "schematics"
   bo3: "bo3"
@@ -131,9 +149,9 @@ paths:
   translations: "translations"
 
 uuid:
-  # Force PlotSquared to use offline UUIDs (it usually detects the right mode)
+  # Force using offline UUIDs (it usually detects the right mode)
   offline: false
-  # Force PlotSquared to use lowercase UUIDs
+  # Force using lowercase UUIDs
   force-lowercase: false
   # Use a database to store UUID/name info
   use-sqluuidhandler: false
@@ -169,4 +187,5 @@ auto-clear:
       air: 0
       air-sd: 0
       data: 0
+
 ```
