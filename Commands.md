@@ -1003,7 +1003,11 @@ plot flag list
 #### Aliases
 `[ chat ]`
 #### Permissions
-`plots.chat`    
+##### Primary
+ - `plots.chat`    
+
+##### Other
+ - `plots.chat.color`
 ***
 
 ## [TRIM](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Trim.java)    
