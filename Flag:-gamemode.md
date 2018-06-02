@@ -4,6 +4,7 @@ String (restricted)
  - creative
  - survival
  - adventure
+ - specator
 
 ### Default Value
 null
