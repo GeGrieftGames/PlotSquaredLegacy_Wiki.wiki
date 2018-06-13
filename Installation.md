@@ -1,5 +1,5 @@
 ## Initial Setup:
-- Download the files (download from plugin page)
+- Download the files ([here](http://ci.athion.net/job/PlotSquared/))
 - Extract the contents from the zip (if it's in a zip file)
 - Put "PlotSquared.jar" into your "plugins" directory for the server
 - Run the server once to generate the necessary files
