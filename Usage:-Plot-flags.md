@@ -1,4 +1,4 @@
-![Flag system](https://i.imgur.com/fvvl0dm.png)
+![Flag system](https://i.imgur.com/mYxGJYv.jpg)
 ## Description
 The extensive flagging system allows you to do all sorts of things such as setting the plot weather. 
 
