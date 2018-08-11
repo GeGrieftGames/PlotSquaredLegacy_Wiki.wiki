@@ -3,7 +3,8 @@
  - ### `Chat `[`IRC`](http://webchat.esper.net/?nick=&channels=IntellectualCrafters&fg_color=000&fg_sec_color=000&bg_color=FFF)` | `[`Discord`](https://discord.gg/ngZCzbU)` | `[`Gitter`](https://gitter.im/PlotSquared/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)` | `[`Spigot Forums`](https://www.spigotmc.org/threads/plotsquared.29970/)
  - ### [`Source`](https://github.com/IntellectualSites/PlotSquared)` | `[`JavaDocs`](http://empcraft.com/plotsquared/doc/)` | `[`API Documentation`](https://github.com/IntellectualCrafters/PlotSquared/wiki/Developer-documentation-(WIP))
  - ### [`Dev Builds`](https://ci.athion.net/job/PlotSquared/)
- - ### [`Report Issue/Feature`](https://github.com/IntellectualSites/PlotSquared/issues/new)
+ - ### [`Report Issue`](https://github.com/IntellectualSites/PlotSquared/issues/new)
+ - ### [`Suggest Feature`](https://github.com/IntellectualSites/PlotSquaredSuggestions/issues/new)
 
 ***
 
