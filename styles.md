@@ -13,4 +13,4 @@ color:
 This allows for convenient changing of the PlotSquared color scheme. Please note that you are not required to use the dollar codes, they are just there to make styling easier.
 
 ### Colors:
-![Color codes example](http://hydra-media.cursecdn.com/minecraft.gamepedia.com/7/7e/Minecraft_Formatting.gif?version=52b524e872522e7460ee8f833070785b)
+![http://i.imgur.com/RbcmjNZ.png](http://i.imgur.com/RbcmjNZ.png)
