@@ -36,6 +36,7 @@
  - plots.visit
  - plots.visit.owned
  - plots.visit.shared
+ - plots.visit.other
  - plots.set.flag
  - plots.flag.add
  - plots.flag.remove
