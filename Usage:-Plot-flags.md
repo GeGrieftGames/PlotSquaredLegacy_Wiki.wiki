@@ -110,6 +110,5 @@ The block list does not accept block names, only id and data.
  - [forcefield](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-forcefield)
  - [modified-blocks](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-modified)
  - [price](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-price)
- - [done](https://github.com/IntellectualSites/PlotSquared/wiki/Flag:-done)
  - [no-worldedit](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:no-worldedit)
  - [blocked-cmds](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-blocked-cmds)
