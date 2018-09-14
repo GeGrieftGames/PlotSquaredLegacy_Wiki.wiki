@@ -101,6 +101,8 @@ The block list does not accept block names, only id and data.
  - [block-burn](https://github.com/IntellectualSites/PlotSquared/wiki/Flag:-block-burn)
  - [block-ignition](https://github.com/IntellectualSites/PlotSquared/wiki/Flag:-block-ignition)
  - [fire-spread](https://github.com/IntellectualSites/PlotSquared/wiki/Flag:-fire-spread)
+ - [mob-place](https://github.com/IntellectualSites/PlotSquared/wiki/Flag:-mob-place)
+ - [snow-form](https://github.com/IntellectualSites/PlotSquared/wiki/Flag:-snow-form)
 
 ### Block protection (list based)
  - [place](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-place)
