@@ -72,6 +72,7 @@ The block list does not accept block names, only id and data.
  - [hostile-cap](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-hostile-cap)
  - [entity-cap](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-entity-cap)
  - [vehicle-cap](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-vehicle-cap)
+ - [misc-cap](https://github.com/IntellectualSites/PlotSquared/wiki/Flag:-misc-cap)
 
 ### Items
  - [item-drop](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-item-drop)
