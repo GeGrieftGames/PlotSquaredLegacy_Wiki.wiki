@@ -154,6 +154,6 @@ The following are an example of some permissions you may give your users.
 | /plot cluster invite `<player>`| invite a player to the cluster | `plots.cluster.invite` |
 | /plot cluster kick `<player>` | kick a player from the cluster | `plots.cluster.kick` |
 | /plot cluster leave `[name]` | leave a plot cluster | `plots.cluster.leave` |
-| /plot cluster helpers `<add|remove>` `<player>` | manage helpers for the cluster | `plots.cluster.helpers` |
+| /plot cluster helpers `<add | remove>` `<player>` | manage helpers for the cluster | `plots.cluster.helpers` |
 | /plot cluster tp `<name>` | teleport to the cluster home| `plots.cluster.tp` |
-| /plot cluster info [name] | view cluster info | `plots.cluster.info` |
+| /plot cluster info `[name]` | view cluster info | `plots.cluster.info` |
