@@ -48,3 +48,4 @@ plots.permpack.basic
   - plots.save
   - plots.done
   - plots.continue
+  - plots.middle
