@@ -125,6 +125,7 @@
 ### Flag bypass
  - plots.flag.notify-leave.bypass
  - plots.flag.notify-enter.bypass
+ - plots.gamemode.bypass
 
 ## Example permissions
 The following are an example of some permissions you may give your users.
