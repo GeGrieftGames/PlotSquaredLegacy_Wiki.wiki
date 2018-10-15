@@ -1154,7 +1154,7 @@ Runs the result task with the parameters (viable, nonViable).
 #### Aliases
 `[ setalias,alias,sa,name,rename,setname,seta, nameplot ]`
 #### Permissions
-`plots.set.alias`    
+`plots.alias`    
 NEW: `plots.alias.set` and `plots.alias.remove` (The old permission still work!)    
 ***
 
