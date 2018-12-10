@@ -27,9 +27,9 @@ PlotSquared is made to be fast.
  - Per plot time / weather
 
 ## Support
- - Support for minecraft 1.5 -> 1.8
+ - Support for Minecraft 1.8 -> 1.12.2
  - Works with offline-mode servers
- - Community translations (Simplified Chinese, German)
+ - [Community Translations](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/resources)
 
 ## Features
  - Plot merging
