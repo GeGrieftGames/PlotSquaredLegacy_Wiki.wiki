@@ -5,6 +5,7 @@
 [Initial setup](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#initial-setup)  
 ###### World Creation
 [PlotMe conversion](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#plotme-conversion-optional)  
+[Updating to 1.13](https://github.com/IntellectualSites/PlotSquared/wiki/Installation#updating-to-113)
 [Standard Creation](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#world-creation)  
 [Augmented Partial](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)  
 [Augmented custom](https://github.com/IntellectualCrafters/PlotSquared/wiki/TerrainControl)
