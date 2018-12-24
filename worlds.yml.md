@@ -83,6 +83,9 @@ worlds:
 ```
 
 **1.13+:**
+
+For more information regarding block buckets, see [this](https://github.com/IntellectualSites/PlotSquared/wiki/BlockBucket) link.
+
 ```yaml
 configuration_version: post_flattening
 worlds:
