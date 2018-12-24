@@ -24,6 +24,7 @@ schematic:
 You can use the same schematic for more than one plotworld.
 
 **1.13+:**
+
 To have a schematic pasted on a plot when the plot is claimed you need to:
 1. Build in a plot. If you want an external schematic, then use WorldEdit to paste it in the plot ([Tutorial](http://wiki.sk89q.com/wiki/WorldEdit/Clipboard))
 2. Use `/plot schematic save` to save the schematic. You can find a list of saved schematics by using `/plot schematic list`
