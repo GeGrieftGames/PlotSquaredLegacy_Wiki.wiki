@@ -33,7 +33,7 @@ https://github.com/IntellectualSites/PlotSquared/wiki/Commands
 [See here](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction)
 
 ## Updating to 1.13
-If you are updating to 1.13 you might have to manually changesome things. 
+If you are updating to 1.13 you might have to manually change some things. 
 
 PlotSquared will attempt to convert your `worlds.yml` configuration file on startup. After that has been done, you should review the file to see that everything has converted properly. 
 
