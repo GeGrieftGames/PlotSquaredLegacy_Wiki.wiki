@@ -32,7 +32,8 @@ Two sets of numbers e.g. `53 6` or `7 93`
 #### - UnsignedInteger
 A positive whole numer, e.g. `43`
 #### - BlockList
-A list of blocks e.g.
+A list of blocks, supporting both legacy numerical IDs and new string IDs e.g.
+ - `grass_block` for grass blocks
  - `7` for bedrock
  - `7,3` for bedrock and dirt
  - `35:14,35:15` for red and black wool
