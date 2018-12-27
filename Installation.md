@@ -1,5 +1,5 @@
 ## Initial Setup:
-- Download the files ([here](http://ci.athion.net/job/PlotSquared/))
+- Download the files ([< 1.13](http://ci.athion.net/job/PlotSquared/)) ([1.13+](http://ci.athion.net/job/PlotSquared/))
 - Extract the contents from the zip (if it's in a zip file)
 - Put "PlotSquared.jar" into your "plugins" directory for the server
 - If you are installing PlotSquared for Bukkit 1.13 and above, you need to install [WorldEdit](https://dev.bukkit.org/projects/worldedit/files)
