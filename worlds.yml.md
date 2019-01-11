@@ -138,7 +138,7 @@ worlds:
     misc_spawn_unowned: false
     # Configure the home
     home:
-      # side, center or x,z (relative to the plot)
+      # side, center or x,z (relative to the plot) or x,y,z
       nonmembers: side
       # Allows people not added to the plot to use the home set by `/plot sethome`
       default: side
