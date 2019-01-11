@@ -34,7 +34,7 @@ worlds:
    width: 7
   # Configure the home
   home:
-   # side or center or 5,6
+   # side or center or x,z or x,y,z
    default: side
    # Allows people not added to the plot to use the home set by `/plot sethome`
    allow-nonmembers: false
