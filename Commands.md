@@ -76,7 +76,6 @@
  - [/plot debugfixflags](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugfixflags)    
 
 ###### ADMINISTRATION
- - [/plot template](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#template)    
  - [/plot update](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#update)    
  - [/plot template](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#template)    
  - [/plot setup](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#setup)    
