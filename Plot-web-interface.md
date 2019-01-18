@@ -5,8 +5,8 @@ By default PlotSquared comes installed and configured to use the public web inte
 Metrics must be enabled. Any files you upload to the public web interface become public domain. If this is an issue you may host your own web interface.
 
 ### Setting up your own web interface:
-Source: https://github.com/boy0001/plotupload
-Download: https://github.com/boy0001/plotupload/archive/master.zip
+Source: https://github.com/IntellectualSites/plotupload
+Download: https://github.com/IntellectualSites/plotupload/archive/master.zip
 Configuration section: `config/settings.yml`
 ``` yml
 web:
