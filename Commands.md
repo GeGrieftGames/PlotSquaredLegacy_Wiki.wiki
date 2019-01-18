@@ -661,7 +661,7 @@
  - `plots.merge.<#>`
  - `plots.admin.command.merge`
  - `plots.merge.other`
- - `.PERMISSION_MERGE_OTHE`
+ - `plots.merge.keeproad`
 
 ***
 
