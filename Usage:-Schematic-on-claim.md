@@ -1,6 +1,6 @@
 ## Schematic on Claim
 
-**Up to 1.12:**
+#### Up to 1.12:
 
 The schematic on claim option is quite strange, and might be hard to understand. Therefore I've decided to create this simple guide that will teach you how to use that powerful feature of PlotSquared. 
 
@@ -23,7 +23,7 @@ schematic:
 ```
 You can use the same schematic for more than one plotworld.
 
-**1.13+:**
+#### 1.13+:
 
 To have a schematic pasted on a plot when the plot is claimed you need to:
 1. Build in a plot. If you want an external schematic, then use WorldEdit to paste it in the plot ([Tutorial](http://wiki.sk89q.com/wiki/WorldEdit/Clipboard))
