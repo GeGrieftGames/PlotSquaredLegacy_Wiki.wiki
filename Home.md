@@ -51,6 +51,7 @@
  - [Augmented](https://github.com/IntellectualCrafters/PlotSquared/wiki/TerrainControl)    
  - [Augmented-Partial](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)  
 ###### Schematics
+ - [generation](https://github.com/IntellectualCrafters/PlotSquared/wiki/Schematic-Generation)  
  - [on Claim](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Schematic-on-claim)  
  - [exporting](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Schematic-export)  
 ###### Plot 
