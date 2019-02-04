@@ -26,7 +26,7 @@
  - [worlds.yml](https://github.com/IntellectualSites/PlotSquared/wiki/worlds.yml)    
  - [PlotSquared.use_THIS.yml](https://github.com/IntellectualCrafters/PlotSquared/wiki/translations)    
  - [style.yml](https://github.com/IntellectualCrafters/PlotSquared/wiki/styles)     
- - [templates](https://github.com/IntellectualCrafters/PlotSquared/wiki/templates)    
+ - [Road Templates](https://github.com/IntellectualSites/PlotSquared/wiki/Road-Templates)    
  - [UUID conversion](https://github.com/IntellectualSites/PlotSquared/wiki/UUID-conversion)     
  - [ChestShop Compatibility](https://github.com/IntellectualSites/PlotSquared/wiki/ChestShop-Compatibility)
 #### Commands
