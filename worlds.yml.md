@@ -139,9 +139,9 @@ worlds:
     # Configure the home
     home:
       # side, center or x,z (relative to the plot) or x,y,z
-      nonmembers: side
-      # Allows people not added to the plot to use the home set by `/plot sethome`
       default: side
+      # Allows people not added to the plot to use the home set by `/plot sethome`
+      allow-nonmembers: false
     schematic:
       specify_on_claim: false
       on_claim: false
