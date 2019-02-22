@@ -1,5 +1,5 @@
 #### [Home](https://github.com/IntellectualCrafters/PlotSquared/wiki)
-#### [API documentation](https://github.com/IntellectualCrafters/PlotSquared/wiki/Developer-documentation-(WIP))
+#### [API documentation](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-documentation-up-to-1.12.2)
 [Scripting](https://github.com/IntellectualSites/PlotSquared/wiki/Scripting) 
 #### Installation
 [Initial setup](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#initial-setup)  
