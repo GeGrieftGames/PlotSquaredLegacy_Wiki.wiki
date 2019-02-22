@@ -1,7 +1,7 @@
 # `PlotSquared`   
 #### Plot plugin by Citymonstret & Empire92 & MBon29 & dordsor21
  - ### `Chat`[`Discord`](https://discord.gg/ngZCzbU)` |`[`Spigot Forums`](https://www.spigotmc.org/threads/plotsquared.29970/)
- - ### [`Source`](https://github.com/IntellectualSites/PlotSquared)` | `[`JavaDocs`](http://empcraft.com/plotsquared/doc/)` | `[`API Documentation`](https://github.com/IntellectualCrafters/PlotSquared/wiki/Developer-documentation-(WIP))
+ - ### [`Source`](https://github.com/IntellectualSites/PlotSquared)` | `[`JavaDocs`](http://empcraft.com/plotsquared/doc/)` | `[`API Documentation`](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-documentation-up-to-1.12.2)
  - ### (< 1.13) [`Dev Builds`](https://ci.athion.net/job/PlotSquared/)
  - ### (1.13+) [`Dev Builds`](https://ci.athion.net/job/PlotSquared-Breaking)
  - ### [`Report Issue`](https://github.com/IntellectualSites/PlotSquared/issues/new)
