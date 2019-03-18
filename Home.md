@@ -1,4 +1,5 @@
 # `PlotSquared`   
+## _**PlotSquared (and generally all updated plugins) for 1.13+ require the use of Item ID**_ names. _**The old ID numbers are valid only for 1.12.2 and older.  Please ensure you update your PlotSquared configs as needed!**_
 #### Plot plugin by Citymonstret & Empire92 & MBon29 & dordsor21
  - #### `Chat`[`Discord`](https://discord.gg/ngZCzbU)`|`[`Spigot Forums`](https://www.spigotmc.org/threads/plotsquared.29970/)
  - #### (< 1.12.2) [`Source`](https://github.com/IntellectualSites/PlotSquared) | [`Dev Builds`](https://ci.athion.net/job/PlotSquared/) | [`API Documentation`](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation) | [`Java Docs`](http://empcraft.com/plotsquared/doc/)
