@@ -9,7 +9,21 @@ As an alias, you can also use `/plot set <flag> <value>`
 To bring up a list of flags use `/plot flag list`
 
 ## Default flags
+_**PlotSquared (and generally all updated plugins) for 1.13+ require the use of Item ID**_ names. _**The old ID numbers are valid only for 1.12.2 and older.  Please ensure you update your PlotSquared configs as needed!**_  
+A full list of item ID numbers and current names for manual conversion can be found at:
+https://github.com/Phoenix616/IDConverter/blob/master/mappings/src/main/java/de/themoep/idconverter/IdMappings.java
+
 You can set default flags per world in the `worlds.yml`. Default flags will be present in each claimed plot unless a different value is manually set for that plot. The following is an example of setting the `use` flag to allow interaction with doors, and trapdoors, levers, gates, pressure plates, buttons and trip wires:
+## 1.13 and *newer*
+```YML
+worlds:
+  <world>:
+    flags:
+      use: "oak_door,iron_trapdoor,lever,acacia_fence_gate,light_weighted_pressure_plate,oak_button,tripwire"
+```
+*where `<world>` indicates the name of that plotworld.  (The example list is truncated in size here due to length issues)  
+*Each variant of an item will need to be added separately, as before, but now the full name must be used.
+## 1.12.2 and *older*
 ```YML
 worlds:
   <world>:
