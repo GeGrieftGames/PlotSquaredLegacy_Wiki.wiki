@@ -1,6 +1,6 @@
 ## API Documentation for PlotSquared up to 1.12.2, for 1.13 check the main page of the wiki
 # Maven
-Repository: `http://ci.athion.net/job/PlotSquared/ws/mvn/`  
+Repository: `http://ci.athion.net/job/PlotSquared-Legacy/ws/mvn/`  
 Dependency: `com.plotsquared:plotsquared-api:<version>` or `com.plotsquared:plotsquared-api:latest`    
 # Gradle
 You can compile PlotSquared with gradle, which is included with this repository:    
