@@ -62,3 +62,8 @@ plots.permpack.basicflags
   - plots.set.flag.modified-blocks.*
   - plots.set.flag.blocked-cmds.*
   - plots.set.flag.description.*
+  - plots.set.flag.grass-grow.*
+  - plots.set.flag.ice-melt.*
+  - plots.set.flag.mycel-grow.*
+  - plots.set.flag.snow-melt.*
+  - plots.set.flag.vine-grow.*
