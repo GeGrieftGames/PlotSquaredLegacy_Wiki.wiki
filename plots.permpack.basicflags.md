@@ -61,3 +61,4 @@ plots.permpack.basicflags
   - plots.set.flag.liquid-flow.*
   - plots.set.flag.modified-blocks.*
   - plots.set.flag.blocked-cmds.*
+  - plots.set.flag.description.*
