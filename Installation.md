@@ -1,5 +1,5 @@
 ## Initial Setup:
-- Download the files ([< 1.13](http://ci.athion.net/job/PlotSquared/)) ([1.13+](https://ci.athion.net/job/PlotSquared-Breaking/))
+- Download the files ([< 1.13](http://ci.athion.net/job/PlotSquared-Legacy/)) ([1.13+](https://ci.athion.net/job/PlotSquared-Releases/))
 - Extract the contents from the zip (if it's in a zip file)
 - Put "PlotSquared.jar" into your "plugins" directory for the server
 - If you are installing PlotSquared for Bukkit 1.13 and above, you need to install [WorldEdit 7](https://dev.bukkit.org/projects/worldedit/files). FAWE will not be supported until it updates to WorldEdit 7. AWE is not directly supported by us, please consult the plugin author if you encounter issues with AWE.
