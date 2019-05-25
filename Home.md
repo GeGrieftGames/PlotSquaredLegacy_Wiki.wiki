@@ -24,7 +24,6 @@
  - [settings.yml](https://github.com/IntellectualCrafters/PlotSquared/wiki/Example-configuration)    
  - [commands.yml](https://github.com/IntellectualSites/PlotSquared/wiki/commands.yml)    
  - [worlds.yml](https://github.com/IntellectualSites/PlotSquared/wiki/worlds.yml)    
- - [PlotSquared.use_THIS.yml](https://github.com/IntellectualCrafters/PlotSquared/wiki/translations)    
  - [style.yml](https://github.com/IntellectualCrafters/PlotSquared/wiki/styles)     
  - [Road Templates](https://github.com/IntellectualSites/PlotSquared/wiki/Road-Templates)    
  - [UUID conversion](https://github.com/IntellectualSites/PlotSquared/wiki/UUID-conversion)     
@@ -36,7 +35,7 @@
  - [Cluster commands](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#cluster-commands)  
 #### Usage
 ###### Customization
- - [Translation](https://github.com/IntellectualCrafters/PlotSquared/wiki/translations)  
+ - [Translation](https://github.com/IntellectualSites/PlotSquared/wiki/Translatations)  
  - [Command aliases](https://github.com/IntellectualCrafters/PlotSquared/wiki/aliases)    
  - [Web interface](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-web-interface)    
 ###### World optimization
