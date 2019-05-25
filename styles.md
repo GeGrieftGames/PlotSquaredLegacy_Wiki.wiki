@@ -1,5 +1,5 @@
 The styles determine the color of the dollar codes used in the translation file:
-[PlotSquared.use_THIS.yml](https://github.com/IntellectualCrafters/PlotSquared/wiki/translations)
+[PlotSquared.use_THIS.yml](https://github.com/IntellectualCrafters/PlotSquared/wiki/Translations)
 
 On the left are the dollar (`$`) codes, and the right are the corresponding ampersand (`&`) codes.
 
