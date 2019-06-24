@@ -89,6 +89,7 @@
  - plots.admin.pve.road
  - plots.admin.pve.unowned
  - plots.admin.pve.other
+ - plots.admin.entry.denied
 
 ### Command bypass
  - plots.admin.command.schematic
