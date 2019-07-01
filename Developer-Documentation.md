@@ -65,7 +65,7 @@ dependencies {
 ```
 You can compile PlotSquared with Gradle, which is included with this repository:    
 $ `gradlew build`
-## Useful classes
+## Useful classes for PlotSquared legacy
 [[PlotAPI|https://github.com/IntellectualSites/PlotSquared/blob/master/Bukkit/src/main/java/com/intellectualcrafters/plot/api/PlotAPI.java]]  
 [[PlotPlayer|https://github.com/IntellectualSites/PlotSquared/blob/master/Core/src/main/java/com/intellectualcrafters/plot/object/PlotPlayer.java]]    
 [[Plot|https://github.com/IntellectualSites/PlotSquared/blob/master/Core/src/main/java/com/intellectualcrafters/plot/object/Plot.java]]    
