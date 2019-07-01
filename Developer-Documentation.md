@@ -1,10 +1,10 @@
 ## API Documentation for PlotSquared
 ## Maven:
-1.8 - 1.12.2<br>
-1.13+
+[1.8 - 1.12.2](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#maven-18---1122)<br>
+[1.13+](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#maven-113)
 ## Gradle:
-1.8 - 1.12.2<br>
-1.13+
+[1.8 - 1.12.2](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#gradle-18---1122)<br>
+[1.13+](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#gradle-113)
 ## Maven 1.8 - 1.12.2
 ```xml
 <!-- PlotSquared legacy repository -->
