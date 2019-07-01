@@ -53,12 +53,12 @@ $ `gradlew build` OR `gradle :Bukkit:build`
 ```
 ## Gradle 1.13+
 ```gradle
-// PlotSquared legacy repository
+// PlotSquared repository
 repositories {
     maven { url 'http://ci.athion.net/job/PlotSquared-Breaking/ws/mvn/' }
 }
 
-// PlotSquared legacy API
+// PlotSquared API
 dependencies {
     compile 'com.github.intellectualsites.plotsquared:PlotSquared-API:latest'
 }
