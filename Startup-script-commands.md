@@ -1,3 +1,4 @@
+## This guide is for PlotSquared versions <= 1.12.2
 Custom commands:
  - In scripts folder create a file called start.js
 
