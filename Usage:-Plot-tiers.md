@@ -1,3 +1,4 @@
+## This guide is for PlotSquared versions <= 1.12.2 and 1.13+
 ## Description
 Plots have 4 tiers of permissions. Each tier has varying levels of control and ability to interact with the plot:
  - [Owner](https://github.com/IntellectualCrafters/PlotSquared/wiki/tier:-owner)
