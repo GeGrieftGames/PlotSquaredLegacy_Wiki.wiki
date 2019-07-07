@@ -1,3 +1,4 @@
+## This guide is for PlotSquared versions <= 1.12.2
 ``` Java
 PlotAPI API = new PlotAPI();
 Plot plot = API.getPlot(final Location l);
