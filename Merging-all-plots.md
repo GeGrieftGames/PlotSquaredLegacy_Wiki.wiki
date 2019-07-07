@@ -1,3 +1,4 @@
+## This guide is for PlotSquared versions <= 1.12.2
 Download: (included with P^2)
 
 ``` javascript
