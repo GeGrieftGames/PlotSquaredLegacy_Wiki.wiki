@@ -1,3 +1,4 @@
+## This guide is for PlotSquared versions <= 1.12.2
 #### For full world augmentation, see [Here](https://github.com/IntellectualCrafters/PlotSquared/wiki/TerrainControl)
 
 ## Using the `/plot area` command. 
