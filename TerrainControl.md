@@ -1,3 +1,4 @@
+## This guide is for PlotSquared versions <= 1.12.2
 #### For partial plot areas, see [Here](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)
 
 ## Using the `/plot area` command. 
