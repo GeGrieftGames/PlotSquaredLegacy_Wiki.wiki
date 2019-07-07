@@ -1,3 +1,4 @@
+## This guide is for PlotSquared versions <= 1.12.2 and 1.13+
 ##Plot Merging
 Plot merging is simple. With the default generator, you can either have automatic plot merging, or manual. 
 
