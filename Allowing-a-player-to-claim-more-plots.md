@@ -1,3 +1,4 @@
+## This guide is for PlotSquared versions <= 1.12.2
 ```javascript
 /*
 This will increase a player's allowed plots by the provided value
