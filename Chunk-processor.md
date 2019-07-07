@@ -1,3 +1,4 @@
+## This guide is for PlotSquared versions <= 1.12.2
 ### Disclaimer
 This is a new feature, not a magical solution to all your problems. The chunk processor isn't perfect, and it is your fault if it fails to prevent lag / crashes (Although feel free to create a ticket if you think it's something it could prevent in future).
 
