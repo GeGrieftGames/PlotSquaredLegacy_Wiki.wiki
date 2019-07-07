@@ -1,3 +1,4 @@
+## This guide is for PlotSquared versions <= 1.12.2 and 1.13+
 ### Setup
 By default PlotSquared comes installed and configured to use the public web interface that we host. Downloads are anonymous, and it requires no setup on your end. 
 
