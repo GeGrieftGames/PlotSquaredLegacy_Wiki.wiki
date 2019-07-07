@@ -1,3 +1,4 @@
+## This guide is for PlotSquared versions <= 1.12.2
 ## Overview
 This was added in version 2.10. UUID conversion allows you to switch between different methods of UUID storage on your server. 
 
