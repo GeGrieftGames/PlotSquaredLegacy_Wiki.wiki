@@ -1,3 +1,4 @@
+## This guide is for PlotSquared versions <= 1.12.2 and partly for 1.13+
 ### Also see:
  - [Flag system](https://github.com/IntellectualSites/PlotSquared/wiki/Usage:-Plot-flags)
  - [Road schematic](https://github.com/IntellectualSites/PlotSquared/wiki/Installation#adding-road-schematics)
