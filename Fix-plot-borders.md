@@ -1,3 +1,4 @@
+## This guide is for PlotSquared versions <= 1.12.2
 Download: https://gist.github.com/boy0001/4ae8b8c2be7482e95c8ed34b45f0c3ff
 
 ```javascript
