@@ -1,4 +1,4 @@
-### This guide is for PlotSquared versions <= 1.12.2
+## This guide is for PlotSquared versions <= 1.12.2
 ## If you are not familiar with generators, here's a quick example:
  - **[[Basic example|https://forums.bukkit.org/threads/basic-creating-custom-world-generators.24569/]]**
  - **[[More detail|https://forums.bukkit.org/threads/how-to-create-custom-world-generators.79066/]]**
