@@ -1,3 +1,4 @@
+## This guide is for PlotSquared versions <= 1.12.2
 #### [< Developer API](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-documentation-(WIP))
 ### Overview
  - Scripts go in the `PlotSquared/scripts` folder
