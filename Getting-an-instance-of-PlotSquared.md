@@ -1,3 +1,4 @@
+## This guide is for PlotSquared versions <= 1.12.2
 ``` java
 import com.intellectualcrafters.plot.api.PlotAPI;
 import org.bukkit.plugin.java.JavaPlugin;
