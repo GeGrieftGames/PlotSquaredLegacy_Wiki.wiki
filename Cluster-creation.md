@@ -1,3 +1,4 @@
+## This guide is for PlotSquared versions <= 1.12.2
 The following in a excerpt from the Augmented plotworld installation guide. If you would like a partial plotworld rather than a full plot world, please see the [guide](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)
 
 *Please enable clusters on your PlotSquared config.
