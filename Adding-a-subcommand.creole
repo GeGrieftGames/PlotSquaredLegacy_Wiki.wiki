@@ -1,4 +1,5 @@
-## This guide is for PlotSquared versions <= 1.12.2
+This guide is for PlotSquared versions <= 1.12.2 
+
 Registering a sub command will have it show up when a user types in\\
 **/plot help <category>** - where category is the category of your command
 
