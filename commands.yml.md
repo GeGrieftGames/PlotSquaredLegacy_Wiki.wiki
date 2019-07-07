@@ -1,3 +1,4 @@
+## This guide is for PlotSquared versions <= 1.12.2 and 1.13+
 Located in: `PlotSquared/config/commands.yml`
 
 The commands.yml offers configuration for each command (aliases, description and usage messages).
