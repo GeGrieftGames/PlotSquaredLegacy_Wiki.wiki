@@ -1,3 +1,4 @@
+## This guide is for PlotSquared versions <= 1.12.2
 Download: https://www.dropbox.com/s/axvgoqd9swoe8m1/setbiomes.js?dl=0
 
 ```javascript
