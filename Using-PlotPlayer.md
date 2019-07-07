@@ -1,3 +1,4 @@
+## This guide is for PlotSquared versions <= 1.12.2
 ### Overview
 PlotPlayer.java is the class PlotSquared uses to represent a player on the server:
 https://github.com/IntellectualSites/PlotSquared/blob/master/src/main/java/com/intellectualcrafters/plot/object/PlotPlayer.java
