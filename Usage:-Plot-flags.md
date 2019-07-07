@@ -1,3 +1,4 @@
+## This guide is for PlotSquared versions <= 1.12.2 and 1.13+
 ![Flag system](https://i.imgur.com/mYxGJYv.jpg)
 ## Description
 The extensive flagging system allows you to do all sorts of things such as setting the plot weather. 
