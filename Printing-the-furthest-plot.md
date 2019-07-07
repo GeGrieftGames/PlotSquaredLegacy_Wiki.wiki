@@ -1,3 +1,4 @@
+## This guide is for PlotSquared versions <= 1.12.2
 ``` javascript
 /*
 * Script to find the furthest plot from origin in a world:
