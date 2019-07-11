@@ -2,6 +2,6 @@
 ### Flag Type
 Boolean
 ### Default Value
-True
+null
 ### Function
 When set to true, ice will melt
