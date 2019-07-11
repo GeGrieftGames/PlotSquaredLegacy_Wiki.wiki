@@ -2,6 +2,6 @@
 ### Flag Type
 Boolean
 ### Default Value
-False
+null
 ### Function
 When set to true, mycel will grow
