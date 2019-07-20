@@ -43,6 +43,10 @@ $ `gradlew build` OR `gradle :Bukkit:build`
     <id>p2-repo</id>
     <url>http://ci.athion.net/job/PlotSquared-Breaking/ws/mvn/</url>
 </repository>
+<repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+</repository>
 
 <!-- PlotSquared API -->
 <dependency>
@@ -56,6 +60,7 @@ $ `gradlew build` OR `gradle :Bukkit:build`
 // PlotSquared repository
 repositories {
     maven { url 'http://ci.athion.net/job/PlotSquared-Breaking/ws/mvn/' }
+    maven { url "https://jitpack.io" } // Jenkins4J
 }
 
 // PlotSquared API
