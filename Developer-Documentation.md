@@ -54,6 +54,11 @@ $ `gradlew build` OR `gradle :Bukkit:build`
     <artifactId>PlotSquared-API</artifactId>
     <version>latest</version>
 </dependency>
+<dependency>
+    <groupId>com.github.Sauilitired</groupId>
+    <artifactId>Jenkins4J</artifactId>
+    <version>3.0-SNAPSHOT</version>
+</dependency>
 ```
 ## Gradle 1.13+
 ```gradle
