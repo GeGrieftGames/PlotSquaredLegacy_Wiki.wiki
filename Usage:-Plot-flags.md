@@ -131,3 +131,4 @@ The block list does not accept block names, only id and data.
  - [price](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-price)
  - [no-worldedit](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:no-worldedit)
  - [blocked-cmds](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-blocked-cmds)
+ - [server-plot](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-server-plot)
