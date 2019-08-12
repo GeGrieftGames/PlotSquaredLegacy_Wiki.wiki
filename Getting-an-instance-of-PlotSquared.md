@@ -14,7 +14,7 @@ public class Main extends JavaPlugin {
 
         // Disable the plugin if PlotSquared is not installed
 
-        // If you move any PlotSquared related tasks to en external class you 
+        // If you move any PlotSquared related tasks to an external class you 
         // wouldn't have to disable the plugin if PlotSquared wasn't installed
 
         if(plotsquared != null && !plotsquared.isEnabled()) {
