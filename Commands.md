@@ -1223,7 +1223,7 @@ NEW: `plots.alias.set` and `plots.alias.remove` (The old permission still work!)
 #### Description
 `Toggle per user settings`
 #### Usage    
-`/plot toggle [worldedit|chat|chatspy|titles]`    
+`/plot toggle [worldedit|chat|chatspy|titles|time]`    
 #### Aliases
 `[ toggle,attribute ]`
 #### Permissions
