@@ -49,6 +49,7 @@
  - plots.toggle
  - plots.toggle.titles
  - plots.toggle.chat
+ - plots.toggle.time
  - plots.set.biome
  - plots.set.home
  - plots.merge
