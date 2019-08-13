@@ -667,7 +667,7 @@
 
 ## [DEBUGPASTE](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/DebugPaste.java)    
 #### Description
-`Upload settings.yml, worlds.yml, commands.yml and latest.log to www.hastebin.com`
+`Upload settings.yml, worlds.yml, commands.yml and latest.log and PlotSquared.use_THIS.yml to https://athion.net/ISPaster/paste/`
 #### Usage    
 `/plot debugpaste`    
 #### Aliases
