@@ -1,1 +1,4 @@
-##### [[ Home ](https://github.com/IntellectualCrafters/PlotSquared/wiki#installation)]  [[ Usage ](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage)]  [[ Commands ](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions)]
+[![Spigot Downloads](https://img.shields.io/badge/dynamic/json.svg?url=https://api.spiget.org/v2/resources/1177&label=downloads&query=$.downloads&colorB=ee8a18&style=flat-square&maxAge=3600)](https://www.spigotmc.org/resources/plotsquared.1177/)
+[![Releases](https://img.shields.io/badge/release-4.298-E93B38.svg?style=flat-square&maxAge=3600)](https://ci.athion.net/job/PlotSquared-Releases/)
+[![Latest Build](https://img.shields.io/badge/dynamic/json.svg?url=https://ci.athion.net/job/PlotSquared-Breaking/lastSuccessfulBuild/api/json&label=build&query=$.id&colorB=green&prefix=b&style=flat-square&maxAge=3600)](https://ci.athion.net/job/PlotSquared-Breaking/)
+[![Discord](https://img.shields.io/discord/268444645527126017.svg?style=flat-square&maxAge=3600&colorB=7289DA)](https://discord.gg/KxkjDVg)
