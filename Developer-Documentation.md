@@ -42,9 +42,15 @@ $ `gradlew build` OR `gradle :Bukkit:build`
     <id>p2-repo</id>
     <url>http://ci.athion.net/job/PlotSquared-Breaking/ws/mvn/</url>
 </repository>
+<!-- Jenkins4J -->
 <repository>
     <id>jitpack.io</id>
     <url>https://jitpack.io</url>
+</repository>
+<!-- WorldEdit -->
+<repository>
+    <id>sk89q</id>
+    <url>http://maven.sk89q.com/repo/</url>
 </repository>
 
 <!-- PlotSquared API -->
@@ -53,11 +59,6 @@ $ `gradlew build` OR `gradle :Bukkit:build`
     <artifactId>PlotSquared-API</artifactId>
     <version>latest</version>
 </dependency>
-<dependency>
-    <groupId>com.github.Sauilitired</groupId>
-    <artifactId>Jenkins4J</artifactId>
-    <version>3.0-SNAPSHOT</version>
-</dependency>
 ```
 ## Gradle 1.13+
 ```gradle
@@ -65,6 +66,7 @@ $ `gradlew build` OR `gradle :Bukkit:build`
 repositories {
     maven { url 'http://ci.athion.net/job/PlotSquared-Breaking/ws/mvn/' }
     maven { url "https://jitpack.io" } // Jenkins4J
+    maven { url "http://maven.sk89q.com/repo/" } // WorldEdit
 }
 
 // PlotSquared API
