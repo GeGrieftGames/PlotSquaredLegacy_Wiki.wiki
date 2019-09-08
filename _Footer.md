@@ -1,4 +1,4 @@
 [![Spigot Downloads](https://img.shields.io/badge/dynamic/json.svg?url=https://api.spiget.org/v2/resources/1177&label=Spigot-Downloads&query=$.downloads&colorB=ee8a18&style=flat-square&maxAge=3600)](https://www.spigotmc.org/resources/plotsquared.1177/)
 [![Spigot Rating](https://img.shields.io/badge/dynamic/json.svg?url=https://api.spiget.org/v2/resources/1177&label=Rating&query=$.rating.average&colorB=00AB66&style=flat-square&maxAge=3600)](https://www.spigotmc.org/resources/plotsquared.1177/)
-[![Release Builds](https://img.shields.io/badge/Release_Build-4.352-E93B38.svg?style=flat-square&maxAge=3600)](https://www.spigotmc.org/resources/plotsquared.1177/update?update=296765)
+[![Release Builds](https://img.shields.io/badge/Release_Build-4.352-E93B38.svg?style=flat-square&maxAge=3600)](https://www.spigotmc.org/resources/plotsquared.1177/update?update=297031)
 [![Discord](https://img.shields.io/discord/268444645527126017.svg?style=flat-square&maxAge=3600&colorB=7289DA)](https://discord.gg/KxkjDVg)
