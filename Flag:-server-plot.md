@@ -4,5 +4,5 @@ Boolean
 ### Default Value
 False
 ### Function
-Change to plot's owner to 'Server'
-A server plot cannot expire
+Change to plot's owner to 'Server'. <br>
+A server plot cannot expire.
