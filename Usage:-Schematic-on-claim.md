@@ -12,7 +12,7 @@ The schematic on claim option is quite strange, and might be hard to understand.
 
  3. To validate the schematic type `/plot schematic test {schematic_name}`. You can now test if it pastes successfully using `/plot schematic paste {schematic_name}` 
 
- Now you have a working schematic file. To have it paste on claim you'll need to configure your worlds.yml, here is a simple snippet explaining how to do that. 
+ Now you have a working schematic file. To have it paste on claim you'll need to configure your worlds.yml, here is a simple snippet explaining how to do that in the `worlds.yml`.
 ```YAML
 # The following is a slice from the plotworld settings, change this for each plotworld
 schematic:
@@ -29,7 +29,7 @@ To have a schematic pasted on a plot when the plot is claimed you need to:
 1. Build in a plot. If you want an external schematic, then use WorldEdit to paste it in the plot ([Tutorial](http://wiki.sk89q.com/wiki/WorldEdit/Clipboard))
 2. Use `/plot schematic save` to save the schematic. You can find a list of saved schematics by using `/plot schematic list`
 
-Now you have a working schematic file. To have it paste on claim you'll need to configure your `worlds.yml`, here is a simple snippet explaining how to do that. 
+Now you have a working schematic file. To have it paste on claim you'll need to configure your `worlds.yml`, here is a simple snippet explaining how to do that `worlds.yml`.
 ```YAML
 # The following is a slice from the plotworld settings, change this for each plotworld
 schematic:
