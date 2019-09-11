@@ -42,7 +42,7 @@
 [Augmented-Partial](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)  
 ###### Schematics
 [generation](https://github.com/IntellectualSites/PlotSquared/wiki/Schematic-Generation)\
-[on Claim](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Schematic-on-claim)  
+[on Claim](https://github.com/IntellectualSites/PlotSquared/wiki/Schematic-on-Claim)  
 [exporting](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Schematic-export)  
 ###### Plot 
 [Merging](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Plot-merging)  
