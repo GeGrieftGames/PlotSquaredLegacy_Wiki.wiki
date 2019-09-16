@@ -3,6 +3,7 @@ ChestShops and PlotSquared currently do work together on 1.14.3 please use an ea
 1. Open your worlds.yml file.
 2. Find your plotworld. (If you use ChestShop in more than one then apply the following changes to all worlds)
 3. Change the following from this:
+4. If you are on 1.14, you have to use string IDs, such as `birch_sign` etc.
 ```YML
     flags: {}
 ```
