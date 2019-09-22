@@ -97,6 +97,7 @@ The block list does not accept block names, only id and data.
 ### Boolean protection
  - [pve](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-pve)
  - [pvp](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-pvp)
+ - [deny-exit](https://github.com/IntellectualSites/PlotSquared/wiki/Flag:-deny-exit)
  - [explosion](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-explosion)
  - [player-interact](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-player-interact)
  - [hostile-interact](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-hostile-interact)
