@@ -2,6 +2,7 @@
  - This page is automatically generated
  - Fork the project and add a javadoc comment to one of the command classes
  - Then do a pull request and it will be added to this page
+ - This page is optimized to PlotSquared v4 and upwards. Some commands might don't work in lesser versions or act different.
 
 # Contents
 ###### CLAIMING
@@ -667,7 +668,7 @@
 
 ## [DEBUGPASTE](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/DebugPaste.java)    
 #### Description
-`Upload settings.yml, worlds.yml, commands.yml and latest.log and PlotSquared.use_THIS.yml to https://athion.net/ISPaster/paste/`
+`Upload settings.yml, worlds.yml, commands.yml, latest.log, PlotSquared.use_THIS.yml and Multiverse's worlds.yml (if being used) to https://athion.net/ISPaster/paste/`
 #### Usage    
 `/plot debugpaste`    
 #### Aliases
