@@ -2,7 +2,7 @@
  - This page is automatically generated
  - Fork the project and add a javadoc comment to one of the command classes
  - Then do a pull request and it will be added to this page
- - This page is optimized to PlotSquared v4 and upwards. Some commands might don't work in lesser versions or act different.
+ - This page is optimized to PlotSquared v4 and upwards. Some commands might not work in lesser versions or act different.
 
 # Contents
 ###### CLAIMING
