@@ -120,7 +120,8 @@ Here is what a road might look like:
 Once you have created the road, stand in the plot and execute the following command:
 
 `/plot createroadschematic`
-
+-- Road schematics are stored in plugins/PlotSquared/schematics/GEN_ROAD_SCHEMATIC/<world>
+-- Once creating a road schem, it can be **copied** to a new <world> folder in this directory, providing the schematic for generating a new world. 
 
 To test the schematic (recommended), stand in some other road not part of the schematic. The following will regenerate the road in the chunk you are standing in:
 
