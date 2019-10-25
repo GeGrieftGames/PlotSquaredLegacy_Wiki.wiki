@@ -19,7 +19,7 @@ build: "https://ci.athion.net/job/PlotSquared/2001"
 commit: "https://github.com/IntellectualSites/PlotSquared/commit/4063525"
 platform: "Bukkit"
 # Show additional information in console
-debug: true
+debug: false
 # The big annoying text that appears when you enter a plot
 # For a single plot: `/plot flag set titles false`
 # For just you: `/plot toggle titles`
