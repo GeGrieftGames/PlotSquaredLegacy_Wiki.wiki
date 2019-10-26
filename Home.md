@@ -38,7 +38,9 @@
 ###### Customization
  - [Translation](https://github.com/IntellectualSites/PlotSquared/wiki/Translatations)  
  - [Command aliases](https://github.com/IntellectualCrafters/PlotSquared/wiki/aliases)    
- - [Web interface](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-web-interface)    
+ - [Web interface](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-web-interface)   
+ - [Block Buckets](https://github.com/IntellectualSites/PlotSquared/wiki/BlockBucket)    
+ - [Placeholders](https://api.extendedclip.com/expansions/plotsquared/) 
 ###### World optimization
  - [Border](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#world-border)  
  - [Expiry](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#plot-expiry)  
