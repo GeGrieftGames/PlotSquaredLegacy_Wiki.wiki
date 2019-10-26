@@ -16,7 +16,8 @@
 [worlds.yml](https://github.com/IntellectualSites/PlotSquared/wiki/worlds.yml)    
 [style.yml](https://github.com/IntellectualCrafters/PlotSquared/wiki/styles)     
 [Road Templates](https://github.com/IntellectualSites/PlotSquared/wiki/Road-Templates)    
-[UUID conversion](https://github.com/IntellectualSites/PlotSquared/wiki/UUID-conversion)     
+[UUID conversion](https://github.com/IntellectualSites/PlotSquared/wiki/UUID-conversion)    
+[Set a plot world as default world](https://github.com/IntellectualSites/PlotSquared/wiki/Set-a-plotworld-as-default-world)         
 [ChestShop Compatibility](https://github.com/IntellectualSites/PlotSquared/wiki/ChestShop-Compatibility)
 #### Commands
 [Base permissions](https://github.com/IntellectualCrafters/PlotSquared/wiki/Commands-and-Permissions#base-permissions)     
