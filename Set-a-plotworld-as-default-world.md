@@ -24,7 +24,7 @@ level-name=plotworld
 Open the file called `bukkit.yml`, it's stored in your server's root folder.
 Now we need to tell the server which generator based on the world should be generated, **otherwise your world generation will be messed up**.
 
-The value we are going to edit does not exist in the file yet, so we need to add it:
+The value we are going to edit does not exist in the file yet, so we need to add it at the bottom:
 ```yaml
 worlds:
   plotworld:
