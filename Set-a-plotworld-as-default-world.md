@@ -20,7 +20,7 @@ So it looks like that:
 ```properties
 level-name=plotworld
 ```
-## bukkit.yml
+### bukkit.yml
 Open the file called `bukkit.yml`, it's stored in your server's root folder.
 Now we need to tell the server which generator based on the world should be generated, **otherwise your world generation will be messed up**.
 
