@@ -1,11 +1,12 @@
 ## API Documentation for PlotSquared
-## Maven:
+## Bukkit Maven:
 [1.8 - 1.12.2](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#maven-18---1122)<br>
 [1.13+](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#maven-113)
-## Gradle:
+## Bukkit Gradle:
 [1.8 - 1.12.2](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#gradle-18---1122)<br>
 [1.13+](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#gradle-113)
-## Maven 1.8 - 1.12.2
+Nukkit Maven:
+## Bukkit: Maven 1.8 - 1.12.2
 ```xml
 <!-- PlotSquared legacy repository -->
 <repository>
@@ -20,7 +21,7 @@
     <version>latest</version>
 </dependency>
 ```
-## Gradle 1.8 - 1.12.2
+## Bukkit: Gradle 1.8 - 1.12.2
 ```gradle
 // PlotSquared legacy repository
 repositories {
@@ -35,7 +36,7 @@ dependencies {
 You can compile PlotSquared legacy with Gradle, which is included with this repository:    
 $ `gradlew setupDecompWorkspace`        
 $ `gradlew build` OR `gradle :Bukkit:build`
-## Maven 1.13+
+## Bukkit: Maven 1.13+
 ```xml
 <!-- PlotSquared repository -->
 <repository>
@@ -60,7 +61,7 @@ $ `gradlew build` OR `gradle :Bukkit:build`
     <version>latest</version>
 </dependency>
 ```
-## Gradle 1.13+
+## Bukkit: Gradle 1.13+
 ```gradle
 // PlotSquared repository
 repositories {
@@ -76,6 +77,38 @@ dependencies {
 ```
 You can compile PlotSquared with Gradle, which is included with this repository:    
 $ `gradlew build`
+
+## Nukkit: Maven
+```xml
+<!-- PlotSquared legacy repository -->
+<repository>
+    <id>p2-repo</id>
+    <url>http://ci.athion.net/job/PlotSquared-Legacy/ws/mvn/</url>
+</repository>
+
+<!-- PlotSquared legacy API -->
+<dependency>
+    <groupId>com.plotsquared</groupId>
+    <artifactId>plotsquared-nukkitapi</artifactId>
+    <version>latest</version>
+</dependency>
+```
+## Nukkit: Gradle
+```gradle
+// PlotSquared legacy repository
+repositories {
+    maven { url 'http://ci.athion.net/job/PlotSquared-Legacy/ws/mvn/' }
+}
+
+// PlotSquared legacy API
+dependencies {
+    compile 'com.plotsquared:plotsquared-nukkitapi:latest'
+}
+```
+You can compile PlotSquared legacy with Gradle, which is included with this repository:    
+$ `gradlew setupDecompWorkspace`   
+$ `gradlew build`             
+
 ## Useful classes for PlotSquared legacy
 [[PlotAPI|https://github.com/IntellectualSites/PlotSquared/blob/master/Bukkit/src/main/java/com/intellectualcrafters/plot/api/PlotAPI.java]]  
 [[PlotPlayer|https://github.com/IntellectualSites/PlotSquared/blob/master/Core/src/main/java/com/intellectualcrafters/plot/object/PlotPlayer.java]]    
