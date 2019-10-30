@@ -5,7 +5,9 @@
 ## Bukkit Gradle:
 [1.8 - 1.12.2](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#gradle-18---1122)<br>
 [1.13+](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#gradle-113)
-Nukkit Maven:
+## Nukkit
+[Nukkit Maven](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#nukkit-maven)<br>
+[Nukkit Gradle](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#nukkit-gradle)
 ## Bukkit: Maven 1.8 - 1.12.2
 ```xml
 <!-- PlotSquared legacy repository -->
