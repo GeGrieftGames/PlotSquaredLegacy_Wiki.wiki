@@ -327,7 +327,7 @@
   
 #### Description
 `Claim the current plot you're standing on.
-If you activated the "specify_on_claim" option in the world.yml you can define a schematic.`
+If you activated the "specify_on_claim" option in the world.yml you can define a plot-schematic.`
 
 #### Usage
 ##### Primary    
