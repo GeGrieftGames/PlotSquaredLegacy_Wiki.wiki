@@ -47,3 +47,7 @@ schematics:
 ```
 
 You can use the same schematic for more than one plotworld.
+
+
+Note:
+If you activated the "specify_on_claim" option in the world.yml the user can define a plot-schematic with the claim-command: https://github.com/IntellectualSites/PlotSquared/wiki/Commands#claim
