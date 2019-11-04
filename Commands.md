@@ -323,19 +323,25 @@
 `plots.regenallroads`    
 ***
 
-## [CLAIM](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Claim.java)    
+## [CLAIM](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Claim.java)  
+  
 #### Description
-`Claim the current plot you're standing on`
-#### Usage    
-`/plot claim`    
+`Claim the current plot you're standing on.
+If you activated the "specify_on_claim" option in the world.yml you can define a schematic.`
+
+#### Usage
+##### Primary    
+ - `/plot claim`
+##### Other    
+ - `/plot claim <schematic>`
 #### Required callers
 `PLAYER`
 #### Aliases
 `[ claim,c ]`
+
 #### Permissions
 ##### Primary
  - `plots.claim`    
-
 ##### Other
  - `plots.plot.<#>`
  - `plots.claim." + schemati`
