@@ -40,7 +40,9 @@ worlds:
    allow-nonmembers: false
   # Paste a schematic on claim
   schematic:
+    # Requires the user to specify a schematic when they use /plot claim <schem>
    specify_on_claim: false
+    # Pastes the configured SCHEMATIC_FILE
    on_claim: false
    file: 'null'
   # Command costs
