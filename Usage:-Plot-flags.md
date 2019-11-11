@@ -73,7 +73,6 @@ The block list does not accept block names, only id and data.
  - [time](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-time)
  - [weather](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-weather)
  - [music](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-music)
- - [sleep](https://github.com/IntellectualSites/PlotSquared/wiki/Flag:-sleep)
  - [disable-physics](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-disable-physics)
  - [deny-teleport](https://github.com/IntellectualSites/PlotSquared/wiki/Flag:-deny-teleport)
  - [grass-grow](https://github.com/IntellectualSites/PlotSquared/wiki/Flag:-grass-grow)
@@ -117,9 +116,9 @@ The block list does not accept block names, only id and data.
  - [liquid-flow](https://github.com/IntellectualSites/PlotSquared/wiki/Flag:-liquid-flow)
  - [block-burn](https://github.com/IntellectualSites/PlotSquared/wiki/Flag:-block-burn)
  - [block-ignition](https://github.com/IntellectualSites/PlotSquared/wiki/Flag:-block-ignition)
- - [fire-spread](https://github.com/IntellectualSites/PlotSquared/wiki/Flag:-fire-spread)
  - [mob-place](https://github.com/IntellectualSites/PlotSquared/wiki/Flag:-mob-place)
  - [snow-form](https://github.com/IntellectualSites/PlotSquared/wiki/Flag:-snow-form)
+ - [untrusted-visit](https://github.com/IntellectualSites/PlotSquared/wiki/Flag:-untrusted-visit)
 
 ### Block protection (list based)
  - [place](https://github.com/IntellectualCrafters/PlotSquared/wiki/Flag:-place)
