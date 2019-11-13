@@ -39,6 +39,7 @@ You can compile PlotSquared legacy with Gradle, which is included with this repo
 $ `gradlew setupDecompWorkspace`        
 $ `gradlew build` OR `gradle :Bukkit:build`
 ## Bukkit: Maven 1.13+
+If you need to access the bukkit module of PlotSquared, you need to add `PlotSquared-BukkitAPI` as <artifactId>
 ```xml
 <!-- PlotSquared repository -->
 <repository>
@@ -64,6 +65,7 @@ $ `gradlew build` OR `gradle :Bukkit:build`
 </dependency>
 ```
 ## Bukkit: Gradle 1.13+
+If you need to access the bukkit module of PlotSquared, you need to add `PlotSquared-BukkitAPI` into the `dependencies` block
 ```gradle
 // PlotSquared repository
 repositories {
