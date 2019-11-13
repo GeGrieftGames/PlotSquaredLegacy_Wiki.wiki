@@ -1,10 +1,10 @@
 ## API Documentation for PlotSquared
 ## Bukkit Maven:
-[1.8 - 1.12.2](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#maven-18---1122)<br>
-[1.13+](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#maven-113)
+[1.8 - 1.12.2](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#bukkit-maven-18---1122)<br>
+[1.13+](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#bukkit-maven-113)
 ## Bukkit Gradle:
-[1.8 - 1.12.2](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#gradle-18---1122)<br>
-[1.13+](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#gradle-113)
+[1.8 - 1.12.2](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#bukkit-gradle-18---1122)<br>
+[1.13+](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#bukkit-gradle-113)
 ## Nukkit
 [Nukkit Maven](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#nukkit-maven)<br>
 [Nukkit Gradle](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#nukkit-gradle)
