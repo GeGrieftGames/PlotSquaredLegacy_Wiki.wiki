@@ -10,4 +10,4 @@ Complex patterns are also accepted:
  - [FAWE Patterns](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Patterns) (If you have FAWE installed)
  - [WorldEdit Patterns](https://worldedit.enginehub.org/en/latest/usage/general/patterns/)
 
-To restrict what blocks are allowed for the patterns, configure the `disallowed-blocks` list in `plugins/WorldEdit/config.yml`, or `plugins/FastAsyncWorldEdit/config-legacy.yml`
+#### To restrict what blocks are allowed for the patterns, configure the `disallowed-blocks` list in `plugins/WorldEdit/config.yml`, or `plugins/FastAsyncWorldEdit/config-legacy.yml`
