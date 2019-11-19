@@ -818,9 +818,9 @@ If you activated the "specify_on_claim" option in the world.yml you can define a
 
 ## [DEBUGROADREGEN](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/DebugRoadRegen.java)    
 #### Description
-`Regenerate all roads based on the road schematic`
+`Regenerate all roads based on the road schematic. Insert "plot" to regen it from the plot height, input "height [height]" to regen from a custom height.`
 #### Usage    
-`/plot debugroadregen`    
+`/plot debugroadregen <plot|height [height]>`    
 #### Aliases
 `[ debugroadregen ]`
 #### Permissions
