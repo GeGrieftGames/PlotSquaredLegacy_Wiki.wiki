@@ -179,7 +179,7 @@ worlds:
     natural_mob_spawning: false
     mob_spawner_spawning: false
      # Controls the world type / terrain / generator used
-   generator:
+    generator:
      type: 0
      terrain: 0
      plugin: PlotSquared
