@@ -15,6 +15,11 @@
     <id>p2-repo</id>
     <url>http://ci.athion.net/job/PlotSquared-Legacy/ws/mvn/</url>
 </repository>
+<!-- WorldEdit -->
+<repository>
+    <id>sk89q</id>
+    <url>http://maven.sk89q.com/repo/</url>
+</repository>
 
 <!-- PlotSquared legacy API -->
 <dependency>
