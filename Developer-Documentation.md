@@ -32,12 +32,12 @@
 ```gradle
 // PlotSquared legacy repository
 repositories {
-    maven { url 'http://ci.athion.net/job/PlotSquared-Legacy/ws/mvn/' }
+    maven { url = "http://ci.athion.net/job/PlotSquared-Legacy/ws/mvn/" }
 }
 
 // PlotSquared legacy API
 dependencies {
-    compile 'com.plotsquared:plotsquared-api:latest'
+    implementation("com.plotsquared:plotsquared-api:latest")
 }
 ```
 You can compile PlotSquared legacy with Gradle, which is included with this repository:    
@@ -74,14 +74,14 @@ If you need to access the bukkit module of PlotSquared, you need to add `PlotSqu
 ```gradle
 // PlotSquared repository
 repositories {
-    maven { url 'http://ci.athion.net/job/PlotSquared-Breaking/ws/mvn/' }
-    maven { url "https://jitpack.io" } // Jenkins4J
-    maven { url "http://maven.sk89q.com/repo/" } // WorldEdit
+    maven { url = "http://ci.athion.net/job/PlotSquared-Breaking/ws/mvn/" }
+    maven { url = "https://jitpack.io" } // Jenkins4J
+    maven { url = "http://maven.sk89q.com/repo/" } // WorldEdit
 }
 
 // PlotSquared API
 dependencies {
-    compile 'com.github.intellectualsites.plotsquared:PlotSquared-API:latest'
+    implementation("com.github.intellectualsites.plotsquared:PlotSquared-API:latest")
 }
 ```
 You can compile PlotSquared with Gradle, which is included with this repository:    
@@ -106,12 +106,12 @@ $ `gradlew build`
 ```gradle
 // PlotSquared legacy repository
 repositories {
-    maven { url 'http://ci.athion.net/job/PlotSquared-Legacy/ws/mvn/' }
+    maven { url = "http://ci.athion.net/job/PlotSquared-Legacy/ws/mvn/" }
 }
 
 // PlotSquared legacy API
 dependencies {
-    compile 'com.plotsquared:plotsquared-nukkitapi:latest'
+    implementation("com.plotsquared:plotsquared-nukkitapi:latest")
 }
 ```
 You can compile PlotSquared legacy with Gradle, which is included with this repository:    
