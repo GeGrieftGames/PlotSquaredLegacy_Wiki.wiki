@@ -9,6 +9,7 @@
 [Nukkit Maven](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#nukkit-maven)<br>
 [Nukkit Gradle](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation#nukkit-gradle)
 ## Bukkit: Maven 1.8 - 1.12.2
+If you need to access the bukkit module of PlotSquared, you need to add `plotsquared-bukkitapi` as <artifactId>
 ```xml
 <!-- PlotSquared legacy repository -->
 <repository>
@@ -34,7 +35,7 @@
 repositories {
     maven { url = "http://ci.athion.net/job/PlotSquared-Legacy/ws/mvn/" }
 }
-
+If you need to access the bukkit module of PlotSquared, you need to add `plotsquared-bukkitapi` into the `dependencies` block
 // PlotSquared legacy API
 dependencies {
     implementation("com.plotsquared:plotsquared-api:latest")
