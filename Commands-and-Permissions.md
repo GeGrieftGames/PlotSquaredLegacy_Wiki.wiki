@@ -129,6 +129,9 @@
  - plots.flag.notify-enter.bypass
  - plots.gamemode.bypass
 
+### Misc bypasses
+ - plots.teleport.delay.bypass
+
 ## Example permissions
 The following are an example of some permissions you may give your users.
 ```
