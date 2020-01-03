@@ -68,12 +68,6 @@ If you need to access the bukkit module of PlotSquared, you need to add `PlotSqu
     <artifactId>PlotSquared-API</artifactId>
     <version>latest</version>
 </dependency>
-<!-- BukkitAdapter for easy Bukkit object to PlotSquared object mapping -->
-<dependency>
-    <groupId>com.github.intellectualsites.plotsquared</groupId>
-    <artifactId>PlotSquared-BukkitAPI</artifactId>
-    <version>latest</version>
-</dependency>
 ```
 ## Bukkit: Gradle 1.13+
 If you need to access the bukkit module of PlotSquared, you need to add `PlotSquared-BukkitAPI` into the `dependencies` block
@@ -88,8 +82,6 @@ repositories {
 // PlotSquared API
 dependencies {
     implementation("com.github.intellectualsites.plotsquared:PlotSquared-API:latest")
-    // BukkitAdapter for easy Bukkit object to PlotSquared object mapping
-    implementation("com.github.intellectualsites.plotsquared:PlotSquared-BukkitAPI:latest")
 }
 ```
 You can compile PlotSquared with Gradle, which is included with this repository:    
