@@ -30,12 +30,12 @@ If you need to access the bukkit module of PlotSquared, you need to add `plotsqu
 </dependency>
 ```
 ## Bukkit: Gradle 1.8 - 1.12.2
+If you need to access the bukkit module of PlotSquared, you need to add `plotsquared-bukkitapi` into the `dependencies` block
 ```gradle
 // PlotSquared legacy repository
 repositories {
     maven { url = "http://ci.athion.net/job/PlotSquared-Legacy/ws/mvn/" }
 }
-If you need to access the bukkit module of PlotSquared, you need to add `plotsquared-bukkitapi` into the `dependencies` block
 // PlotSquared legacy API
 dependencies {
     implementation("com.plotsquared:plotsquared-api:latest")
