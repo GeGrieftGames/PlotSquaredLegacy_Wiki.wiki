@@ -49,7 +49,7 @@ If you need to access the bukkit module of PlotSquared, you need to add `PlotSqu
 <!-- PlotSquared repository -->
 <repository>
     <id>p2-repo</id>
-    <url>http://ci.athion.net/job/PlotSquared-Breaking/ws/mvn/</url>
+    <url>http://ci.athion.net/job/PlotSquared-Releases/ws/mvn/</url>
 </repository>
 <!-- Jenkins4J -->
 <repository>
@@ -66,7 +66,7 @@ If you need to access the bukkit module of PlotSquared, you need to add `PlotSqu
 <dependency>
     <groupId>com.github.intellectualsites.plotsquared</groupId>
     <artifactId>PlotSquared-API</artifactId>
-    <version>latest</version>
+    <version>4.400</version>
 </dependency>
 ```
 ## Bukkit: Gradle 1.13+
@@ -74,14 +74,14 @@ If you need to access the bukkit module of PlotSquared, you need to add `PlotSqu
 ```gradle
 // PlotSquared repository
 repositories {
-    maven { url = "http://ci.athion.net/job/PlotSquared-Breaking/ws/mvn/" }
+    maven { url = "http://ci.athion.net/job/PlotSquared-Releases/ws/mvn/" }
     maven { url = "https://jitpack.io" } // Jenkins4J
     maven { url = "http://maven.sk89q.com/repo/" } // WorldEdit
 }
 
 // PlotSquared API
 dependencies {
-    implementation("com.github.intellectualsites.plotsquared:PlotSquared-API:latest")
+    implementation("com.github.intellectualsites.plotsquared:PlotSquared-API:4.400")
 }
 ```
 You can compile PlotSquared with Gradle, which is included with this repository:    
