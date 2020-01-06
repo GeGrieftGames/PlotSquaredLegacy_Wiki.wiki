@@ -1,10 +1,11 @@
 #### Plot plugin by Citymonstret & Empire92 & MBon29 & dordsor21
  - #### `Chat`[`Discord`](https://discord.gg/ngZCzbU)`|`[`Spigot Forums`](https://www.spigotmc.org/threads/plotsquared.29970/)
- - #### (≤ 1.12.2) [`Source`](https://github.com/IntellectualSites/PlotSquared) | [`Dev Builds`](https://ci.athion.net/job/PlotSquared-Legacy) | [`API Documentation`](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation) | [`Java Docs`](https://ci.athion.net/job/PlotSquared-Legacy/javadoc/)
- - #### (1.13+) [`Source`](https://github.com/IntellectualSites/PlotSquared/tree/breaking) | [`Dev Builds`](https://ci.athion.net/job/PlotSquared-Breaking) | [`API Documentation`](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation) | [`Java Docs`](https://ci.athion.net/job/PlotSquared-Breaking/javadoc/)
+ - #### Version 4.X (1.13+) [`Source`](https://github.com/IntellectualSites/PlotSquared/tree/v4) | [`Dev Builds`](https://ci.athion.net/job/PlotSquared-Breaking) | [`API Documentation`](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation) | [`Java Docs`](https://ci.athion.net/job/PlotSquared-Releases/javadoc/)
+ - #### Version 3.X (≤ 1.12.2) [`Source`](https://github.com/IntellectualSites/PlotSquared/tree/legacy/1.8-1.12) | [`Dev Builds`](https://ci.athion.net/job/PlotSquared-Legacy) | [`Java Docs`](https://ci.athion.net/job/PlotSquared-Legacy/javadoc/)
 
- - #### [`Report a Issue`](https://github.com/IntellectualSites/PlotSquared/issues/new)
- - #### [`Suggest a Feature`](https://github.com/IntellectualSites/PlotSquaredSuggestions/issues/new)
+
+ - #### [`Report an Issue`](https://github.com/IntellectualSites/PlotSquared/issues/new)
+ - #### [`Suggest a Feature`](https://github.com/IntellectualSites/PlotSquaredSuggestions/issues/new/choose)
 
 ***
 
