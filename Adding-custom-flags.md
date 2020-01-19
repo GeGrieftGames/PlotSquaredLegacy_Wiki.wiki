@@ -1,3 +1,147 @@
+# Table of Contents
+1. [Adding custom flags in PlotSquared 4](#adding-custom-flags-in-plotsquared-4)
+   1. [Using Bukkit](#using-bukkit)
+2. [Adding custom flags in PlotSquared <= 1.12](#adding-custom-flags-in-plotsquared--112)
+
+## Adding custom flags in PlotSquared 4
+
+### Using Bukkit
+
+**Note**: If you want to use events, you need to use `PlotSquared-BukkitAPI` as artifact id.
+
+Let's imaging we want to have a flag defining a command, which is executed when someone enters a plot.
+
+To get started, we're making sure PS is installed and correctly loaded.
+This is what our main class could look like:
+**(1)**
+```java
+package com.github.intellectualsites.example;
+
+import org.bukkit.plugin.Plugin;
+import org.bukkit.plugin.java.JavaPlugin;
+
+public class MyPlugin extends JavaPlugin {
+
+    @Override
+    public void onEnable() {
+        // get P2's main class
+        Plugin plotSquaredPlugin = getServer().getPluginManager().getPlugin("PlotSquared");
+        if (plotSquaredPlugin != null && plotSquaredPlugin.isEnabled()) {
+            getLogger().info("Found PS!");
+            getServer().getPluginManager().registerEvents(new PlotEnterListener(), this);
+        } else {
+            getLogger().warning("PS not found. Continuing...");
+        }
+        // do other onEnable stuff
+    }
+}
+```
+This way, you can check if the plugin is installed and enabled. Please note, that you should use either
+`depend` or `softdepend` in your plugin.yml. 
+
+**Note**: It's recommended to disable the plugin if a required dependency is missing. Also, the main class must not initialize any PlotSquared-class directly, otherwise an error will be thrown on startup.
+
+Now, there are two new classes, which we need to create before this code works. The first one is our custom flag:
+**(2)**
+```java
+package com.github.intellectualsites.example;
+
+import com.github.intellectualsites.plotsquared.plot.flag.Flag;
+
+public class CommandFlag extends Flag<CommandValue> {
+
+    public CommandFlag(String name) {
+        super(name);
+    }
+
+    @Override
+    public String valueToString(Object o) {
+        return o.toString();
+    }
+
+    @Override
+    public CommandValue parseValue(String s) {
+        return CommandValue.fromString(s);
+    }
+
+    @Override
+    public String getValueDescription() {
+        return "Flag must be in the format '<your command here>;;<true|false>'";
+    }
+}
+```
+we mainly define the conversion between a string and our `CommandValue` here. Our `CommandValue` class looks like this:
+**(3)**
+```java
+package com.github.intellectualsites.example;
+
+public class CommandValue {
+    private final String commandString;
+    private final boolean asConsole;
+
+    private CommandValue(String commandString, boolean asConsole) {
+        this.commandString = commandString;
+        this.asConsole = asConsole;
+    }
+
+    public static CommandValue fromString(String s) {
+        String[] split = s.split(";;");
+        if (split.length != 2) {
+            return null;
+        }
+        boolean asConsole = "true".equalsIgnoreCase(split[1]);
+        // as PS doesn't allow spaces in the command, we need this little workaround
+        return new CommandValue(split[0].replace('_', ' '), asConsole);
+    }
+
+    @Override
+    public String toString() {
+        return commandString + ";;" + asConsole;
+    }
+}
+```
+Now, to get to the second missing class from the second snippet: The listener.
+**(4)**
+```java
+package com.github.intellectualsites.example;
+
+import com.github.intellectualsites.plotsquared.bukkit.events.PlayerEnterPlotEvent;
+import com.github.intellectualsites.plotsquared.plot.object.Plot;
+import org.bukkit.Bukkit;
+import org.bukkit.event.EventHandler;
+import org.bukkit.event.Listener;
+
+import java.util.Optional;
+
+public class PlotEnterListener implements Listener {
+    private final CommandFlag commandFlag;
+
+    public PlotEnterListener() {
+        PlotAPI api = new PlotAPI();
+        // create and register new flag
+        this.commandFlag = new CommandFlag("command");
+        api.addFlag(commandFlag);
+    }
+
+    @EventHandler
+    public void onPlotEnter(PlayerEnterPlotEvent event) {
+        Plot plot = event.getPlot();
+        Optional<CommandValue> flagValue = plot.getFlag(commandFlag);
+        flagValue.ifPresent(command -> {
+            String commandString = command.getCommandString();
+            boolean asConsole = command.isAsConsole();
+            Bukkit.dispatchCommand(asConsole ? Bukkit.getConsoleSender() : event.getPlayer(), commandString);
+        });
+    }
+}
+```
+Now, this plugin installed, we can run `/plot flag set command plot_info;;false` when standing on a claimed plot.
+Afterwards, when a player enters that plot, the info will shown (if they're permitted to).
+
+## Adding custom flags in PlotSquared <= 1.12
+
+**Note**: This section won't be updated.
+
 ``` java
 import org.bukkit.Bukkit;
 import org.bukkit.ChatColor;
