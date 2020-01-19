@@ -41,67 +41,8 @@ This way, you can check if the plugin is installed and enabled. Please note, tha
 
 **Note**: It's recommended to disable the plugin if a required dependency is missing. Also, the main class must not initialize any PlotSquared-class directly, otherwise an error will be thrown on startup.
 
-Now, there are two new classes, which we need to create before this code works. The first one is our custom flag:
+Now, there is a new class which we need to create before this code works. This is how our listener looks like:
 **(2)**
-```java
-package com.github.intellectualsites.example;
-
-import com.github.intellectualsites.plotsquared.plot.flag.Flag;
-
-public class CommandFlag extends Flag<CommandValue> {
-
-    public CommandFlag(String name) {
-        super(name);
-    }
-
-    @Override
-    public String valueToString(Object o) {
-        return o.toString();
-    }
-
-    @Override
-    public CommandValue parseValue(String s) {
-        return CommandValue.fromString(s);
-    }
-
-    @Override
-    public String getValueDescription() {
-        return "Flag must be in the format '<your command here>;;<true|false>'";
-    }
-}
-```
-we mainly define the conversion between a string and our `CommandValue` here. Our `CommandValue` class looks like this:
-**(3)**
-```java
-package com.github.intellectualsites.example;
-
-public class CommandValue {
-    private final String commandString;
-    private final boolean asConsole;
-
-    private CommandValue(String commandString, boolean asConsole) {
-        this.commandString = commandString;
-        this.asConsole = asConsole;
-    }
-
-    public static CommandValue fromString(String s) {
-        String[] split = s.split(";;");
-        if (split.length != 2) {
-            return null;
-        }
-        boolean asConsole = "true".equalsIgnoreCase(split[1]);
-        // as PS doesn't allow spaces in the command, we need this little workaround
-        return new CommandValue(split[0].replace('_', ' '), asConsole);
-    }
-
-    @Override
-    public String toString() {
-        return commandString + ";;" + asConsole;
-    }
-}
-```
-Now, to get to the second missing class from the second snippet: The listener.
-**(4)**
 ```java
 package com.github.intellectualsites.example;
 
@@ -135,6 +76,68 @@ public class PlotEnterListener implements Listener {
     }
 }
 ```
+
+We're seeing 2 new classes here. The first one is our custom flag:
+**(3)**
+```java
+package com.github.intellectualsites.example;
+
+import com.github.intellectualsites.plotsquared.plot.flag.Flag;
+
+public class CommandFlag extends Flag<CommandValue> {
+
+    public CommandFlag(String name) {
+        super(name);
+    }
+
+    @Override
+    public String valueToString(Object o) {
+        return o.toString();
+    }
+
+    @Override
+    public CommandValue parseValue(String s) {
+        return CommandValue.fromString(s);
+    }
+
+    @Override
+    public String getValueDescription() {
+        return "Flag must be in the format '<your command here>;;<true|false>'";
+    }
+}
+```
+we mainly define the conversion between a string and our `CommandValue` here. Our `CommandValue` class, the other new one, looks like this:
+**(4)**
+```java
+package com.github.intellectualsites.example;
+
+public class CommandValue {
+    private final String commandString;
+    private final boolean asConsole;
+
+    private CommandValue(String commandString, boolean asConsole) {
+        this.commandString = commandString;
+        this.asConsole = asConsole;
+    }
+
+    public static CommandValue fromString(String s) {
+        String[] split = s.split(";;");
+        if (split.length != 2) {
+            return null;
+        }
+        boolean asConsole = "true".equalsIgnoreCase(split[1]);
+        // as PS doesn't allow spaces in the command, we need this little workaround
+        return new CommandValue(split[0].replace('_', ' '), asConsole);
+    }
+
+    @Override
+    public String toString() {
+        return commandString + ";;" + asConsole;
+    }
+}
+```
+That's it.
+
 Now, this plugin installed, we can run `/plot flag set command plot_info;;false` when standing on a claimed plot.
 Afterwards, when a player enters that plot, the info will shown (if they're permitted to).
 
