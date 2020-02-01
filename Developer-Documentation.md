@@ -19,8 +19,8 @@ If you need to access the bukkit module of PlotSquared, you need to add `plotsqu
 </repository>
 <!-- WorldEdit -->
 <repository>
-    <id>sk89q</id>
-    <url>http://maven.sk89q.com/repo/</url>
+    <id>enginehub</id>
+    <url>https://maven.enginehub.org/repo/</url>
 </repository>
 
 <!-- PlotSquared legacy API -->
@@ -60,8 +60,8 @@ If you need to access the bukkit module of PlotSquared, you need to add `PlotSqu
 </repository>
 <!-- WorldEdit -->
 <repository>
-    <id>sk89q</id>
-    <url>http://maven.sk89q.com/repo/</url>
+    <id>enginehub</id>
+    <url>https://maven.enginehub.org/repo/</url>
 </repository>
 
 <!-- PlotSquared API -->
@@ -76,9 +76,9 @@ If you need to access the bukkit module of PlotSquared, you need to add `PlotSqu
 ```gradle
 // PlotSquared repository
 repositories {
-    maven { url = "http://ci.athion.net/job/PlotSquared-Releases/ws/mvn/" }
+    maven { url = "https://ci.athion.net/job/PlotSquared-Releases/ws/mvn/" }
     maven { url = "https://jitpack.io" } // Jenkins4J
-    maven { url = "http://maven.sk89q.com/repo/" } // WorldEdit
+    maven { url = "https://maven.enginehub.org/repo/" } // WorldEdit
 }
 
 // PlotSquared API
