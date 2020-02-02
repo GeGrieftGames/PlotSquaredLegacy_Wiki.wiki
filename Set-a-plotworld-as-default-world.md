@@ -1,7 +1,7 @@
 Setting a plot world as default world can help you to avoid the generation of the default worlds.
 
 
-In the following guide we assume you called the plotworld `plotworld`, if yours is called differently, just replace it with your name.
+In the following guide we assume you called the plotworld `plotworld` and you need solely the plotworld, if yours is called differently, just replace it with your name.
 
 
 ## Initial Steps
