@@ -1,9 +1,3 @@
-### Want to document some commands?
- - This page is automatically generated
- - Fork the project and add a javadoc comment to one of the command classes
- - Then do a pull request and it will be added to this page
- - This page is optimized to PlotSquared v4 and upwards. Some commands might not work in lesser versions or act different.
-
 # Contents
 ###### CLAIMING
  - [/plot buy](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#buy)    
@@ -92,34 +86,28 @@
  - [/plot weanywhere](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#weanywhere)    
 
 # Commands
-## [BUY](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Buy.java)    
+## [BUY](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Buy.java)    
 #### Description
 `Buy the plot you are standing on`
 #### Usage    
 `/plot buy`    
-#### Aliases
-`[ buy ]`
 #### Permissions
 `plots.buy`    
 ***
 
-## [SAVE](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Save.java)    
+## [SAVE](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Save.java)    
 #### Description
 `Save your plot`
 #### Usage    
 `/plot save`    
 #### Aliases
-`[ save,backup ]`
+`[ backup ]`
 #### Permissions
 ##### Primary
  - `plots.save`    
-
-##### Other
- - `plots.admin.command.save`
-
 ***
 
-## [LOAD](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Load.java)    
+## [LOAD](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Load.java)    
 #### Description
 `Load your plot`
 #### Usage    
@@ -134,13 +122,9 @@
 #### Permissions
 ##### Primary
  - `plots.load`    
-
-##### Other
- - `plots.admin.command.load`
-
 ***
 
-## [CONFIRM](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Confirm.java)    
+## [CONFIRM](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Confirm.java)    
 #### Description
 `Confirm an action`
 #### Usage    
@@ -151,7 +135,7 @@
 `plots.use`    
 ***
 
-## [TEMPLATE](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Template.java)    
+## [TEMPLATE](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Template.java)    
 #### Description
 `Create or use a world template`
 #### Usage    
@@ -169,60 +153,19 @@
 `plots.admin`    
 ***
 
-## [DOWNLOAD](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Download.java)    
+## [DOWNLOAD](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Download.java)    
 #### Description
 `Download your plot`
 #### Usage    
-`/plot download [schematic|bo3|world]`    
-#### Required callers
-`PLAYER`
+`/plot download [schematic|world]`    
 #### Aliases
 `[ download,dl ]`
 #### Permissions
-##### Primary
  - `plots.download`    
-
-##### Other
- - `plots.download.bo3`
  - `plots.download.world`
-
 ***
 
-## [UPDATE](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Update.java)    
-#### Description
-`Update PlotSquared`
-#### Usage    
-##### Primary    
- - `/plot update`    
-
-##### Other    
- - `/plot update [url]`    
-
-#### Aliases
-`[ update,updateplugin ]`
-#### Permissions
-`plots.admin.command.update`    
-***
-
-## [TEMPLATE](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Template.java)    
-#### Description
-`Create or use a world template`
-#### Usage    
-##### Primary    
- - `/plot template [import|export] <world> <template>`    
-
-##### Other    
- - `/plot template <import|export> <world> [template]`
- - `/plot template export <world>`
- - `/plot template import <world> <template>`    
-
-#### Aliases
-`[ template ]`
-#### Permissions
-`plots.admin`    
-***
-
-## [SETUP](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Setup.java)    
+## [SETUP](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Setup.java)    
 #### Description
 `Setup wizard for plot worlds`
 #### Usage    
@@ -233,7 +176,7 @@
 `plots.admin.command.setup`    
 ***
 
-## [AREA](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Area.java)    
+## [AREA](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Area.java)    
 #### Description
 `Create a new PlotArea`
 #### Usage    
@@ -250,45 +193,37 @@
 #### Aliases
 `[ area,world ]`
 #### Permissions
-##### Primary
  - `plots.area`    
-
-##### Other
  - `plots.area.list`
  - `plots.area.info`
  - `plots.area.create`
  - `plots.area.tp`
  - `plots.area.regen`
-
 ***
 
-## [DEBUGSAVETEST](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/DebugSaveTest.java)    
+## [DEBUGSAVETEST](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/DebugSaveTest.java)    
 #### Description
 `This command will force the recreation of all plots in the DB`
 #### Usage    
 `/plot debugsavetest`    
-#### Required callers
-`CONSOLE`
 #### Aliases
 `[ debugsavetest ]`
 #### Permissions
 `plots.debugsavetest`    
 ***
 
-## [DEBUGLOADTEST](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/DebugLoadTest.java)    
+## [DEBUGLOADTEST](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/DebugLoadTest.java)    
 #### Description
 `This debug command will force the reload of all plots in the DB`
 #### Usage    
 `/plot debugloadtest`    
-#### Required callers
-`CONSOLE`
 #### Aliases
 `[ debugloadtest ]`
 #### Permissions
 `plots.debugloadtest`    
 ***
 
-## [CREATEROADSCHEMATIC](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/CreateRoadSchematic.java)    
+## [CREATEROADSCHEMATIC](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/CreateRoadSchematic.java)    
 #### Description
 `Add a road schematic to your world using the roads around your current plot`
 #### Usage    
@@ -299,7 +234,7 @@
 `plots.createroadschematic`    
 ***
 
-## [DEBUGALLOWUNSAFE](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/DebugAllowUnsafe.java)    
+## [DEBUGALLOWUNSAFE](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/DebugAllowUnsafe.java)    
 #### Description
 `Allow unsafe actions until toggled off`
 #### Usage    
@@ -310,47 +245,36 @@
 `plots.debugallowunsafe`    
 ***
 
-## [REGENALLROADS](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/RegenAllRoads.java)    
+## [REGENALLROADS](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/RegenAllRoads.java)    
 #### Description
 `Regenerate all roads in the map using the set road schematic`
 #### Usage    
 `/plot regenallroads <world> [height]`    
-#### Required callers
-`CONSOLE`
 #### Aliases
 `[ regenallroads,rgar ]`
 #### Permissions
 `plots.regenallroads`    
 ***
 
-## [CLAIM](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Claim.java)  
-  
+## [CLAIM](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Claim.java)   
 #### Description
 `Claim the current plot you're standing on.
-If you activated the "specify_on_claim" option in the world.yml you can define a plot-schematic.`
-
+If you activated the "specify_on_claim" option in the worlds.yml you can define a plot-schematic.`
 #### Usage
-##### Primary    
  - `/plot claim`
 ##### Other    
  - `/plot claim <schematic>`
-#### Required callers
-`PLAYER`
 #### Aliases
 `[ claim,c ]`
-
 #### Permissions
-##### Primary
  - `plots.claim`    
-##### Other
  - `plots.plot.<#>`
- - `plots.claim." + schemati`
+ - `plots.claim." + schematic`
  - `plots.claim.<arg>`
  - `plots.admin.command.schematic`
-
 ***
 
-## [AUTO](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Auto.java)    
+## [AUTO](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Auto.java)    
 #### Description
 `Claim the nearest plot`
 #### Usage    
@@ -358,46 +282,33 @@ If you activated the "specify_on_claim" option in the world.yml you can define a
 #### Aliases
 `[ auto,a ]`
 #### Permissions
-##### Primary
  - `plots.auto`    
-
-##### Other
  - `plots.plot.<#>`
- - `plots.claim." + schemati`
+ - `plots.claim." + schematic`
  - `plots.auto.mega`
  - `plots.claim.<arg>`
  - `plots.admin.command.schematic`
-
 ***
 
-## [VISIT](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Visit.java)    
+## [VISIT](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Visit.java)    
 #### Description
 `Visit someones plot`
-#### Usage    
-##### Primary    
+#### Usage   
  - `/plot visit [player|alias|world|id] [#]`    
-
-##### Other    
  - `/plot visit <world>;<id> [#]`    
-
-#### Required callers
-`PLAYER`
 #### Aliases
 `[ visit,v,tp,teleport,goto,home,h ]`
 #### Permissions
-##### Primary
  - `plots.visit`    
-
 ##### Other
  - `plots.visit.unowned`
  - `plots.home`
  - `plots.visit.owned`
  - `plots.visit.shared`
  - `plots.visit.other`
-
 ***
 
-## [SET](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Set.java)    
+## [SET](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Set.java)    
 #### Description
 `Set a plot value`
 #### Usage    
@@ -405,16 +316,13 @@ If you activated the "specify_on_claim" option in the world.yml you can define a
 #### Aliases
 `[ set,s ]`
 #### Permissions
-##### Primary
  - `plots.set`    
-
 ##### Other
- - `plots.set." + componen`
+ - `plots.set." + component`
  - `plots.set.<arg>`
-
 ***
 
-## [CLEAR](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Clear.java)    
+## [CLEAR](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Clear.java)    
 #### Description
 `Clear a plot`
 #### Usage    
@@ -422,16 +330,13 @@ If you activated the "specify_on_claim" option in the world.yml you can define a
 #### Aliases
 `[ clear,reset ]`
 #### Permissions
-##### Primary
  - `plots.clear`    
-
 ##### Other
  - `plots.admin.command.clear`
  - `plots.continue`
-
 ***
 
-## [DELETE](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Delete.java)    
+## [DELETE](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Delete.java)    
 #### Description
 `Delete a plot`
 #### Usage    
@@ -439,90 +344,65 @@ If you activated the "specify_on_claim" option in the world.yml you can define a
 #### Aliases
 `[ delete,dispose,del,reset ]`
 #### Permissions
-##### Primary
  - `plots.delete`    
-
 ##### Other
  - `plots.admin.command.delete`
-
 ***
 
-## [TRUST](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Trust.java)    
+## [TRUST](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Trust.java)    
 #### Description
-`Allow a player to build in a plot`
+`Allow a user to build in a plot and use WorldEdit while the plot owner is offline.`
 #### Usage    
-`/plot trust <player>`    
-#### Required callers
-`PLAYER`
+`/plot trust <player|*>`    
 #### Aliases
 `[ trust,t ]`
 #### Permissions
-##### Primary
  - `plots.trust`    
-
 ##### Other
  - `plots.admin.command.trust`
  - `plots.trust.everyone`
-
 ***
 
-## [ADD](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Add.java)    
+## [ADD](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Add.java)    
 #### Description
-`Allow a user to build while you are online`
+`Allow a user to build in a plot while the plot owner is online.`
 #### Usage    
-`/plot add <player>`    
-#### Required callers
-`PLAYER`
-#### Aliases
-`[ add ]`
+`/plot add <player|*>`    
 #### Permissions
-##### Primary
  - `plots.add`    
-
 ##### Other
  - `plots.admin.command.trust`
  - `plots.trust.everyone`
-
 ***
 
-## [DENY](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Deny.java)    
+## [DENY](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Deny.java)    
 #### Description
 `Deny a user from a plot`
 #### Usage    
-`/plot deny <player>`    
-#### Required callers
-`PLAYER`
+`/plot deny <player|*>`    
 #### Aliases
 `[ deny,d,ban ]`
 #### Permissions
-##### Primary
  - `plots.deny`    
-
 ##### Other
  - `plots.admin.command.deny`
  - `plots.deny.everyone`
-
 ***
 
-## [REMOVE](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Remove.java)    
+## [REMOVE](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Remove.java)    
 #### Description
 `Remove a player from a plot`
 #### Usage    
-`/plot remove <player>`    
-#### Required callers
-`PLAYER`
+`/plot remove <player|*>`    
 #### Aliases
 `[ remove,r,untrust,ut,undeny,ud,unban ]`
 #### Permissions
-##### Primary
  - `plots.remove`    
-
 ##### Other
  - `plots.admin.command.remove`
-
 ***
 
-## [INFO](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Info.java)    
+## [INFO](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Info.java)    
 #### Description
 `Display plot info`
 #### Usage    
@@ -533,22 +413,17 @@ If you activated the "specify_on_claim" option in the world.yml you can define a
 `plots.info`    
 ***
 
-## [LIST](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/ListCmd.java)    
+## [LIST](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/ListCmd.java)    
 #### Description
 `List plots`
 #### Usage    
-##### Primary    
  - `/plot list <forsale|mine|shared|world|top|all|unowned|unknown|player|world|done|fuzzy <search...>> [#]`    
-
 ##### Other    
  - `/plot list fuzzy <search...> [#]`    
-
 #### Aliases
 `[ list,l,find,search ]`
 #### Permissions
-##### Primary
  - `plots.list`    
-
 ##### Other
  - `plots.list.world.<arg>`
  - `plots.list.top`
@@ -559,17 +434,16 @@ If you activated the "specify_on_claim" option in the world.yml you can define a
  - `plots.list.shared`
  - `plots.list.expired`
  - `plots.list.unowned`
- - `plots.list.world." + worl`
+ - `plots.list.world." + world`
  - `plots.list.player`
  - `plots.list.forsale`
- - `plots.list.world." + args[0`
+ - `plots.list.world." + args[0]`
  - `plots.list.unknown`
  - `plots.list.area`
  - `plots.list.fuzzy`
-
 ***
 
-## [DEBUG](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Debug.java)    
+## [DEBUG](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Debug.java)    
 #### Description
 `Show debug information`
 #### Usage    
@@ -580,7 +454,7 @@ If you activated the "specify_on_claim" option in the world.yml you can define a
 `plots.admin`    
 ***
 
-## [SCHEMATIC](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/SchematicCmd.java)    
+## [SCHEMATIC](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/SchematicCmd.java)    
 #### Description
 `Schematic command`
 #### Usage    
@@ -588,19 +462,16 @@ If you activated the "specify_on_claim" option in the world.yml you can define a
 #### Aliases
 `[ schematic,sch ]`
 #### Permissions
-##### Primary
  - `plots.schematic`    
-
 ##### Other
  - `plots.admin.command.schematic.paste`
  - `plots.admin.command.schematic.save`
  - `plots.schematic.test`
  - `plots.schematic.save`
  - `plots.schematic.paste`
-
 ***
 
-## [PLUGIN](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/PluginCmd.java)    
+## [PLUGIN](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/PluginCmd.java)    
 #### Description
 `Show plugin information`
 #### Usage    
@@ -611,22 +482,20 @@ If you activated the "specify_on_claim" option in the world.yml you can define a
 `plots.use`    
 ***
 
-## [PURGE](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Purge.java)    
+## [PURGE](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Purge.java)    
 #### Description
 `Purge all plots for a world`
 #### Usage    
 `/plot purge world:<world> area:<area> id:<id> owner:<owner> shared:<shared> unknown:[true|false]`    
-#### Required callers
-`CONSOLE`
 #### Aliases
 `[ purge ]`
 #### Permissions
 `plots.admin`    
 ***
 
-## [RELOAD](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Reload.java)    
+## [RELOAD](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Reload.java)    
 #### Description
-`Reload configurations`
+`Reload translations and world settings`
 #### Usage    
 `/plot reload`    
 #### Aliases
@@ -635,7 +504,7 @@ If you activated the "specify_on_claim" option in the world.yml you can define a
 `plots.admin.command.reload`    
 ***
 
-## [RELIGHT](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Relight.java)    
+## [RELIGHT](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Relight.java)    
 #### Description
 `Relight your plot`
 #### Usage    
@@ -646,35 +515,27 @@ If you activated the "specify_on_claim" option in the world.yml you can define a
 `plots.relight`    
 ***
 
-## [MERGE](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Merge.java)    
+## [MERGE](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Merge.java)    
 #### Description
 `Merge the plot you are standing on, with another plot`
 #### Usage    
-##### Primary    
  - `/plot merge <all|n|e|s|w> [removeroads]`    
-
 ##### Other    
  - `/plot merge < <arg> | <arg> > [removeroads]`    
-
-#### Required callers
-`PLAYER`
 #### Aliases
 `[ merge,m ]`
 #### Permissions
-##### Primary
  - `plots.merge`    
-
 ##### Other
  - `plots.merge.<#>`
  - `plots.admin.command.merge`
  - `plots.merge.other`
  - `plots.merge.keeproad`
-
 ***
 
-## [DEBUGPASTE](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/DebugPaste.java)    
+## [DEBUGPASTE](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/DebugPaste.java)    
 #### Description
-`Upload settings.yml, worlds.yml, commands.yml, latest.log, PlotSquared.use_THIS.yml and Multiverse's worlds.yml (if being used) to https://athion.net/ISPaster/paste/`
+`Upload settings.yml, worlds.yml, your latest.log and Multiverse's worlds.yml (if being used) to https://athion.net/ISPaster/paste`
 #### Usage    
 `/plot debugpaste`    
 #### Aliases
@@ -683,41 +544,33 @@ If you activated the "specify_on_claim" option in the world.yml you can define a
 `plots.debugpaste`    
 ***
 
-## [UNLINK](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Unlink.java)    
+## [UNLINK](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Unlink.java)    
 #### Description
-`Unlink a mega-plot`
+`Unlink a mega-plot (merged plot)`
 #### Usage    
 `/plot unlink`    
 #### Aliases
 `[ unlink,u,unmerge ]`
 #### Permissions
-##### Primary
  - `plots.unlink`    
-
 ##### Other
  - `plots.admin.command.unlink`
-
 ***
 
-## [KICK](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Kick.java)    
+## [KICK](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Kick.java)    
 #### Description
 `Kick a player from your plot`
 #### Usage    
 `/plot kick <player>`    
-#### Required callers
-`PLAYER`
 #### Aliases
 `[ kick,k ]`
 #### Permissions
-##### Primary
  - `plots.kick`    
-
 ##### Other
  - `plots.admin.command.kick`
-
 ***
 
-## [RATE](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Rate.java)    
+## [RATE](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Rate.java)    
 #### Description
 `Rate the plot`
 #### Usage    
@@ -725,28 +578,23 @@ If you activated the "specify_on_claim" option in the world.yml you can define a
 #### Aliases
 `[ rate,rt ]`
 #### Permissions
-##### Primary
  - `plots.rate`    
-
 ##### Other
  - `plots.comment`
-
 ***
 
-## [DEBUGCLAIMTEST](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/DebugClaimTest.java)    
+## [DEBUGCLAIMTEST](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/DebugClaimTest.java)    
 #### Description
-`If you accidentally delete your database, this command will attempt to restore all plots based on the data from plot signs. Execution time may vary`
+`If you accidentally delete your database, this command will attempt to restore all plots based on the data from plot signs. Execution time may vary.`
 #### Usage    
 `/plot debugclaimtest`    
-#### Required callers
-`CONSOLE`
 #### Aliases
 `[ debugclaimtest ]`
 #### Permissions
 `plots.debugclaimtest`    
 ***
 
-## [INBOX](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Inbox.java)    
+## [INBOX](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Inbox.java)    
 #### Description
 `Review the comments for a plot`
 #### Usage    
@@ -757,7 +605,7 @@ If you activated the "specify_on_claim" option in the world.yml you can define a
 `plots.inbox`    
 ***
 
-## [COMMENT](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Comment.java)    
+## [COMMENT](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Comment.java)    
 #### Description
 `Comment on a plot`
 #### Usage    
@@ -768,42 +616,31 @@ If you activated the "specify_on_claim" option in the world.yml you can define a
 `plots.comment`    
 ***
 
-## [DATABASE](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Database.java)    
+## [DATABASE](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Database.java)    
 #### Description
 `Convert/Backup Storage`
 #### Usage    
 `/plots database [area] <sqlite|mysql|import>`    
-#### Required callers
-`CONSOLE`
 #### Aliases
 `[ database,convert ]`
 #### Permissions
 `plots.database`    
 ***
 
-## [SWAP](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Swap.java)    
+## [SWAP](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Swap.java)    
 #### Description
 `Swap two plots`
 #### Usage    
-##### Primary    
  - `/plot swap <X;Z>`    
-
-##### Other    
- - `/plot copy <X;Z>`    
-
 #### Aliases
 `[ swap,switch ]`
 #### Permissions
-##### Primary
  - `plots.swap`    
-
 ##### Other
  - `plots.admin`
- - `.PERMISSION_ADMIN.s`
-
 ***
 
-## [MUSIC](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Music.java)    
+## [MUSIC](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Music.java)    
 #### Description
 `Player music in a plot`
 #### Usage    
@@ -816,7 +653,7 @@ If you activated the "specify_on_claim" option in the world.yml you can define a
 `plots.music`    
 ***
 
-## [DEBUGROADREGEN](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/DebugRoadRegen.java)    
+## [DEBUGROADREGEN](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/DebugRoadRegen.java)    
 #### Description
 `Regenerate all roads based on the road schematic. Insert "plot" to regen it from the plot height, input "height [height]" to regen from a custom height.`
 #### Usage    
@@ -827,32 +664,11 @@ If you activated the "specify_on_claim" option in the world.yml you can define a
 `plots.debugroadregen`    
 ***
 
-## [TRUST](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Trust.java)    
+## [DEBUGEXEC](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/DebugExec.java)    
 #### Description
-`Allow a player to build in a plot`
+`Multi-purpose debug command`
 #### Usage    
-`/plot trust <player>`    
-#### Required callers
-`PLAYER`
-#### Aliases
-`[ trust,t ]`
-#### Permissions
-##### Primary
- - `plots.trust`    
-
-##### Other
- - `plots.admin.command.trust`
- - `plots.trust.everyone`
-
-***
-
-## [DEBUGEXEC](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/DebugExec.java)    
-#### Description
-`Mutli-purpose debug command`
-#### Usage    
-##### Primary    
  - `/plot debugexec`    
-
 ##### Other    
  - `/plot debugexec remove-flag <flag>`
  - `/plot debugexec allcmd <condition> <command>`
@@ -860,28 +676,17 @@ If you activated the "specify_on_claim" option in the world.yml you can define a
  - `/plot debugexec all <condition> <code>`
  - `/plot debugexec addcmd <file>`
  - `/plot debugexec analyze <threshold>`    
-
 #### Aliases
 `[ debugexec,exec,$ ]`
 #### Permissions
 `plots.admin`    
 ***
 
-## [SETFLAG](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/FlagCmd.java)    
+## [SETFLAG](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/FlagCmd.java)    
 #### Description
 `Set plot flags`
-##### Comments
-``` java
-plot flag set fly true
-plot flag remove fly
-plot flag remove use 1,3
-plot flag add use 2,4
-plot flag list
-```
 #### Usage    
-##### Primary    
  - `/plot flag <set|remove|add|list|info> <flag> <value>`    
-
 ##### Other    
  - `/plot flag info <flag>`
  - `/plot flag <set|remove|add|list|info>`
@@ -889,15 +694,10 @@ plot flag list
  - `/plot flag list`
  - `/plot flag set <flag> <value>`
  - `/plot flag remove <flag> [values]`    
-
-#### Required callers
-`PLAYER`
 #### Aliases
 `[ setflag,f,flag,setf ]`
 #### Permissions
-##### Primary
  - `plots.flag`    
-
 ##### Other
  - `plots.set.flag`
  - `plots.flag.remove`
@@ -906,72 +706,55 @@ plot flag list
  - `plots.set.flag.<arg>`
  - `plots.flag.list`
  - `plots.set.flag." + args[1].toLowerCase`
-
 ***
 
-## [TARGET](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Target.java)    
+## [TARGET](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Target.java)    
 #### Description
 `Target a plot with your compass`
 #### Usage    
 `/plot target <<plot>|nearest>`    
-#### Required callers
-`PLAYER`
 #### Aliases
 `[ target ]`
 #### Permissions
 `plots.target`    
 ***
 
-## [DEBUGFIXFLAGS](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/DebugFixFlags.java)    
+## [DEBUGFIXFLAGS](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/DebugFixFlags.java)    
 #### Description
 `Attempt to fix all flags for a world`
 #### Usage    
 `/plot debugfixflags <world>`    
-#### Required callers
-`CONSOLE`
 #### Aliases
 `[ debugfixflags ]`
 #### Permissions
 `plots.debugfixflags`    
 ***
 
-## [MOVE](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Move.java)    
+## [MOVE](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Move.java)    
 #### Description
 `Move a plot`
 #### Usage    
-##### Primary    
  - `/plot move <X;Z>`    
-
-##### Other    
- - `/plot copy <X;Z>`    
-
 #### Aliases
 `[ move,debugmove ]`
 #### Permissions
-##### Primary
  - `plots.move`    
-
 ##### Other
  - `plots.admin`
- - `.PERMISSION_ADMIN.s`
-
-
 ***
 
-## [CONDENSE](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Condense.java)    
+## [CONDENSE](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Condense.java)    
 #### Description
 `Condense a plotworld`
 #### Usage    
 `/plot condense`    
-#### Required callers
-`CONSOLE`
 #### Aliases
 `[ condense ]`
 #### Permissions
 `plots.admin`    
 ***
 
-## [COPY](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Copy.java)    
+## [COPY](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Copy.java)    
 #### Description
 `Copy a plot`
 #### Usage    
@@ -979,31 +762,25 @@ plot flag list
 #### Aliases
 `[ copy,copypaste ]`
 #### Permissions
-##### Primary
  - `plots.copy`    
-
 ##### Other
  - `plots.admin`
- - `.PERMISSION_ADMIN.s`
-
 ***
 
-## [CHAT](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Chat.java)    
+## [CHAT](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Chat.java)    
 #### Description
 `Toggle plot chat on or off`
 #### Usage    
 `/plot chat [on|off]`    
 #### Aliases
 `[ chat ]`
-#### Permissions
 ##### Primary
  - `plots.chat`    
-
 ##### Other
  - `plots.chat.color`
 ***
 
-## [TRIM](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Trim.java)    
+## [TRIM](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Trim.java)    
 #### Description
 `Delete unmodified portions of your plotworld`
 ##### Comments
@@ -1015,33 +792,27 @@ Runs the result task with the parameters (viable, nonViable).
 ```
 #### Usage    
 `/plot trim <world> [regenerate]`    
-#### Required callers
-`CONSOLE`
 #### Aliases
 `[ trim ]`
 #### Permissions
 `plots.admin`    
 ***
 
-## [DONE](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Done.java)    
+## [DONE](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Done.java)    
 #### Description
 `Mark a plot as done`
 #### Usage    
 `/plot done`    
-#### Required callers
-`PLAYER`
 #### Aliases
 `[ done,submit ]`
 #### Permissions
 ##### Primary
  - `plots.done`    
-
 ##### Other
  - `plots.admin.command.done`
-
 ***
 
-## [CONTINUE](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Continue.java)    
+## [CONTINUE](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Continue.java)    
 #### Description
 `Continue a plot that was previously marked as done`
 #### Usage    
@@ -1049,54 +820,23 @@ Runs the result task with the parameters (viable, nonViable).
 #### Aliases
 `[ continue ]`
 #### Permissions
-##### Primary
  - `plots.continue`    
-
 ##### Other
  - `plots.admin.command.continue`
-
 ***
 
-## [BO3](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/BO3.java)    
-#### Description
-`Mark a plot as done`
-#### Usage    
-##### Primary    
- - `/plot bo3`    
-
-##### Other    
- - `/plot bo3 export [category] [alias] [-r]`
- - `/plot bo3 import <file>`    
-
-#### Aliases
-`[ bo3,bo2 ]`
-#### Permissions
-##### Primary
- - `plots.bo3`    
-
-##### Other
- - `plots.admin.command.bo3`
-
-***
-
-## [MIDDLE](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Middle.java)    
+## [MIDDLE](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Middle.java)    
 #### Description
 `Teleports you to the center of the current plot`
-##### Comments
-``` java
-@author manuelgu, altered by Citymonstret
-```
 #### Usage    
 `/plot middle`    
-#### Required callers
-`PLAYER`
 #### Aliases
 `[ middle,center ]`
 #### Permissions
 `plots.middle`    
 ***
 
-## [GRANT](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Grant.java)    
+## [GRANT](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Grant.java)    
 #### Description
 ``
 #### Usage    
@@ -1104,16 +844,13 @@ Runs the result task with the parameters (viable, nonViable).
 #### Aliases
 `[ grant ]`
 #### Permissions
-##### Primary
  - `plots.grant`    
-
 ##### Other
  - `plots.grant." + arg`
  - `plots.grant.<arg>`
-
 ***
 
-## [SETOWNER](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Owner.java)    
+## [SETOWNER](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Owner.java)    
 #### Description
 `Set the plot owner`
 #### Usage    
@@ -1123,13 +860,11 @@ Runs the result task with the parameters (viable, nonViable).
 #### Permissions
 ##### Primary
  - `plots.set.owner`    
-
 ##### Other
  - `plots.admin.command.setowner`
-
 ***
 
-## [SETDESCRIPTION](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Desc.java)    
+## [SETDESCRIPTION](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Desc.java)    
 #### Description
 `Set the plot description`
 #### Usage    
@@ -1140,7 +875,7 @@ Runs the result task with the parameters (viable, nonViable).
 `plots.set.desc`    
 ***
 
-## [SETBIOME](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Biome.java)    
+## [SETBIOME](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Biome.java)    
 #### Description
 `Set the plot biome`
 #### Usage    
@@ -1151,7 +886,7 @@ Runs the result task with the parameters (viable, nonViable).
 `plots.set.biome`    
 ***
 
-## [ALIAS](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Alias.java)    
+## [ALIAS](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Alias.java)    
 #### Description
 `Set the plot name`
 #### Usage    
@@ -1160,11 +895,11 @@ Runs the result task with the parameters (viable, nonViable).
 #### Aliases
 `[ setalias,alias,sa,name,rename,setname,seta, nameplot ]`
 #### Permissions
-`plots.alias`    
-NEW: `plots.alias.set` and `plots.alias.remove` (The old permission still work!)    
+`plots.alias.set`
+`plots.alias.remove`
 ***
 
-## [SETHOME](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/SetHome.java)    
+## [SETHOME](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/SetHome.java)    
 #### Description
 `Set the plot home`
 #### Usage    
@@ -1175,13 +910,11 @@ NEW: `plots.alias.set` and `plots.alias.remove` (The old permission still work!)
 `plots.set.home`    
 ***
 
-## [CLUSTER](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Cluster.java)    
+## [CLUSTER](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Cluster.java)    
 #### Description
 `Manage a plot cluster`
 #### Usage    
-##### Primary    
  - `/plot cluster`    
-
 ##### Other    
  - `/plot cluster resize <pos1> <pos2>`
  - `/plot cluster leave [name]`
@@ -1194,13 +927,10 @@ NEW: `plots.alias.set` and `plots.alias.remove` (The old permission still work!)
  - `/plot cluster helpers <add|remove> <player>`
  - `/plot cluster tp <name>`
  - `/plot cluster kick <player>`    
-
 #### Aliases
 `[ cluster,clusters ]`
 #### Permissions
-##### Primary
  - `plots.cluster`    
-
 ##### Other
  - `plots.cluster.delete.other`
  - `plots.cluster.kick`
@@ -1223,10 +953,9 @@ NEW: `plots.alias.set` and `plots.alias.remove` (The old permission still work!)
  - `plots.cluster.delete`
  - `plots.cluster.resize.shrink`
  - `plots.cluster.sethome`
-
 ***
 
-## [TOGGLE](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Toggle.java)    
+## [TOGGLE](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Toggle.java)    
 #### Description
 `Toggle per user settings`
 #### Usage    
@@ -1237,7 +966,7 @@ NEW: `plots.alias.set` and `plots.alias.remove` (The old permission still work!)
 `plots.use`    
 ***
 
-## [HELP](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/Help.java)    
+## [HELP](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Help.java)    
 #### Description
 `Get this help menu`
 #### Usage    
@@ -1248,9 +977,9 @@ NEW: `plots.alias.set` and `plots.alias.remove` (The old permission still work!)
 `plots.use`    
 ***
 
-## [WEANYWHERE](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/java/com/intellectualcrafters/plot/commands/WE_Anywhere.java)    
+## [WEANYWHERE](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/WE_Anywhere.java)    
 #### Description
-`Force bypass of WorldEdit`
+`Force bypass of WorldEdit restrictions`
 #### Usage    
 `/plot weanywhere`    
 #### Aliases
@@ -1258,4 +987,3 @@ NEW: `plots.alias.set` and `plots.alias.remove` (The old permission still work!)
 #### Permissions
 `plots.worldedit.bypass`    
 ***
-
