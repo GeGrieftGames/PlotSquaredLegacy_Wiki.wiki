@@ -31,9 +31,9 @@ worlds:
 Replace `plotworld` with the name of your plotworld.
 
 #### Commands and Permissions
-[Main Commands](https://github.com/IntellectualSites/PlotSquared/wiki/Commands)
-[Permission Packs](https://github.com/IntellectualSites/PlotSquared/wiki/Permission-Packs)
-[Administrative Permissions](https://github.com/IntellectualSites/PlotSquared/wiki/Bypass-Permissions)
+[Main Commands](https://github.com/IntellectualSites/PlotSquared/wiki/Commands)    
+[Permission Packs](https://github.com/IntellectualSites/PlotSquared/wiki/Permission-Packs)    
+[Administrative Permissions](https://github.com/IntellectualSites/PlotSquared/wiki/Bypass-Permissions)    
 
 #### Setup PlotSquared as default world
 This is required if the DEFAULT world (as defined in server.properties) should be set to PlotSquared, click [here](https://github.com/IntellectualSites/PlotSquared/wiki/Set-a-plotworld-as-default-world) to learn how to setup PlotSquared as default world.
