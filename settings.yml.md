@@ -1,3 +1,6 @@
+## The file is located at `/plugins/PlotSquared/config/settings.yml`
+
+```yaml
 # The first value is not configurable
 platform: "Bukkit"
 # Show additional information in console
@@ -185,3 +188,4 @@ auto-clear:
       air: 0
       air-sd: 0
       data: 0
+```
