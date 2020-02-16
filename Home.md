@@ -1,10 +1,8 @@
-#### Plot plugin by Citymonstret & Empire92 & MBon29 & dordsor21
+#### Plot plugin by Citymonstret & Empire92 & MBon29 & dordsor21 & NotMyFault
  - #### `Chat`[`Discord`](https://discord.gg/ngZCzbU)`|`[`Spigot Forums`](https://www.spigotmc.org/threads/plotsquared.29970/)
- - #### Version 4.X (1.13+) [`Source`](https://github.com/IntellectualSites/PlotSquared/tree/v4) | [`Dev Builds`](https://ci.athion.net/job/PlotSquared-Breaking) | [`API Documentation`](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation) | [`Java Docs`](https://ci.athion.net/job/PlotSquared-Releases/javadoc/)
- - #### Version 3.X (≤ 1.12.2) [`Source`](https://github.com/IntellectualSites/PlotSquared/tree/legacy/1.8-1.12) | [`Dev Builds`](https://ci.athion.net/job/PlotSquared-Legacy) | [`Java Docs`](https://ci.athion.net/job/PlotSquared-Legacy/javadoc/)
+ - [`Source`](https://github.com/IntellectualSites/PlotSquared/tree/v5) | [`API Documentation`](https://github.com/IntellectualSites/PlotSquared/wiki/Developer-Documentation) | [`Java Docs`](https://ci.athion.net/job/PlotSquared-v5-Releases/javadoc/)
 
-
- - #### [`Report an Issue`](https://github.com/IntellectualSites/PlotSquared/issues/new)
+ - #### [`Report an Issue`](https://github.com/IntellectualSites/PlotSquared/issues/new/choose)
  - #### [`Suggest a Feature`](https://github.com/IntellectualSites/PlotSquaredSuggestions/issues/new/choose)
 
 ***
@@ -15,7 +13,6 @@
  - #### [`Usage`](https://github.com/IntellectualSites/PlotSquared/wiki/Usage)  
  - #### [`Commands & Permissions`](https://github.com/IntellectualSites/PlotSquared/wiki/Commands-and-Permissions)  
 ###### World Creation
- - [PlotMe conversion](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#plotme-conversion-optional)  
  - [Standard Creation](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#world-creation)  
  - [Augmented Partial](https://github.com/IntellectualCrafters/PlotSquared/wiki/Augmented-Plot-Worlds)  
  - [Augmented custom](https://github.com/IntellectualCrafters/PlotSquared/wiki/TerrainControl)
@@ -38,13 +35,10 @@
 ###### Customization
  - [Translation](https://github.com/IntellectualSites/PlotSquared/wiki/Translatations)  
  - [Command aliases](https://github.com/IntellectualCrafters/PlotSquared/wiki/aliases)    
- - [Web interface](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-web-interface)   
  - [Block Buckets](https://github.com/IntellectualSites/PlotSquared/wiki/BlockBucket)    
  - [Placeholders](https://api.extendedclip.com/expansions/plotsquared/) 
 ###### World optimization
  - [Border](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#world-border)  
- - [Expiry](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#plot-expiry)  
- - [Condensation](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#plot-condensation-added-in-275-intensive)  
  - [Trim](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#world-trim-intensive)  
  - [ChunkProcessor](https://github.com/IntellectualCrafters/PlotSquared/wiki/Chunk-processor)    
  - [Fast WorldEdit](https://github.com/IntellectualSites/PlotSquared/wiki/WorldEdit-processing)    
