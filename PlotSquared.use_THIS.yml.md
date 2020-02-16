@@ -1,3 +1,6 @@
+## The file is located at `/plugins/PlotSquared/translations/PlotSquared.use_THIS.yml`
+
+```yaml
 confirm:
   expired_confirm: $2Confirmation has expired, please run the command again!
   failed_confirm: $2You have no pending actions to confirm!
@@ -425,3 +428,4 @@ legacyconfig:
     See stack trace for information.
 '-':
   custom_string: '-'
+```
