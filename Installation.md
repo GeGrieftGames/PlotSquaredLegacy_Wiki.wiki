@@ -12,7 +12,7 @@ If you do not have a MySQL database, storage will be automatically set to SQLite
 ### Database: MySQL
 **Please remember that you can use MySQL or SQLite, but not both at the same time.**
 **Also note that you can convert to MySQL at any time using the `/plot database` command**
-**Enabling MySQL also supports other storage types like MariaDB.
+**Enabling MySQL also supports other storage types like MariaDB.**    
 - Navigate to `/plugins/PlotSquared/config/storage.yml`
 - Configure the settings for your MySQL database
 
