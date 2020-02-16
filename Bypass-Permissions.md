@@ -1,6 +1,7 @@
 ## Admin bypass permissions
 ### Event bypass
- - `Bypass destroy and build needs "plots.admin.interact.other" to function.`
+### Bypass destroy and build needs "plots.admin.interact.other" to function.    
+
  - plots.admin.build.road
  - plots.admin.build.unowned
  - plots.admin.build.other
