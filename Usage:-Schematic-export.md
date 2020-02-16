@@ -1,4 +1,3 @@
-## This guide is for PlotSquared versions <= 1.12.2 and 1.13+
 #Step 1: Choosing a directory.
 The following is the line which corresponds to the schematic export directory. An absolute path is required for the `save_path` node. 
 For example: 
