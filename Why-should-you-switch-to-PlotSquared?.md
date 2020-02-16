@@ -1,5 +1,4 @@
 #### Click [here](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#plotme-conversion-optional) for conversion instructions.
-#### Click [here](http://plotsquared.com/) for a comparison of the plot plugins (may be biased)
 ## Speed
 PlotSquared is made to be fast. 
  - (async) Clear plots more than 800 times faster than PlotMe
@@ -27,13 +26,13 @@ PlotSquared is made to be fast.
  - Per plot time / weather
 
 ## Support
- - Support for Minecraft 1.8 -> 1.12.2
+ - Support for Minecraft 1.8 -> 1.15.2
  - Works with offline-mode servers
  - [Community Translations](https://github.com/IntellectualSites/PlotSquared/tree/master/Core/src/main/resources)
 
 ## Features
  - Plot merging
- - Extensive flag system (~40 flags)
+ - Extensive flag system (~70 flags)
  - Plot clusters in normal worlds
  - Augmented generation (e.g. Vanilla, Islands, TerrainControl)
  - PlotSquared Web interface
@@ -44,5 +43,3 @@ PlotSquared is made to be fast.
  - Biome generation inside plots
  - Dynmap
  - + More!
-
-#### Click [here](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#plotme-conversion-optional) for conversion instructions.
