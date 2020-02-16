@@ -39,7 +39,7 @@ Replace `plotworld` with the name of your plotworld.
 This is required if the DEFAULT world (as defined in server.properties) should be set to PlotSquared, click [here](https://github.com/IntellectualSites/PlotSquared/wiki/Set-a-plotworld-as-default-world) to learn how to setup PlotSquared as default world.
 
 ## Adding Road Schematics
-##### Road schematics are added after world generation. You are also capable of changing the roads whenever you want, however newly created roads are recommended.
+### Road schematics are added after world generation. You are also capable of changing the roads whenever you want, however newly created roads are recommended.
 First you want to build a road surrounding your plot. The road includes the walls and the full intersection. Therefore you have to build over the intersections as well, we recommend going 3 or 4 blocks ahead.
 
 Here is a link of the parts of a road schematic you have to create. The pink parts are just a recommendation, but the past has shown us that it's good to add them before creating the road schematic:
