@@ -22,7 +22,7 @@
 [Translation](https://github.com/IntellectualSites/PlotSquared/wiki/PlotSquared.use_THIS.yml)  
 [Command aliases](https://github.com/IntellectualSites/PlotSquared/wiki/aliases)    
 [Block Buckets](https://github.com/IntellectualSites/PlotSquared/wiki/BlockBucket)    
-[Placeholders](https://api.extendedclip.com/expansions/plotsquared/)
+[Placeholders](https://github.com/IntellectualSites/PlotSquared/wiki/Placeholders)
 ###### World optimization
 [Condensation](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#plot-condensation-added-in-275-intensive)  
 [Trim](https://github.com/IntellectualSites/PlotSquared/wiki/World-reduction#world-trim-intensive)  
