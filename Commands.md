@@ -1,3 +1,6 @@
+If a command or permission contains the `Other` description, it means that a command supports several sub-commands or has several purposes.    
+Permissions documented with `Other` are either secondary permissions **OR** contain administrative overrides (indicated with `.admin.` inside the permission.
+
 # Contents
 ###### CLAIMING
  - [/plot buy](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#buy)    
@@ -111,12 +114,9 @@
 #### Description
 `Load your plot`
 #### Usage    
-##### Primary    
  - `/plot restore`    
-
 ##### Other    
  - `/plot load <index>`    
-
 #### Aliases
 `[ load,restore ]`
 #### Permissions
@@ -645,8 +645,6 @@ If you activated the "specify_on_claim" option in the worlds.yml you can define 
 `Player music in a plot`
 #### Usage    
 `/plot music`    
-#### Required callers
-`PLAYER`
 #### Aliases
 `[ music ]`
 #### Permissions
