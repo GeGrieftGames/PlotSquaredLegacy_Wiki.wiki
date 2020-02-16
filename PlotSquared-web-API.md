@@ -1,4 +1,3 @@
-## This guide is for PlotSquared versions <= 1.12.2
 |Contents|  
 |--------|
 |[worlds](https://github.com/IntellectualCrafters/PlotSquared/wiki/PlotSquared-web-API#worlds)|
