@@ -21,7 +21,7 @@ To display them via FeatherBoard use the following format: `{placeholderapi_plot
 
 If you think a placeholder for PlotSquared should be added, then please submit us a [placeholder request](https://github.com/IntellectualSites/PlotSquaredSuggestions/issues/new/choose).
 
-**Available placeholders in 5.0 **
+**Available placeholders in 5.0**
 
 | Placeholder | Description | 
 |-------------------------------------------------------|--------------------------------------------------------------------------------|
