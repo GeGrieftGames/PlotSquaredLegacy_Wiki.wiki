@@ -4,7 +4,7 @@
 #### Installation
 [Initial setup](https://github.com/IntellectualSites/PlotSquared/wiki/Installation)  
 ###### World Creation
-[Updating to 1.13](https://github.com/IntellectualSites/PlotSquared/wiki/Updating-from-1.12-to-1.13-)
+[Updating to 1.13](https://github.com/IntellectualSites/PlotSquared/wiki/Updating-from-1.12-to-1.13-)    
 [Standard Creation](https://github.com/IntellectualSites/PlotSquared/wiki/Installation)  
 ###### Further installation
 [Road schematics](https://github.com/IntellectualSites/PlotSquared/wiki/Installation#adding-road-schematics)  
@@ -18,7 +18,6 @@
 #### Commands
 [Commands and Permissions](https://github.com/IntellectualSites/PlotSquared/wiki/Commands)     
 [Administrative Permissions](https://github.com/IntellectualSites/PlotSquared/wiki/Bypass-Permissions)  
-#### Usage
 ###### Customization
 [Translation](https://github.com/IntellectualSites/PlotSquared/wiki/PlotSquared.use_THIS.yml)  
 [Command aliases](https://github.com/IntellectualSites/PlotSquared/wiki/aliases)    
