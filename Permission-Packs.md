@@ -1,9 +1,9 @@
 # Contents    
 ## Permission packs are pre selected, bundled permissions helping server managers to assign a package rather 30+ unique nodes.
 
-## [Basic Permission Pack]    
-## [Basic Flag Pack]    
-## [Basic Inbox Pack]
+### [Basic Permission Pack](https://github.com/IntellectualSites/PlotSquared/wiki/Permission-Packs#plotspermpackbasic)    
+### [Basic Flag Pack](https://github.com/IntellectualSites/PlotSquared/wiki/Permission-Packs#plotspermpackbasicflags)    
+### [Basic Inbox Pack](https://github.com/IntellectualSites/PlotSquared/wiki/Permission-Packs#plotspermpackbasicinbox)
 
 ## plots.permpack.basic
   - plots.use
