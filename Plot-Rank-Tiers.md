@@ -5,7 +5,7 @@
  - Cannot edit the plot
  - Cannot enter the plot
 
-## User:
+## Guest:
  - Cannot edit the plot
  - Can enter the plot
 
