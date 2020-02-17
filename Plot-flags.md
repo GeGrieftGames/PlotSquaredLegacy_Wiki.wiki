@@ -71,7 +71,7 @@ The asterisk covers the values of the flag, if it's a boolean flag you cover `tr
 ## Flags
 ### Boolean:
 | Name | Description | Default Value 
-|------------------------------------------------------------|--------------------------------------------------------------------------------| ------------------- |
+|----------------------------------------------------------------|--------------------------------------------------------------------------------| ------------------- |
 | redstone | Set to `false` to disable redstone on the plot | True |
 | fly | Set to `true` to enable flight upon plot entry| Null |
 | notify-leave | Set to `true` to enable leave notifications to plot owners | False |
