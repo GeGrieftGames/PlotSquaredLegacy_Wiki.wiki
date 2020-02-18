@@ -72,7 +72,8 @@ public YourFlag parse(@NotNull final String input) throws FlagParseException {
 ```
 The caption is created in the same way as for the constructor. There are some pre-made
 error captions in the Captions enum, prefixed with `FLAG_ERROR_`. The FlagParseException takes
-in parameters that will replace the placeholder values in the caption (`%s`).  
+in further parameters that will replace the placeholder values in the caption (`%s`), if 
+needed.  
 
 This method should **NEVER** return null. If the value cannot be parsed, thrown an 
 exception.
