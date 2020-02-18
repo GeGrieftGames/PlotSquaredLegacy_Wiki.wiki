@@ -62,7 +62,7 @@ The asterisk covers the values of the flag, if it's a boolean flag you cover `tr
 ### Terminology
 #### The following tables contain phrases covering certain stances of plot member inheritance. We will explain the phrases used below.    
 - Player: The player, as in user of the server.
-- Guest: Person who is not added to the plot ([Check Plot Rank Tiers].(https://github.com/IntellectualSites/PlotSquared/wiki/Plot-Rank-Tiers)).
+- Guest: Person who is not added to the plot ([Check Plot Rank Tiers](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-Rank-Tiers)).
 - False: The flag intended behavior is not enabled by default.
 - True: The flag intended behavior is enabled by default.
 - Null: The flag intended behavior is not set by default.
