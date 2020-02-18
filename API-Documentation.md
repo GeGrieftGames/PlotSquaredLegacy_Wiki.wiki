@@ -46,9 +46,10 @@ $ `gradlew build`
 [[SchematicHandler|https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/util/SchematicHandler.java]]  
 [[ChunkManager|https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/util/ChunkManager.java]]  
 [[UUIDHandler|https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/util/UUIDHandler.java]]
+
 ## Tutorials
 [Scripting with javascript](https://github.com/IntellectualSites/PlotSquared/wiki/Scripting)    
- 
+[Creating Flags in v5](https://github.com/IntellectualSites/PlotSquared/wiki/API-Flag)
 
 ## Terminology:
 #### Plot area:
