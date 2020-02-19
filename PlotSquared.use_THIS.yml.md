@@ -259,6 +259,9 @@ invalid:
   not_valid_number: '$2That''s not a valid number within the range: %s'
   not_valid_plot_id: $2That's not a valid plot id.
   found_no_plots: $2Found no plots with your search query
+  number_not_in_range: 'That''s not a valid number within the range: (%s, %s)'
+  number_not_positive: 'That''s not a positive number: %s'
+  not_a_number: '%s is not a valid number.'
 need:
   need_block: $2You've got to specify a block
 near:
@@ -274,8 +277,9 @@ info:
   plot_info_unclaimed: $2Plot $1%s$2 is not yet claimed
   plot_info_header: $3&m---------&r $1INFO $3&m---------
   plot_info_hidden: $2You cannot view the information about this plot
-  plot_info: '$1ID: $2%id%$1&-$1Alias:$2%alias%$1&-$1Owner:$2%owner%$1&-$1Biome: $2%biome%$1&-$1Can
-    Build: $2%build%$1&-$1Rating: $2%rating%&-$1Seen: $2%seen%&-$1Trusted:$2%trusted%$1&-$1Members:$2%members%$1&-$1Denied:$2%denied%$1&-$1Flags:$2%flags%'
+  plot_info_format: '$1ID: $2%id%$1&-$1Area: $2%area%$1&-$1Alias:$2%alias%$1&-$1Owner:$2%owner%$1&-$1Biome:
+    $2%biome%$1&-$1Can Build: $2%build%$1&-$1Rating: $2%rating%&-$1Seen: $2%seen%&-$1Trusted:$2%trusted%$1&-$1Members:$2%members%$1&-$1Denied:$2%denied%$1&-$1Flags:$2%flags%&-$1Description:
+    $2%desc%$1'
   plot_info_footer: $3&m---------&r $1INFO $3&m---------
   plot_info_trusted: $1Trusted:$2%trusted%
   plot_info_members: $1Members:$2%members%
@@ -290,7 +294,8 @@ info:
   plot_info_size: $1Size:$2 %size%
   plot_info_seen: $1Seen:$2 %seen%
   plot_user_list: ' $1%user%$2,'
-  plot_flag_list: $1%s0:%s1$2
+  plot_flag_list: $2%s0:%s1$3
+  plot_no_description: No description set.
   info_syntax_console: $2/plot info X;Z
 working:
   generating_component: $1Started generating component from your settings
@@ -334,14 +339,28 @@ flag:
   flag_not_removed: $2The flag could not be removed
   flag_not_added: $2The flag could not be added
   flag_removed: $4Successfully removed flag
+  flag_partially_removed: $4Successfully removed flag value(s)
   flag_added: $4Successfully added flag
   flag_list_entry: '$2%s: $1%s'
+  flag_list_see_info: Click to view information about the flag
+  flag_parse_exception: '$2Failed to parse flag ''%s'', value ''%s'': %s'
+  flag_info_header: $3&m---------&r $1Plot² Flags $3&m---------
+  flag_info_footer: $3&m---------&r $1Plot² Flags $3&m---------
+  flag_info_color_key: $1
+  flag_info_color_value: $2
+  flag_info_name: 'Name: '
+  flag_info_category: 'Category: '
+  flag_info_description: 'Description: '
+  flag_info_example: 'Example: '
+  flag_info_default_value: 'Default Value: '
 flags:
   flag_category_string: String Flags
   flag_category_integers: Integer Flags
+  flag_category_doubles: Decimal Flags
   flag_category_teleport_deny: Teleport Deny Flag
   flag_category_string_list: String List Flags
   flag_category_weather: Weather Flags
+  flag_category_music: Music Flags
   flag_category_block_list: Material Flags
   flag_category_intervals: Interval Flags
   flag_category_integer_list: Integer List Flags
@@ -350,6 +369,132 @@ flags:
   flag_category_decimal: Decimal Flags
   flag_category_boolean: Boolean Flags
   flag_category_mixed: Mixed Value Flags
+  flag_description_entity_cap: Set to an integer value to limit the amount of entities
+    on the plot.
+  flag_description_explosion: Set to `true` to enable explosions in the plot, and
+    `false` to disable them.
+  flag_description_music: Set to a music disk ID (item name) to play the music disc
+    inside of the plot.
+  flag_description_flight: Set to `true` to enable flight within the plot when in
+    survival or adventure mode.
+  flag_description_untrusted: Set to `false` to disallow untrusted players from visiting
+    the plot.
+  flag_description_deny_exit: Set to `true` to disallow players from exiting the plot.
+  flag_description_description: Plot description. Supports '&' color codes.
+  flag_description_greeting: Message sent to players on plot entry. Supports '&' color
+    codes.
+  flag_description_farewell: Message sent to players when leaving the plot. Supports
+    '&' color codes.
+  flag_description_weather: Specifies the weather conditions inside of the plot.
+  flag_description_animal_attack: Set to `true` to allow animals to be attacked in
+    the plot.
+  flag_description_animal_cap: Set to an integer value to limit the amount of animals
+    on the plot.
+  flag_description_animal_interact: Set to `true` to allow animals to be interacted
+    with in the plot.
+  flag_description_block_burn: Set to `true` to allow blocks to burn within the plot.
+  flag_description_block_ignition: Set to `false` to prevent blocks from igniting
+    within the plot.
+  flag_description_break: Define a list of materials players should be able to break
+    even when they aren't added to the plot.
+  flag_description_device_interact: Set to `true` to allow devices to be interacted
+    with in the plot.
+  flag_description_disable_physics: Set to `true` to disable block physics in the
+    plot.
+  flag_description_drop_protection: Set to `true` to prevent dropped items from being
+    picked up by non-members of the plot.
+  flag_description_feed: Specify an interval in seconds and an optional amount by
+    which the players will be fed (amount is 1 by default).
+  flag_description_forcefield: Set to `true` to enable member forcefield in the plot.
+  flag_description_grass_grow: Set to `false` to prevent grass from growing within
+    the plot.
+  flag_description_hanging_break: Set to `true` to allow guests to break hanging objects
+    in the plot.
+  flag_description_hanging_place: Set to `true` to allow guests to hang objects in
+    the plot.
+  flag_description_heal: Specify an interval in seconds and an optional amount by
+    which the players will be healed (amount is 1 by default).
+  flag_description_hide_info: Set to `true` to hide plot information.
+  flag_description_hostile_attack: Set to `true` to enable players to attack hostile
+    mobs in the plot.
+  flag_description_hostile_cap: Set to an integer value to limit the amount of hostile
+    entities on the plot.
+  flag_description_hostile_interact: Set to `true` to allow players to interact with
+    hostile mobs in the plot.
+  flag_description_ice_form: Set to `true` to allow ice to form in the plot.
+  flag_description_ice_melt: Set to `false` to disable ice melting in the plot.
+  flag_description_instabreak: Set to `true` to allow blocks to be instantaneously
+    broken in survival mode.
+  flag_description_invincible: Set to `true` to prevent players from taking damage
+    inside of the plot.
+  flag_description_item_drop: Set to `false` to prevent items from being dropped inside
+    of the plot.
+  flag_description_kelp_grow: Set to `false` to prevent kelp from growing in the plot.
+  flag_description_liquid_flow: Set to `false` to disable liquids from flowing within
+    the plot.
+  flag_description_misc_break: Set to `true` to allow guests to break miscellaneous
+    items.
+  flag_description_misc_cap: Set to an integer value to limit the amount of miscellaneous
+    entities on the plot.
+  flag_description_misc_interact: Set to `true` to allow guests to interact with miscellaneous
+    items.
+  flag_description_misc_place: Set to `true` to allow guests to place miscellaneous
+    items.
+  flag_description_mob_break: Set to `true` to allow mobs to break blocks within the
+    plot.
+  flag_description_mob_cap: Set to an integer value to limit the amount of mobs on
+    the plot.
+  flag_description_mob_place: Set to `true` to allow mobs to place blocks within the
+    plot.
+  flag_description_mycel_grow: Set to `false` to prevent mycelium from growing in
+    the plot.
+  flag_description_notify_enter: Set to `true` to notify the plot owners when someone
+    enters the plot.
+  flag_description_notify_leave: Set to `true` to notify the plot owners when someone
+    leaves the plot.
+  flag_description_no_worldedit: Set to `true` to disable WorldEdit usage within the
+    plot.
+  flag_description_place: Define a list of materials players should be able to place
+    in the plot.
+  flag_description_player_interact: Set to `true` to allow guests to interact with
+    players in the plot.
+  flag_description_price: Set a price for a plot. Must be a positive decimal number.
+  flag_description_pve: Set to `true` to enable PVE inside the plot.
+  flag_description_pvp: Set to `true` to enable PVP inside the plot.
+  flag_description_redstone: Set to `false` to disable redstone in the plot.
+  flag_description_server_plot: Set to `true` to turn the plot into a server plot.
+    This is equivalent to setting the server as the plot owner.
+  flag_description_snow_form: Set to `true` to allow snow to form within the plot.
+  flag_description_snow_melt: Set to `true` to allow snow to melt within the plot.
+  flag_description_soil_dry: Set to `true` to allow soil to dry within the plot.
+  flag_description_tamed_attack: Set to `true` to allow guests to attack tamed animals
+    in the plot.
+  flag_description_tamed_interact: Set to `true` to allow guests to interact with
+    tamed animals in the plot.
+  flag_description_time: Set the time in the plot to a fixed value.
+  flag_description_titles: 'Set to `false` to disable plot titles. Can be set to:
+    `none` (to inherit world settings), `true`, or `false`'
+  flag_description_use: Define a list of materials players should be able to interact
+    with in the plot.
+  flag_description_vehicle_break: Set to `true` to allow guests to break vehicles
+    in the plot.
+  flag_description_vehicle_cap: Set to an integer value to limit the amount of vehicles
+    on the plot.
+  flag_description_vehicle_place: Set to `true` to allow guests to place vehicles
+    in the plot.
+  flag_description_vehicle_use: Set to `true` to allow guests to use vehicles in the
+    plot.
+  flag_description_villager_interact: Set to `true` to allow guests to interact with
+    villagers in the plot.
+  flag_description_vine_grow: Set to `false` to prevent vines from growing within
+    the plot.
+  flag_description_deny_teleport: 'Deny a certain group from teleporting to the plot.
+    Available groups: members, nonmembers, trusted, nontrusted, nonowners'
+  flag_description_gamemode: Determines the gamemode in the plot.
+  flag_description_guest_gamemode: Determines the guest gamemode in the plot.
+  flag_description_blocked_cmds: A list of commands that are blocked in the plot.
+  flag_description_keep: 'Prevents the plot from expiring. Can be set to: true, false,
+    the number of milliseconds to keep the plot for or a timestamp (3w 2d 5h).'
   flag_error_boolean: Flag value must be a boolean (true|false)
   flag_error_enum: 'Must be one of: %s'
   flag_error_gamemode: 'Flag value must be a gamemode: ''survival'', ''creative'',
@@ -361,18 +506,20 @@ flags:
   flag_error_keep: Flag value must be a timestamp or a boolean
   flag_error_long: Flag value must be a whole number (large numbers allowed)
   flag_error_plotblocklist: Flag value must be a block list
-  flag_error_price: Flag value must be a positive number.
+  flag_error_invalid_block: The provided value is not a valid block
+  flag_error_double: Flag value must be a decimal number.
   flag_error_string: Flag value must be alphanumeric. Some special characters are
     allowed.
   flag_error_stringlist: Flag value must be a string list
   flag_error_weather: 'Flag must be a weather: ''rain'' or ''sun'''
+  flag_error_music: Flag value must be a valid music disc ID.
 trusted:
   trusted_added: $4You successfully trusted a user to the plot
   was_not_added: $2That player was not trusted on this plot
   plot_removed_user: $1Plot %s of which you were added to has been deleted due to
     owner inactivity
 member:
-  removed_players: $2Removed %s player(s) from this plot.
+  removed_players: $2Removed %s players from this plot.
   plot_left: $2%s left the plot.
   already_owner: '$2That user is already the plot owner: %s0'
   already_added: '$2That user is already added to that category: %s0'
