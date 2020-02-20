@@ -56,7 +56,7 @@ Flag specific permission: `plots.set.flag.<name>.*`, e.g. plots.set.flag.fly.*
 The asterisk covers the values of the flag, if it's a boolean flag you cover `true` and `false`, if it's a Long flag you cover all positive numbers and so on. Make sure to decide whether you need it or not.
 
 ### Tags
-### Certain flags like `use`, `break`, etc. allow the usage of Tags to scope up categories of items. Read more about it [here](https://github.com/IntellectualSites/PlotSquared/wiki/Vanilla-Tags).
+#### Certain flags like `use`, `break`, etc. allow the usage of Tags to scope up categories of items. Read more about it [here](https://github.com/IntellectualSites/PlotSquared/wiki/Vanilla-Tags).
 
 ### Terminology
 #### The following tables contain phrases covering certain stances of plot member inheritance and flag states. We will explain the phrases used below.    
