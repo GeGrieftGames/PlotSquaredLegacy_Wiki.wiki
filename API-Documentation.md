@@ -1,5 +1,6 @@
 ## API Documentation for PlotSquared
-If you need to access the bukkit module of PlotSquared, you need to add `PlotSquared-BukkitAPI` as `<artifactId>` and declare it as non-transitive.
+If you need to access the bukkit module of PlotSquared, you need to add `PlotSquared-BukkitAPI` as `<artifactId>` and declare it as non-transitive.    
+You need to add WorldEdit as dependency as well.
 ```xml
 <!-- WorldEdit -->
 <repository>
@@ -19,7 +20,6 @@ If you need to access the bukkit module of PlotSquared, you need to add `PlotSqu
 ## Bukkit: Gradle
 If you need to access the bukkit module of PlotSquared, you need to add `PlotSquared-BukkitAPI` into the `dependencies` block and declare it as non-transitive.
 ```gradle
-// PlotSquared repository
 repositories {
     maven { url = "https://maven.enginehub.org/repo/" } // WorldEdit
     flatDir {
