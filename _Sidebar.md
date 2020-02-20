@@ -2,7 +2,7 @@
 #### [API documentation](https://github.com/IntellectualSites/PlotSquared/wiki/API-Documentation)
 [Scripting](https://github.com/IntellectualSites/PlotSquared/wiki/Scripting) 
 #### Installation
-[Initial setup](https://github.com/IntellectualSites/PlotSquared/wiki/Installation)  
+[Installation](https://github.com/IntellectualSites/PlotSquared/wiki/Installation)  
 ###### World Creation
 [Updating to 1.13](https://github.com/IntellectualSites/PlotSquared/wiki/Updating-from-1.12-to-1.13-)    
 [Standard Creation](https://github.com/IntellectualSites/PlotSquared/wiki/Installation)  
