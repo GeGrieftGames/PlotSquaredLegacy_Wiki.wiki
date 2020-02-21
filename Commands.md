@@ -1,5 +1,6 @@
 If a command or permission contains the `Other` description, it means that a command supports several sub-commands or has several purposes.    
-Permissions documented with `Other` are either secondary permissions **OR** contain administrative overrides (indicated with `.admin.` inside the permission.
+Permissions documented with `Other` are either secondary permissions **OR** contain administrative overrides (indicated with `.admin.` inside the permission.    
+Make sure to checkout our [permission packs](https://github.com/IntellectualSites/PlotSquared/wiki/Permission-Packs) to avoid redundant permission assignments.
 
 # Contents
 ###### CLAIMING
