@@ -1,5 +1,7 @@
 ## The file is located at `/plugins/PlotSquared/translations/PlotSquared.use_THIS.yml`
 
+In version 5+, PlaceholderAPI placeholders may be used in these captions. See [this](https://github.com/IntellectualSites/PlotSquared/wiki/Placeholders#use-placeholderapi-placeholders-in-plotsquared) link for more information.
+
 ```yaml
 confirm:
   expired_confirm: $2Confirmation has expired, please run the command again!
