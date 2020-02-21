@@ -20,7 +20,6 @@
 [Administrative Permissions](https://github.com/IntellectualSites/PlotSquared/wiki/Bypass-Permissions)  
 ###### Customization
 [Translation](https://github.com/IntellectualSites/PlotSquared/wiki/PlotSquared.use_THIS.yml)
-[Placeholders](https://github.com/IntellectualSites/PlotSquared/wiki/Placeholders#use-placeholderapi-placeholders-in-plotsquared)
 [Command aliases](https://github.com/IntellectualSites/PlotSquared/wiki/aliases)    
 [Block Buckets](https://github.com/IntellectualSites/PlotSquared/wiki/BlockBucket)    
 [Placeholders](https://github.com/IntellectualSites/PlotSquared/wiki/Placeholders)
