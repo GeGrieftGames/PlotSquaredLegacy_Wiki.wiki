@@ -2,11 +2,12 @@
 ## Description
 The extensive flagging system allows you to do all sorts of things such as setting the plot weather. 
 
-Setting a flag is easy, just use `/plot set flag <flag> <value>`. For a boolean flag, the value would either be 'true' or 'false'. 
+Setting a flag is easy, just use `/plot flag set <flag> <value>`. For a boolean flag, the value would either be 'true' or 'false'. 
 
-As an alias, you can also use `/plot set <flag> <value>`
+To bring up a list of flags use `/plot flag list`. These values are clickable, and clicking a flag name will
+show you information about that particular flag. You can also use `/plot flag info <flag>` directly, if you already know the flag name. 
 
-To bring up a list of flags use `/plot flag list`
+All the flag commands come with tab auto completion. 
 
 You can set default flags per world in the `/plugins/PlotSquared/settings/worlds.yml`. Default flags will be present in each claimed plot unless a different value is manually set for that plot. The following is an example of setting the `use` flag to allow interaction with doors, and trapdoors, levers, gates, pressure plates, buttons and trip wires:
 ##
@@ -17,7 +18,7 @@ worlds:
       use: "oak_door,iron_trapdoor,lever,acacia_fence_gate,light_weighted_pressure_plate,oak_button,tripwire"
 ```
 *where `<world>` indicates the name of that plotworld.  (The example list is truncated in size here due to length issues)  
-*Each variant of an item will need to be added separately, as before, but now the full name must be used.
+*Each variant of an item will need to be added separately, as before, but now the full name must be used (Alternatively, tags can be used. See more information about tags below). 
 
 ## Flag types:
 #### - [Boolean](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-flags#boolean)
