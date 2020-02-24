@@ -31,7 +31,7 @@ If you think a placeholder for PlotSquared should be added, then please submit u
 | %plotsquared_currentplot_members_added% | Amount of players added to the plot | 
 | %plotsquared_currentplot_members_trusted% | Amount of players trusted to the plot| 
 | %plotsquared_currentplot_members_denied% | Amount of members denied from the plot |
-| %plotsquared_currentplot_world% | Get the name of the plotworld | 
+| %plotsquared_world_world% | Get the name of the plotworld | 
 | %plotsquared_has_plot% | Displays true or false whether the player has plot | 
 | %plotsquared_has_plot_(world)% | Displays true or false whether the player has plot in a specific world | 
 | %plotsquared_has_build_rights% | Displays true or false whether the player has build rights on the plot |
