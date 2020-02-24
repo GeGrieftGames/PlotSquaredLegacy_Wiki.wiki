@@ -33,10 +33,10 @@ If you think a placeholder for PlotSquared should be added, then please submit u
 | %plotsquared_currentplot_members_denied% | Amount of members denied from the plot |
 | %plotsquared_currentplot_world% | Get the name of the plotworld | 
 | %plotsquared_has_plot% | Displays true or false whether the player has plot | 
-| %plotsquared_has_plot_<World>% | Displays true or false whether the player has plot in a specific world | 
+| %plotsquared_has_plot_(world)% | Displays true or false whether the player has plot in a specific world | 
 | %plotsquared_has_build_rights% | Displays true or false whether the player has build rights on the plot |
 | %plotsquared_plot_count% | Amount of global plots of a player |
-| %plotsquared_plot_count_<World>% | Amount of plots for a player in a specific world |
+| %plotsquared_plot_count_(World)% | Amount of plots for a player in a specific world |
 | %plotsquared_allowed_plot_count% | Amount of maximum plots a player can have |
 | %plotsquared_currentplot_xy% | Displays the X and Y ID of a plot |
 | %plotsquared_currentplot_x% | Displays the X ID of a plot |
