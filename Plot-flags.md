@@ -9,6 +9,8 @@ show you information about that particular flag. You can also use `/plot flag in
 
 All the flag commands come with tab auto completion. 
 
+### Default Flags
+
 You can set default flags per world in the `/plugins/PlotSquared/settings/worlds.yml`. Default flags will be present in each claimed plot unless a different value is manually set for that plot. The following is an example of setting the `use` flag to allow interaction with doors, and trapdoors, levers, gates, pressure plates, buttons and trip wires:
 ##
 ```YML
