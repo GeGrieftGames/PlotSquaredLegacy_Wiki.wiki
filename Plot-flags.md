@@ -167,7 +167,7 @@ The asterisk covers the values of the flag, if it's a boolean flag you cover `tr
 |------------------------------------------------------------|--------------------------------------------------------------------------------| ------------------- |
 | weather | Specifies the weather conditions inside of the plot | None |
 | deny-teleport | Deny a certain group from teleporting to the plot. Available groups: members, nonmembers, trusted, nontrusted, nonowners | None |
-| titles | Set to `false` to disable plot titles. Can be set to: 'none' (to inherit world settings), 'true', or 'false' | None |
+| titles | Set to `true` to allow the plot title when someone enters the plot. | None |
 
 ### Double:
 | Name | Description | Default Value 
