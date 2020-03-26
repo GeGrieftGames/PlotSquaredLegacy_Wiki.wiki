@@ -9,7 +9,7 @@ Modifiers (optional):
  - size
  - gap
  - terrain (0 = flat, 1=flat + ores, 2=roads, 3=no change)
- - type (0 = standard, 1 = augmented full, 2 = augmented partial)
+ - type (0 = standard plotworld (new world), 1 = augmented full (new world), 2 = augmented partial)
  - main
  - floor
  - wall
