@@ -6,10 +6,10 @@
  - /plot confirm
 
 Modifiers (optional):
- - size
- - gap (road + border)
- - terrain (0 = flat, 1=flat + ores, 2=roads, 3=no change)
  - type (0 = standard plotworld (new world), 1 = augmented full (new world), 2 = augmented partial)
+ - terrain (0 = flat, 1=flat + ores, 2=roads, 3=no change)
+ - size of the plot
+ - gap (road + border)
  - main
  - floor
  - wall
