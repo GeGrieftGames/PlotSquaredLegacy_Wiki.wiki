@@ -14,6 +14,7 @@ Modifiers (optional):
  - floor
  - wall
  - border
+ - height (height + 1 = y-coordinate for the border block)
 
 You can regenerate the entire area using:
 `/plot area regen` (e.g. If you want to change the settings)
