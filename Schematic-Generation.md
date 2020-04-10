@@ -1,7 +1,7 @@
 In order to have a plot world generate with schematics do the following:
 
 1. Create a plot schematic with `/plot schematic save`
-2. Move the created schematic from `/plugins/PlotSquared/schematics/` to `/plugins/PlotSquared/schematics/GEN_ROAD_SCHEMATIC/<world name>/` and rename it to `plot.schematic` 
+2. Move the created schematic from `/plugins/PlotSquared/schematics/` to `/plugins/PlotSquared/schematics/GEN_ROAD_SCHEMATIC/<world name>/` and rename it to `plot.schematic`/`ploy.schem` (depending on the file extension of the schematic file you're moving)
 3. In in `settings.yml`, add/update the following:
 ```yaml
 # Schematic Settings
