@@ -11,3 +11,5 @@ schematics:
 ```
 
 The world will now generate using the schematic.
+
+If your schematic does not light up properly, use [Light Cleaner](https://www.spigotmc.org/resources/light-cleaner.42469/) with the `autoCleanEnabled` option set to `true`.
