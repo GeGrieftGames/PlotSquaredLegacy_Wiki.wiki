@@ -1,6 +1,12 @@
-## API Documentation for PlotSquared
+# API Documentation for PlotSquared
 
 **This is v5 only!**
+
+## JavaDoc
+
+JavaDocs are available via: https://plotsquared.com/docs/
+
+## Maven
 
 If you need to access the Bukkit module of PlotSquared, you need to add `PlotSquared-Bukkit` as `<artifactId>` and declare it as non-transitive.
     
