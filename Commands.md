@@ -60,7 +60,8 @@ Make sure to checkout our [permission packs](https://github.com/IntellectualSite
  - [/plot plugin](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#plugin)    
  - [/plot rate](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#rate)    
  - [/plot target](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#target)    
- - [/plot help](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#help)    
+ - [/plot help](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#help) 
+ - [/plot caps](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#caps)       
 
 ###### DEBUG
  - [/plot debugsavetest](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugsavetest)    
@@ -974,6 +975,15 @@ Runs the result task with the parameters (viable, nonViable).
 `[ help,he,? ]`
 #### Permissions
 `plots.use`    
+***
+
+## [CAPS](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/Caps.java)    
+#### Description
+`Show plot mob and entity caps`
+#### Usage    
+`/plot caps`    
+#### Permissions
+`plots.caps`    
 ***
 
 ## [WEANYWHERE](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/WE_Anywhere.java)    
