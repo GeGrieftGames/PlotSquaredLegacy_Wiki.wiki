@@ -1,7 +1,6 @@
 ## Initial Setup:
 - [Download the plugin](https://www.spigotmc.org/resources/plotsquared.1177/)
 - Put "PlotSquared-Bukkit-4.x.jar" into your `plugins` folder on your server.
-- If you are installing PlotSquared, you need to install [WorldEdit 7.1 or higher](https://dev.bukkit.org/projects/worldedit/files). AWE is not directly supported by us, please consult the plugin author if you encounter issues with AWE.
 - Run the server once to generate the necessary files.
 
 ## Database Configuration
