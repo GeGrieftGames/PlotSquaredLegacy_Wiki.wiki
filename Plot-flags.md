@@ -33,15 +33,10 @@ Accepts commands with multiple parameters, e.g `/gamemode creative`.
 A binary tuple of numbers e.g. `53 6` or `7 93`.
 
 #### - [BlockTypeList](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-flags#blocktypelist)
-A list of blocks, supporting both legacy numerical IDs and new string IDs e.g.
- - `grass_block` for grass blocks
+A list of block IDs:
  - `7` for bedrock
  - `7,3` for bedrock and dirt
  - `35:14,35:15` for red and black wool
-
-These flags also support [tags](https://github.com/IntellectualSites/PlotSquared/wiki/Vanilla-Tags), like:
-  - `#signs` for all sign types
-  - `#buttons` for all button types
 
 #### - [Enum](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-flags#Enum)
 Accepts a predefined collection of values.
@@ -124,7 +119,6 @@ snowball spectral_arrow shulker_bullet potion trident
 | block-burn | Set to `true` to allow blocks to burn within the plot. | False |
 | block-ignition | Set to `true` to allow blocks to ignite within the plot. | False |
 | soil-dry | Set to `true` to allow soil to dry within the plot | False |
-| coral-dry | Set to `true` to allow corals to dry within the plot | False |
 | device-interact | Set to `true` to allow devices to be interacted with in the plot | False |
 | vehicle-break | Set to `true` to allow guests to break vehicles in the plot | False |
 | vehicle-place | Set to `true` to allow guests to place vehicles in the plot | False |
