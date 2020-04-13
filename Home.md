@@ -1,6 +1,6 @@
 #### Plot plugin by Citymonstret & Empire92 & MBon29 & dordsor21 & NotMyFault
  - #### [`Discord`](https://discord.gg/KxkjDVg) | [`Spigot Forums`](https://www.spigotmc.org/threads/plotsquared.29970/)
- - [`Source`](https://github.com/IntellectualSites/PlotSquared-Legacy) | [`API Documentation`](https://github.com/IntellectualSites/PlotSquared/wiki/API-Documentation)
+ - [`Source`](https://github.com/IntellectualSites/PlotSquared-Legacy) | [`API Documentation`](https://github.com/IntellectualSites/PlotSquared-Legacy/wiki/API-Documentation)
  - #### [`Report an Issue`](https://github.com/IntellectualSites/PlotSquared-Legacy/issues/new/choose)
  - #### [`Suggest a Feature`](https://github.com/IntellectualSites/PlotSquared-Legacy/issues/new/choose)
 
