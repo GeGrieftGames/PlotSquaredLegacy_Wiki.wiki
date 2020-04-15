@@ -2,8 +2,6 @@ Located in: `/plugins/PlotSquared/config/worlds.yml`
 
 This file contains the configuration for each world.
 
-For more information regarding block buckets, see [this](https://github.com/IntellectualSites/PlotSquared/wiki/BlockBucket) link.
-
 ```YML
 worlds:
  # The name of the world
