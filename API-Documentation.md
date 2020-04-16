@@ -8,7 +8,7 @@ JavaDocs are available via: https://plotsquared.com/docs/
 
 ## Maven
 
-If you need to access the Bukkit module of PlotSquared, you need to add `PlotSquared-Bukkit` as `<artifactId>` and declare it as non-transitive.
+If you need to access the Bukkit module of PlotSquared, you need to add `plotsquared-bukkitapi` as `<artifactId>` and declare it as non-transitive.
     
 You need to add the WorldEdit repository as well.
 ```xml
@@ -25,13 +25,13 @@ You need to add the WorldEdit repository as well.
 <!-- PlotSquared API -->
 <dependency>
   <groupId>com.plotsquared</groupId>
-  <artifactId>PlotSquared</artifactId>
-  <version>5.1</version> <!-- Or 'latest' -->
+  <artifactId>plotsquared-api/artifactId>
+  <version>3.1</version>
 </dependency>
 ```
 
 ## Bukkit: Gradle
-If you need to access the bukkit module of PlotSquared, you need to add `PlotSquared-BukkitAPI` into the `dependencies` block and declare it as non-transitive.
+If you need to access the bukkit module of PlotSquared, you need to add `plotsquared-bukkitapi` into the `dependencies` block and declare it as non-transitive.
 ```gradle
 repositories {
     maven { url = "https://maven.enginehub.org/repo/" } // WorldEdit
@@ -40,7 +40,7 @@ repositories {
 
 // PlotSquared API
 dependencies {
-    implementation("com.plotsquared:PlotSquared:5.1")
+    implementation("com.plotsquared:PlotSquared:3.1")
 }
 ```
 You can compile PlotSquared with Gradle, which is included with this repository:    
